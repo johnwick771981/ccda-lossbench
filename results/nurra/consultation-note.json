@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "ab235667-7dde-4e4c-b82d-17878eddede7",
+    "id": "b994153f-6373-484d-85b3-e1e943b9100a",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
      "value": "TT988"
@@ -15,7 +15,7 @@
      {
       "mode": "legal",
       "party": {
-       "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+       "reference": "urn:uuid:fd6c0e26-b263-4c25-9301-c514f03454f1",
        "display": "Patricia Patty Primary M.D."
       },
       "time": "2013-08-01T22:36:15-08:00"
@@ -23,7 +23,7 @@
      {
       "mode": "professional",
       "party": {
-       "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+       "reference": "urn:uuid:fd6c0e26-b263-4c25-9301-c514f03454f1",
        "display": "Patricia Patty Primary M.D."
       },
       "time": "2013-08-01T10:30:00-08:00"
@@ -33,13 +33,13 @@
      {
       "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/DataEntererExtension",
       "valueReference": {
-       "reference": "urn:uuid:2e2bacb3-016e-465d-b2bb-c21f94174dc5"
+       "reference": "urn:uuid:8e6e09c1-80e3-4ee2-a670-f668d7371995"
       }
      },
      {
       "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
       "valueReference": {
-       "reference": "urn:uuid:854a9480-6335-4e23-8efd-b9906c822f28"
+       "reference": "urn:uuid:289f61a5-9c70-4c31-b126-36f304132ebf"
       }
      },
      {
@@ -57,7 +57,7 @@
      {
       "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/OrderExtension",
       "valueReference": {
-       "reference": "urn:uuid:4beabca0-d97d-4c85-9d93-dc7af184ec83"
+       "reference": "urn:uuid:896be673-6bca-4502-b9a3-34a583f7f3b0"
       }
      }
     ],
@@ -72,7 +72,7 @@
      "text": "Consult note"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "date": "2013-08-01T05:00:00-08:00",
@@ -84,11 +84,11 @@
     "title": "Community Health Consult Note",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:ed18480f-e54a-48f6-8d8e-137805667cec",
+     "reference": "urn:uuid:64f0926d-cb9d-41a9-85f5-836aad9f6531",
      "display": "Good Health HIE"
     },
     "encounter": {
-     "reference": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3"
+     "reference": "urn:uuid:7a6c95d8-5143-47cc-8272-6fd1c96aa8ce"
     },
     "section": [
      {
@@ -107,10 +107,10 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:e3b8b7d6-c925-4231-aa96-b40f5ee80d69"
+        "reference": "urn:uuid:ca35e79b-d090-43b5-af09-b6f950b0b3e4"
        },
        {
-        "reference": "urn:uuid:f2298cf2-beb5-48f6-a396-ab496f353647"
+        "reference": "urn:uuid:7ded4978-0446-4a2e-bcdb-25f039214413"
        }
       ]
      },
@@ -183,10 +183,10 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:8890d46e-b71a-4477-9dba-ae4755f0983d"
+        "reference": "urn:uuid:4f2fa766-d17a-45f5-b42e-8a55c1ff1d77"
        },
        {
-        "reference": "urn:uuid:76ae4e32-baa8-4166-84f8-4fc17fde16a1"
+        "reference": "urn:uuid:87d0334d-2c3c-4957-a50a-0bc025356e37"
        }
       ]
      },
@@ -276,16 +276,16 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:8bd86e8c-5229-40b8-80f5-5f2df7622bdd"
+        "reference": "urn:uuid:cf973d62-f10f-4e50-b0d7-92bbf9d3de68"
        },
        {
-        "reference": "urn:uuid:6cc4cd67-ea84-49e2-a2f2-df90c11c7713"
+        "reference": "urn:uuid:6f1dd942-03cc-4988-93af-adf800cb6a40"
        },
        {
-        "reference": "urn:uuid:3b994423-ff27-45de-a18a-33eda16f1178"
+        "reference": "urn:uuid:28e0e7fc-4d5c-488a-8964-3bca37ee22b2"
        },
        {
-        "reference": "urn:uuid:77d95f07-80c4-451c-9e4b-81044a11503e"
+        "reference": "urn:uuid:d19fca58-1a85-4c0f-980c-90ad3c8c013d"
        }
       ]
      },
@@ -324,28 +324,28 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:2442c654-aa6f-4b1a-858d-c7ef843a9988"
+        "reference": "urn:uuid:d1cbcc2a-b9e7-4c1d-ba37-f7fc3c9c3e1e"
        },
        {
-        "reference": "urn:uuid:dc2f4048-24ad-4d65-a8d9-cea5491e25a9"
+        "reference": "urn:uuid:1fb64504-6670-4b1a-8d34-eefaa4d9e8e7"
        },
        {
-        "reference": "urn:uuid:d0885e4f-6cfd-43b1-aba1-181748649b7f"
+        "reference": "urn:uuid:79122b77-acca-494b-850e-55ff6828cd83"
        },
        {
-        "reference": "urn:uuid:54ebbe99-d0f7-4e84-816b-3db3c54a7617"
+        "reference": "urn:uuid:23f8d6c1-7ca5-4c06-a5f5-82c2b995982f"
        },
        {
-        "reference": "urn:uuid:32afc010-cd83-4e1a-abfc-05a8504850e3"
+        "reference": "urn:uuid:f56b948a-74b5-4915-a3ae-88708cfb8818"
        },
        {
-        "reference": "urn:uuid:db5a4175-186d-408f-ab3c-40707524eec5"
+        "reference": "urn:uuid:c5717d81-9dbd-444d-a45c-a1f9d3ae6dfb"
        },
        {
-        "reference": "urn:uuid:618a75a3-5671-4ab1-923d-4764472d064d"
+        "reference": "urn:uuid:770d2dae-5af0-4ba6-9459-5323a35cc0ac"
        },
        {
-        "reference": "urn:uuid:35774b41-08e4-4249-bd94-3afc8264bfda"
+        "reference": "urn:uuid:63de1f51-90dc-4e80-a064-2be4e653f9cd"
        }
       ]
      },
@@ -367,39 +367,39 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:195f661f-e972-4485-88e7-d63a9b06903c"
+        "reference": "urn:uuid:06885dbb-848c-4f39-93af-c14123a53014"
        },
        {
-        "reference": "urn:uuid:16857c7d-60c9-437b-8a6b-3d71e1d28fb1"
+        "reference": "urn:uuid:12ccef29-5f27-4640-b2cc-31223ac17ab1"
        },
        {
-        "reference": "urn:uuid:d3b55eb3-84d3-48b0-ab3b-c82e1571f6c2"
+        "reference": "urn:uuid:fb15f6d6-235f-45e3-96a6-37a29b909187"
        },
        {
-        "reference": "urn:uuid:4fc76b31-956c-46b5-af5b-b2e1c98f1490"
+        "reference": "urn:uuid:9b66b44f-0d6a-479e-a673-4b02c80c254e"
        },
        {
-        "reference": "urn:uuid:0a0161e9-72f1-42dc-9eed-667e0aaef71d"
+        "reference": "urn:uuid:3d40d5f6-56c0-4800-920d-7c5ac83220d6"
        },
        {
-        "reference": "urn:uuid:defa86ae-8385-47df-aa04-e0bc2ee295d3"
+        "reference": "urn:uuid:f4ad182d-a5e6-4910-9a6e-194ddd92cf52"
        },
        {
-        "reference": "urn:uuid:eccb88fa-1d3d-4ad6-a0ee-18fa91349f57"
+        "reference": "urn:uuid:ac2795eb-b8bb-4a6c-aad4-3e688b059a5d"
        },
        {
-        "reference": "urn:uuid:ab648b67-dcb2-4035-afa1-c490cfa73744"
+        "reference": "urn:uuid:85bf2a21-11d6-4e3f-97b2-cbf38c008792"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:ab235667-7dde-4e4c-b82d-17878eddede7"
+   "fullUrl": "urn:uuid:b994153f-6373-484d-85b3-e1e943b9100a"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "14ccacb7-489d-4e06-9425-62255a0c7ace",
+    "id": "f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-ssn",
@@ -554,7 +554,7 @@
      }
     ],
     "managingOrganization": {
-     "reference": "urn:uuid:eecb4d8a-ada6-43ae-82d6-a28fd0a0bf6c",
+     "reference": "urn:uuid:8728b361-33a9-4c51-a387-beb22431b795",
      "display": "The DoctorsTogether Physician Group"
     },
     "extension": [
@@ -628,12 +628,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace"
+   "fullUrl": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "eecb4d8a-ada6-43ae-82d6-a28fd0a0bf6c",
+    "id": "8728b361-33a9-4c51-a387-beb22431b795",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -661,12 +661,12 @@
     ],
     "active": true
    },
-   "fullUrl": "urn:uuid:eecb4d8a-ada6-43ae-82d6-a28fd0a0bf6c"
+   "fullUrl": "urn:uuid:8728b361-33a9-4c51-a387-beb22431b795"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+    "id": "fd6c0e26-b263-4c25-9301-c514f03454f1",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -706,12 +706,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27"
+   "fullUrl": "urn:uuid:fd6c0e26-b263-4c25-9301-c514f03454f1"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "854a9480-6335-4e23-8efd-b9906c822f28",
+    "id": "289f61a5-9c70-4c31-b126-36f304132ebf",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -749,12 +749,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:854a9480-6335-4e23-8efd-b9906c822f28"
+   "fullUrl": "urn:uuid:289f61a5-9c70-4c31-b126-36f304132ebf"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "2e2bacb3-016e-465d-b2bb-c21f94174dc5",
+    "id": "8e6e09c1-80e3-4ee2-a670-f668d7371995",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -789,12 +789,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:2e2bacb3-016e-465d-b2bb-c21f94174dc5"
+   "fullUrl": "urn:uuid:8e6e09c1-80e3-4ee2-a670-f668d7371995"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "ed18480f-e54a-48f6-8d8e-137805667cec",
+    "id": "64f0926d-cb9d-41a9-85f5-836aad9f6531",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -823,12 +823,12 @@
     ],
     "active": true
    },
-   "fullUrl": "urn:uuid:ed18480f-e54a-48f6-8d8e-137805667cec"
+   "fullUrl": "urn:uuid:64f0926d-cb9d-41a9-85f5-836aad9f6531"
   },
   {
    "resource": {
     "resourceType": "Condition",
-    "id": "8bd86e8c-5229-40b8-80f5-5f2df7622bdd",
+    "id": "cf973d62-f10f-4e50-b0d7-92bbf9d3de68",
     "identifier": [
      {
       "system": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66",
@@ -874,18 +874,18 @@
      "text": "Type II diabetes mellitus with ulcer (disorder)"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "onsetDateTime": "2000-07-03",
     "recordedDate": "2013-07-30"
    },
-   "fullUrl": "urn:uuid:8bd86e8c-5229-40b8-80f5-5f2df7622bdd"
+   "fullUrl": "urn:uuid:cf973d62-f10f-4e50-b0d7-92bbf9d3de68"
   },
   {
    "resource": {
     "resourceType": "Condition",
-    "id": "6cc4cd67-ea84-49e2-a2f2-df90c11c7713",
+    "id": "6f1dd942-03cc-4988-93af-adf800cb6a40",
     "identifier": [
      {
       "system": "urn:uuid:11d088a8-b957-401c-8ee0-3bd20a772fc0",
@@ -931,18 +931,18 @@
      "text": "Mixed asthma"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "onsetDateTime": "2007-04-14",
     "recordedDate": "2007-04-14T15:15:00-08:00"
    },
-   "fullUrl": "urn:uuid:6cc4cd67-ea84-49e2-a2f2-df90c11c7713"
+   "fullUrl": "urn:uuid:6f1dd942-03cc-4988-93af-adf800cb6a40"
   },
   {
    "resource": {
     "resourceType": "Condition",
-    "id": "3b994423-ff27-45de-a18a-33eda16f1178",
+    "id": "28e0e7fc-4d5c-488a-8964-3bca37ee22b2",
     "identifier": [
      {
       "system": "urn:uuid:4991db40-4c4f-41e8-9146-50c12d716424",
@@ -988,18 +988,18 @@
      "text": "Acute Asthma"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "onsetDateTime": "2007-04-17",
     "recordedDate": "2007-04-17T15:15:00-08:00"
    },
-   "fullUrl": "urn:uuid:3b994423-ff27-45de-a18a-33eda16f1178"
+   "fullUrl": "urn:uuid:28e0e7fc-4d5c-488a-8964-3bca37ee22b2"
   },
   {
    "resource": {
     "resourceType": "Condition",
-    "id": "77d95f07-80c4-451c-9e4b-81044a11503e",
+    "id": "d19fca58-1a85-4c0f-980c-90ad3c8c013d",
     "identifier": [
      {
       "system": "urn:uuid:10506b4d-c30a-4220-8bec-97bff9568fd1",
@@ -1045,7 +1045,7 @@
      "text": "Pneumonia"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "onsetPeriod": {
@@ -1054,7 +1054,7 @@
     },
     "recordedDate": "1998-03-16T10:30:00-08:00"
    },
-   "fullUrl": "urn:uuid:77d95f07-80c4-451c-9e4b-81044a11503e"
+   "fullUrl": "urn:uuid:d19fca58-1a85-4c0f-980c-90ad3c8c013d"
   },
   {
    "resource": {
@@ -1064,7 +1064,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
      ]
     },
-    "id": "e3b8b7d6-c925-4231-aa96-b40f5ee80d69",
+    "id": "ca35e79b-d090-43b5-af09-b6f950b0b3e4",
     "identifier": [
      {
       "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
@@ -1100,7 +1100,7 @@
      "text": "Penicillin"
     },
     "patient": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "onsetDateTime": "1998-05-01",
@@ -1124,7 +1124,7 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:e3b8b7d6-c925-4231-aa96-b40f5ee80d69"
+   "fullUrl": "urn:uuid:ca35e79b-d090-43b5-af09-b6f950b0b3e4"
   },
   {
    "resource": {
@@ -1134,7 +1134,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
      ]
     },
-    "id": "f2298cf2-beb5-48f6-a396-ab496f353647",
+    "id": "7ded4978-0446-4a2e-bcdb-25f039214413",
     "identifier": [
      {
       "system": "urn:uuid:901db0f8-9355-4794-81cd-fd951ef07917",
@@ -1170,7 +1170,7 @@
      "text": "codeine"
     },
     "patient": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "recordedDate": "1998-05-01T11:45:00-08:00",
@@ -1192,12 +1192,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:f2298cf2-beb5-48f6-a396-ab496f353647"
+   "fullUrl": "urn:uuid:7ded4978-0446-4a2e-bcdb-25f039214413"
   },
   {
    "resource": {
     "resourceType": "MedicationStatement",
-    "id": "8890d46e-b71a-4477-9dba-ae4755f0983d",
+    "id": "4f2fa766-d17a-45f5-b42e-8a55c1ff1d77",
     "identifier": [
      {
       "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66",
@@ -1216,7 +1216,7 @@
      "text": "albuterol 0.09 MG/ACTUAT [Proventil]"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectivePeriod": {
@@ -1262,12 +1262,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:8890d46e-b71a-4477-9dba-ae4755f0983d"
+   "fullUrl": "urn:uuid:4f2fa766-d17a-45f5-b42e-8a55c1ff1d77"
   },
   {
    "resource": {
     "resourceType": "MedicationStatement",
-    "id": "76ae4e32-baa8-4166-84f8-4fc17fde16a1",
+    "id": "87d0334d-2c3c-4957-a50a-0bc025356e37",
     "identifier": [
      {
       "system": "urn:uuid:6c844c75-aa34-411c-b7bd-5e4a9f206e29",
@@ -1286,7 +1286,7 @@
      "text": "atenolol 25 MG Oral Tablet"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectivePeriod": {
@@ -1332,12 +1332,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:76ae4e32-baa8-4166-84f8-4fc17fde16a1"
+   "fullUrl": "urn:uuid:87d0334d-2c3c-4957-a50a-0bc025356e37"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "195f661f-e972-4485-88e7-d63a9b06903c",
+    "id": "06885dbb-848c-4f39-93af-c14123a53014",
     "identifier": [
      {
       "system": "urn:uuid:31b73bd0-cffc-4599-902e-dbe54bc56cb4",
@@ -1366,28 +1366,28 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2012-09-10",
     "hasMember": [
      {
-      "reference": "urn:uuid:16857c7d-60c9-437b-8a6b-3d71e1d28fb1"
+      "reference": "urn:uuid:12ccef29-5f27-4640-b2cc-31223ac17ab1"
      },
      {
-      "reference": "urn:uuid:d3b55eb3-84d3-48b0-ab3b-c82e1571f6c2"
+      "reference": "urn:uuid:fb15f6d6-235f-45e3-96a6-37a29b909187"
      },
      {
-      "reference": "urn:uuid:4fc76b31-956c-46b5-af5b-b2e1c98f1490"
+      "reference": "urn:uuid:9b66b44f-0d6a-479e-a673-4b02c80c254e"
      }
     ]
    },
-   "fullUrl": "urn:uuid:195f661f-e972-4485-88e7-d63a9b06903c"
+   "fullUrl": "urn:uuid:06885dbb-848c-4f39-93af-c14123a53014"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "16857c7d-60c9-437b-8a6b-3d71e1d28fb1",
+    "id": "12ccef29-5f27-4640-b2cc-31223ac17ab1",
     "identifier": [
      {
       "system": "urn:uuid:ed9589fd-fda0-41f7-a3d0-dc537554f5c2",
@@ -1421,7 +1421,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2012-09-10",
@@ -1443,12 +1443,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:16857c7d-60c9-437b-8a6b-3d71e1d28fb1"
+   "fullUrl": "urn:uuid:12ccef29-5f27-4640-b2cc-31223ac17ab1"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "d3b55eb3-84d3-48b0-ab3b-c82e1571f6c2",
+    "id": "fb15f6d6-235f-45e3-96a6-37a29b909187",
     "identifier": [
      {
       "system": "urn:uuid:f4e729e2-a97f-4a7e-8e23-c92f9b6b55cf",
@@ -1482,7 +1482,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2012-09-10",
@@ -1504,12 +1504,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:d3b55eb3-84d3-48b0-ab3b-c82e1571f6c2"
+   "fullUrl": "urn:uuid:fb15f6d6-235f-45e3-96a6-37a29b909187"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "4fc76b31-956c-46b5-af5b-b2e1c98f1490",
+    "id": "9b66b44f-0d6a-479e-a673-4b02c80c254e",
     "status": "final",
     "identifier": [
      {
@@ -1538,7 +1538,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2012-09-10",
@@ -1612,12 +1612,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:4fc76b31-956c-46b5-af5b-b2e1c98f1490"
+   "fullUrl": "urn:uuid:9b66b44f-0d6a-479e-a673-4b02c80c254e"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "0a0161e9-72f1-42dc-9eed-667e0aaef71d",
+    "id": "3d40d5f6-56c0-4800-920d-7c5ac83220d6",
     "identifier": [
      {
       "system": "urn:uuid:24f6ad18-c512-40fc-82bd-1e131aa9e52b",
@@ -1646,28 +1646,28 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2011-09-01",
     "hasMember": [
      {
-      "reference": "urn:uuid:defa86ae-8385-47df-aa04-e0bc2ee295d3"
+      "reference": "urn:uuid:f4ad182d-a5e6-4910-9a6e-194ddd92cf52"
      },
      {
-      "reference": "urn:uuid:eccb88fa-1d3d-4ad6-a0ee-18fa91349f57"
+      "reference": "urn:uuid:ac2795eb-b8bb-4a6c-aad4-3e688b059a5d"
      },
      {
-      "reference": "urn:uuid:ab648b67-dcb2-4035-afa1-c490cfa73744"
+      "reference": "urn:uuid:85bf2a21-11d6-4e3f-97b2-cbf38c008792"
      }
     ]
    },
-   "fullUrl": "urn:uuid:0a0161e9-72f1-42dc-9eed-667e0aaef71d"
+   "fullUrl": "urn:uuid:3d40d5f6-56c0-4800-920d-7c5ac83220d6"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "defa86ae-8385-47df-aa04-e0bc2ee295d3",
+    "id": "f4ad182d-a5e6-4910-9a6e-194ddd92cf52",
     "identifier": [
      {
       "system": "urn:uuid:05c047cd-28c3-41cd-be6c-56f8cc0c3f2f",
@@ -1701,7 +1701,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2011-09-01",
@@ -1723,12 +1723,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:defa86ae-8385-47df-aa04-e0bc2ee295d3"
+   "fullUrl": "urn:uuid:f4ad182d-a5e6-4910-9a6e-194ddd92cf52"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "eccb88fa-1d3d-4ad6-a0ee-18fa91349f57",
+    "id": "ac2795eb-b8bb-4a6c-aad4-3e688b059a5d",
     "identifier": [
      {
       "system": "urn:uuid:21b0f3d5-7d07-4f4f-ad7e-c33dc2ca3835",
@@ -1762,7 +1762,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2011-09-01",
@@ -1784,12 +1784,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:eccb88fa-1d3d-4ad6-a0ee-18fa91349f57"
+   "fullUrl": "urn:uuid:ac2795eb-b8bb-4a6c-aad4-3e688b059a5d"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "ab648b67-dcb2-4035-afa1-c490cfa73744",
+    "id": "85bf2a21-11d6-4e3f-97b2-cbf38c008792",
     "status": "final",
     "identifier": [
      {
@@ -1818,7 +1818,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2011-09-01",
@@ -1892,12 +1892,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:ab648b67-dcb2-4035-afa1-c490cfa73744"
+   "fullUrl": "urn:uuid:85bf2a21-11d6-4e3f-97b2-cbf38c008792"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "2442c654-aa6f-4b1a-858d-c7ef843a9988",
+    "id": "d1cbcc2a-b9e7-4c1d-ba37-f7fc3c9c3e1e",
     "identifier": [
      {
       "system": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66",
@@ -1926,39 +1926,39 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
     "result": [
      {
-      "reference": "urn:uuid:dc2f4048-24ad-4d65-a8d9-cea5491e25a9",
+      "reference": "urn:uuid:1fb64504-6670-4b1a-8d34-eefaa4d9e8e7",
       "display": "Hemoglobin"
      },
      {
-      "reference": "urn:uuid:d0885e4f-6cfd-43b1-aba1-181748649b7f",
+      "reference": "urn:uuid:79122b77-acca-494b-850e-55ff6828cd83",
       "display": "Leukocytes"
      },
      {
-      "reference": "urn:uuid:54ebbe99-d0f7-4e84-816b-3db3c54a7617",
+      "reference": "urn:uuid:23f8d6c1-7ca5-4c06-a5f5-82c2b995982f",
       "display": "Platelets"
      },
      {
-      "reference": "urn:uuid:32afc010-cd83-4e1a-abfc-05a8504850e3",
+      "reference": "urn:uuid:f56b948a-74b5-4915-a3ae-88708cfb8818",
       "display": "Hematocrit"
      },
      {
-      "reference": "urn:uuid:db5a4175-186d-408f-ab3c-40707524eec5",
+      "reference": "urn:uuid:c5717d81-9dbd-444d-a45c-a1f9d3ae6dfb",
       "display": "Erythrocytes"
      }
     ]
    },
-   "fullUrl": "urn:uuid:2442c654-aa6f-4b1a-858d-c7ef843a9988"
+   "fullUrl": "urn:uuid:d1cbcc2a-b9e7-4c1d-ba37-f7fc3c9c3e1e"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "dc2f4048-24ad-4d65-a8d9-cea5491e25a9",
+    "id": "1fb64504-6670-4b1a-8d34-eefaa4d9e8e7",
     "identifier": [
      {
       "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
@@ -1992,7 +1992,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2030,12 +2030,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:dc2f4048-24ad-4d65-a8d9-cea5491e25a9"
+   "fullUrl": "urn:uuid:1fb64504-6670-4b1a-8d34-eefaa4d9e8e7"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "d0885e4f-6cfd-43b1-aba1-181748649b7f",
+    "id": "79122b77-acca-494b-850e-55ff6828cd83",
     "identifier": [
      {
       "system": "urn:uuid:a69b3d60-2ffd-4440-958b-72b3335ff35f",
@@ -2069,7 +2069,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2107,12 +2107,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:d0885e4f-6cfd-43b1-aba1-181748649b7f"
+   "fullUrl": "urn:uuid:79122b77-acca-494b-850e-55ff6828cd83"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "54ebbe99-d0f7-4e84-816b-3db3c54a7617",
+    "id": "23f8d6c1-7ca5-4c06-a5f5-82c2b995982f",
     "identifier": [
      {
       "system": "urn:uuid:ef5c1c58-4665-4556-a8e8-6e720d82f572",
@@ -2146,7 +2146,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2188,12 +2188,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"result3\">Platelets</td></div>"
     }
    },
-   "fullUrl": "urn:uuid:54ebbe99-d0f7-4e84-816b-3db3c54a7617"
+   "fullUrl": "urn:uuid:23f8d6c1-7ca5-4c06-a5f5-82c2b995982f"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "32afc010-cd83-4e1a-abfc-05a8504850e3",
+    "id": "f56b948a-74b5-4915-a3ae-88708cfb8818",
     "identifier": [
      {
       "system": "urn:uuid:7c0704bb-9c40-41b5-9c7d-26b2d59e234f",
@@ -2227,7 +2227,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2269,12 +2269,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"result4\">Hematocrit</td></div>"
     }
    },
-   "fullUrl": "urn:uuid:32afc010-cd83-4e1a-abfc-05a8504850e3"
+   "fullUrl": "urn:uuid:f56b948a-74b5-4915-a3ae-88708cfb8818"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "db5a4175-186d-408f-ab3c-40707524eec5",
+    "id": "c5717d81-9dbd-444d-a45c-a1f9d3ae6dfb",
     "identifier": [
      {
       "system": "urn:uuid:bccd6fc9-0c7f-455e-8616-923ed0d04d09",
@@ -2308,7 +2308,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2346,12 +2346,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:db5a4175-186d-408f-ab3c-40707524eec5"
+   "fullUrl": "urn:uuid:c5717d81-9dbd-444d-a45c-a1f9d3ae6dfb"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "618a75a3-5671-4ab1-923d-4764472d064d",
+    "id": "770d2dae-5af0-4ba6-9459-5323a35cc0ac",
     "identifier": [
      {
       "system": "urn:uuid:122ed3ae-6d9e-43d0-bfa2-434ea34b1426",
@@ -2380,23 +2380,23 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2008-03-20T09:30:00-08:00",
     "result": [
      {
-      "reference": "urn:uuid:35774b41-08e4-4249-bd94-3afc8264bfda",
+      "reference": "urn:uuid:63de1f51-90dc-4e80-a064-2be4e653f9cd",
       "display": "Urea nitrogen, Serum"
      }
     ]
    },
-   "fullUrl": "urn:uuid:618a75a3-5671-4ab1-923d-4764472d064d"
+   "fullUrl": "urn:uuid:770d2dae-5af0-4ba6-9459-5323a35cc0ac"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "35774b41-08e4-4249-bd94-3afc8264bfda",
+    "id": "63de1f51-90dc-4e80-a064-2be4e653f9cd",
     "identifier": [
      {
       "system": "urn:uuid:aed821af-3330-4138-97f0-e84dfe5f3c35",
@@ -2430,7 +2430,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "effectiveDateTime": "2008-03-20T09:30:00-08:00",
@@ -2443,7 +2443,7 @@
      ]
     }
    },
-   "fullUrl": "urn:uuid:35774b41-08e4-4249-bd94-3afc8264bfda"
+   "fullUrl": "urn:uuid:63de1f51-90dc-4e80-a064-2be4e653f9cd"
   },
   {
    "resource": {
@@ -2453,7 +2453,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-goal"
      ]
     },
-    "id": "fd799279-d81d-4964-a121-c851217c73be",
+    "id": "6861d2e5-8480-4144-9338-64703fb7e62e",
     "identifier": [
      {
       "system": "urn:uuid:9b56c25d-9104-45ee-9fa4-e0f3afaa01c1",
@@ -2472,11 +2472,11 @@
      "text": "Weight loss"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "expressedBy": {
-     "reference": "urn:uuid:19e2932d-b8c0-4d8f-b24b-a5ef32a9f179"
+     "reference": "urn:uuid:b682c855-da13-4ba1-8af0-8c5ee5d9476e"
     },
     "priority": {
      "coding": [
@@ -2493,7 +2493,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Care Goal: Weight loss from baseline weight 10%</p></div>"
     }
    },
-   "fullUrl": "urn:uuid:fd799279-d81d-4964-a121-c851217c73be"
+   "fullUrl": "urn:uuid:6861d2e5-8480-4144-9338-64703fb7e62e"
   },
   {
    "resource": {
@@ -2503,7 +2503,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-servicerequest"
      ]
     },
-    "id": "ff65035d-6db9-4e17-bf2c-f50c5b0db09d",
+    "id": "77a0d94f-081b-4701-9e77-cfb0f66139d5",
     "identifier": [
      {
       "system": "urn:uuid:70bdd7db-e02d-4eff-9829-35e3b7d9e154",
@@ -2534,23 +2534,23 @@
      "text": "Patient referral for consultation"
     },
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "occurrenceDateTime": "2013-09-30",
     "authoredOn": "2013-07-30",
     "requester": {
-     "reference": "urn:uuid:19e2932d-b8c0-4d8f-b24b-a5ef32a9f179",
+     "reference": "urn:uuid:b682c855-da13-4ba1-8af0-8c5ee5d9476e",
      "display": "Nurse Florence RN"
     },
     "priority": "asap"
    },
-   "fullUrl": "urn:uuid:ff65035d-6db9-4e17-bf2c-f50c5b0db09d"
+   "fullUrl": "urn:uuid:77a0d94f-081b-4701-9e77-cfb0f66139d5"
   },
   {
    "resource": {
     "resourceType": "Location",
-    "id": "25e63f63-26d3-4597-bb23-ad3ea7b771f7",
+    "id": "95e7ff39-e4fb-4fd3-9c28-70172c302095",
     "status": "active",
     "mode": "instance",
     "name": "The DoctorsTogether Physician Group",
@@ -2570,12 +2570,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:25e63f63-26d3-4597-bb23-ad3ea7b771f7"
+   "fullUrl": "urn:uuid:95e7ff39-e4fb-4fd3-9c28-70172c302095"
   },
   {
    "resource": {
     "resourceType": "Encounter",
-    "id": "d9b16070-2add-4090-8155-1d91ae9700c3",
+    "id": "7a6c95d8-5143-47cc-8272-6fd1c96aa8ce",
     "identifier": [
      {
       "value": "2.16.840.1.113883.19:9937012"
@@ -2606,23 +2606,23 @@
     "location": [
      {
       "location": {
-       "reference": "urn:uuid:25e63f63-26d3-4597-bb23-ad3ea7b771f7",
+       "reference": "urn:uuid:95e7ff39-e4fb-4fd3-9c28-70172c302095",
        "display": "The DoctorsTogether Physician Group"
       },
       "status": "completed"
      }
     ],
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     }
    },
-   "fullUrl": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3"
+   "fullUrl": "urn:uuid:7a6c95d8-5143-47cc-8272-6fd1c96aa8ce"
   },
   {
    "resource": {
     "resourceType": "DocumentReference",
-    "id": "f613a87a-abc5-4a9d-9922-50c9710c0791",
+    "id": "9bab5cb2-4855-4e46-ac80-2511760fa280",
     "status": "current",
     "type": {
      "coding": [
@@ -2646,7 +2646,7 @@
      }
     ],
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "content": [
@@ -2667,24 +2667,24 @@
     "context": {
      "encounter": [
       {
-       "reference": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3",
+       "reference": "urn:uuid:7a6c95d8-5143-47cc-8272-6fd1c96aa8ce",
        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
       }
      ]
     },
     "author": [
      {
-      "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+      "reference": "urn:uuid:fd6c0e26-b263-4c25-9301-c514f03454f1",
       "display": "Patricia Patty Primary M.D."
      }
     ]
    },
-   "fullUrl": "urn:uuid:f613a87a-abc5-4a9d-9922-50c9710c0791"
+   "fullUrl": "urn:uuid:9bab5cb2-4855-4e46-ac80-2511760fa280"
   },
   {
    "resource": {
     "resourceType": "DocumentReference",
-    "id": "24006189-3fa2-425e-a2a6-eade8c4896bc",
+    "id": "5241b4c1-8348-4e53-a1a7-9cf0dd9327f6",
     "status": "current",
     "type": {
      "coding": [
@@ -2708,7 +2708,7 @@
      }
     ],
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "content": [
@@ -2729,24 +2729,24 @@
     "context": {
      "encounter": [
       {
-       "reference": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3",
+       "reference": "urn:uuid:7a6c95d8-5143-47cc-8272-6fd1c96aa8ce",
        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
       }
      ]
     },
     "author": [
      {
-      "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+      "reference": "urn:uuid:fd6c0e26-b263-4c25-9301-c514f03454f1",
       "display": "Patricia Patty Primary M.D."
      }
     ]
    },
-   "fullUrl": "urn:uuid:24006189-3fa2-425e-a2a6-eade8c4896bc"
+   "fullUrl": "urn:uuid:5241b4c1-8348-4e53-a1a7-9cf0dd9327f6"
   },
   {
    "resource": {
     "resourceType": "DocumentReference",
-    "id": "afd871a3-d061-4297-a9fd-227e08caae21",
+    "id": "1c7473bf-c3fc-4d4b-ada1-37f9d7c7c34f",
     "status": "current",
     "type": {
      "coding": [
@@ -2770,7 +2770,7 @@
      }
     ],
     "subject": {
-     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "reference": "urn:uuid:f6c6bf05-82a9-4b5c-9f2e-0bd83c1bbb5e",
      "display": "Eve Betterhalf"
     },
     "content": [
@@ -2791,19 +2791,19 @@
     "context": {
      "encounter": [
       {
-       "reference": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3",
+       "reference": "urn:uuid:7a6c95d8-5143-47cc-8272-6fd1c96aa8ce",
        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
       }
      ]
     },
     "author": [
      {
-      "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+      "reference": "urn:uuid:fd6c0e26-b263-4c25-9301-c514f03454f1",
       "display": "Patricia Patty Primary M.D."
      }
     ]
    },
-   "fullUrl": "urn:uuid:afd871a3-d061-4297-a9fd-227e08caae21"
+   "fullUrl": "urn:uuid:1c7473bf-c3fc-4d4b-ada1-37f9d7c7c34f"
   }
  ],
  "identifier": {

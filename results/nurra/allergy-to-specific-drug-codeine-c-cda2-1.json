@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "9005599e-5e78-4a60-a8f6-48d5c7ad36c6",
+    "id": "569f53aa-0f5b-4870-988b-b4f3e339761b",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "allergy-to-specific-drug-codeine-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:16ae660b-c59f-484d-b974-8bc4e385bcf5",
+     "reference": "urn:uuid:73f234a1-52e8-4f12-8771-faabe1e6595f",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:110ebf9e-de7e-4975-ba4c-b837ea8122a6",
+     "reference": "urn:uuid:5eaefb13-ef7b-420d-a74c-49d9d2d79dd4",
      "display": "Example Clinic"
     },
     "section": [
@@ -54,18 +54,18 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:099c57ae-5d45-4f81-99de-718d8b5d6397"
+        "reference": "urn:uuid:cf40e39e-af61-44ea-8c63-6afbacac5a5a"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:9005599e-5e78-4a60-a8f6-48d5c7ad36c6"
+   "fullUrl": "urn:uuid:569f53aa-0f5b-4870-988b-b4f3e339761b"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "16ae660b-c59f-484d-b974-8bc4e385bcf5",
+    "id": "73f234a1-52e8-4f12-8771-faabe1e6595f",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -99,12 +99,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:16ae660b-c59f-484d-b974-8bc4e385bcf5"
+   "fullUrl": "urn:uuid:73f234a1-52e8-4f12-8771-faabe1e6595f"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "c84f47d5-f32c-4d55-a0eb-3a820c7a385e",
+    "id": "28c5d7ca-4412-43a5-98c9-a1ee98f99339",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -121,12 +121,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:c84f47d5-f32c-4d55-a0eb-3a820c7a385e"
+   "fullUrl": "urn:uuid:28c5d7ca-4412-43a5-98c9-a1ee98f99339"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "110ebf9e-de7e-4975-ba4c-b837ea8122a6",
+    "id": "5eaefb13-ef7b-420d-a74c-49d9d2d79dd4",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -136,7 +136,7 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:110ebf9e-de7e-4975-ba4c-b837ea8122a6"
+   "fullUrl": "urn:uuid:5eaefb13-ef7b-420d-a74c-49d9d2d79dd4"
   },
   {
    "resource": {
@@ -146,7 +146,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
      ]
     },
-    "id": "099c57ae-5d45-4f81-99de-718d8b5d6397",
+    "id": "cf40e39e-af61-44ea-8c63-6afbacac5a5a",
     "identifier": [
      {
       "system": "urn:uuid:4a2ac5fc-0c85-4223-baee-c2e254803974",
@@ -185,13 +185,13 @@
      "text": "codeine"
     },
     "patient": {
-     "reference": "urn:uuid:16ae660b-c59f-484d-b974-8bc4e385bcf5",
+     "reference": "urn:uuid:73f234a1-52e8-4f12-8771-faabe1e6595f",
      "display": "Example Patient"
     },
     "onsetDateTime": "2010-03-15",
     "recordedDate": "2014-01-03T10:25:00-05:00",
     "recorder": {
-     "reference": "urn:uuid:aaf5e8e4-1cc6-40b6-a4ab-71ef22d72ee7",
+     "reference": "urn:uuid:6dfa9dbb-3b1d-4193-8eb8-d06b1f4403bf",
      "display": "Henry Seven"
     },
     "reaction": [
@@ -233,12 +233,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><li id=\"AllergyIntoleranceObservation_1.1\"></li></div>"
     }
    },
-   "fullUrl": "urn:uuid:099c57ae-5d45-4f81-99de-718d8b5d6397"
+   "fullUrl": "urn:uuid:cf40e39e-af61-44ea-8c63-6afbacac5a5a"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "aaf5e8e4-1cc6-40b6-a4ab-71ef22d72ee7",
+    "id": "6dfa9dbb-3b1d-4193-8eb8-d06b1f4403bf",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -262,15 +262,15 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:aaf5e8e4-1cc6-40b6-a4ab-71ef22d72ee7"
+   "fullUrl": "urn:uuid:6dfa9dbb-3b1d-4193-8eb8-d06b1f4403bf"
   },
   {
    "resource": {
     "resourceType": "Provenance",
-    "id": "791e8a6b-3a8b-46f8-9870-0832782e47a9",
+    "id": "81ba72e3-c0f8-4b01-88cd-f81b7d9eae34",
     "target": [
      {
-      "reference": "urn:uuid:099c57ae-5d45-4f81-99de-718d8b5d6397"
+      "reference": "urn:uuid:cf40e39e-af61-44ea-8c63-6afbacac5a5a"
      }
     ],
     "recorded": "2014-01-03T10:25:00-05:00",
@@ -286,13 +286,13 @@
        ]
       },
       "who": {
-       "reference": "urn:uuid:aaf5e8e4-1cc6-40b6-a4ab-71ef22d72ee7",
+       "reference": "urn:uuid:6dfa9dbb-3b1d-4193-8eb8-d06b1f4403bf",
        "display": "Henry Seven"
       }
      }
     ]
    },
-   "fullUrl": "urn:uuid:791e8a6b-3a8b-46f8-9870-0832782e47a9"
+   "fullUrl": "urn:uuid:81ba72e3-c0f8-4b01-88cd-f81b7d9eae34"
   }
  ],
  "identifier": {

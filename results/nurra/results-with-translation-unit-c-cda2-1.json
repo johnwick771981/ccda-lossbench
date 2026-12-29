@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "b7228a15-c26f-43b7-ab7d-7e07881852d3",
+    "id": "72732b63-140f-44f6-88e8-4074b4f90ebb",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "results-with-translation-unit-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:14ebe4db-7e1e-4e61-b7d2-155da73a7183",
+     "reference": "urn:uuid:02fb72bf-9c52-448a-b0f2-253659837b92",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:7c38c3c3-7937-46c7-b6e4-250ee93f543c",
+     "reference": "urn:uuid:9c755917-1734-4b65-9451-cb6fca573c72",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,21 +56,21 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:bd0538d5-c094-4448-bc5d-128bcd827cf7"
+        "reference": "urn:uuid:23d3f97d-1991-433b-9681-b6c8941c0e13"
        },
        {
-        "reference": "urn:uuid:4872f1df-d665-4686-acb9-5af7af4ff69a"
+        "reference": "urn:uuid:959776d3-0648-4842-aed6-32651b022b6b"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:b7228a15-c26f-43b7-ab7d-7e07881852d3"
+   "fullUrl": "urn:uuid:72732b63-140f-44f6-88e8-4074b4f90ebb"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "14ebe4db-7e1e-4e61-b7d2-155da73a7183",
+    "id": "02fb72bf-9c52-448a-b0f2-253659837b92",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -104,12 +104,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:14ebe4db-7e1e-4e61-b7d2-155da73a7183"
+   "fullUrl": "urn:uuid:02fb72bf-9c52-448a-b0f2-253659837b92"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "f2f8a7e6-4515-44da-abc3-4c88d538a34b",
+    "id": "7e4f73f6-fc27-4d03-b6e1-5ce8d41e28ad",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -126,12 +126,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:f2f8a7e6-4515-44da-abc3-4c88d538a34b"
+   "fullUrl": "urn:uuid:7e4f73f6-fc27-4d03-b6e1-5ce8d41e28ad"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "7c38c3c3-7937-46c7-b6e4-250ee93f543c",
+    "id": "9c755917-1734-4b65-9451-cb6fca573c72",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -141,12 +141,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:7c38c3c3-7937-46c7-b6e4-250ee93f543c"
+   "fullUrl": "urn:uuid:9c755917-1734-4b65-9451-cb6fca573c72"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "bd0538d5-c094-4448-bc5d-128bcd827cf7",
+    "id": "23d3f97d-1991-433b-9681-b6c8941c0e13",
     "identifier": [
      {
       "system": "urn:uuid:f16043d8-8d93-41a1-9682-a6cc7215572c",
@@ -175,23 +175,23 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ebe4db-7e1e-4e61-b7d2-155da73a7183",
+     "reference": "urn:uuid:02fb72bf-9c52-448a-b0f2-253659837b92",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2013-10-20T09:08:00-05:00",
     "result": [
      {
-      "reference": "urn:uuid:4872f1df-d665-4686-acb9-5af7af4ff69a",
+      "reference": "urn:uuid:959776d3-0648-4842-aed6-32651b022b6b",
       "display": "Platelets [#/volume] in Blood"
      }
     ]
    },
-   "fullUrl": "urn:uuid:bd0538d5-c094-4448-bc5d-128bcd827cf7"
+   "fullUrl": "urn:uuid:23d3f97d-1991-433b-9681-b6c8941c0e13"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "4872f1df-d665-4686-acb9-5af7af4ff69a",
+    "id": "959776d3-0648-4842-aed6-32651b022b6b",
     "identifier": [
      {
       "system": "urn:uuid:f16043d8-8d93-41a1-9682-a6cc7215572c",
@@ -225,7 +225,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:14ebe4db-7e1e-4e61-b7d2-155da73a7183",
+     "reference": "urn:uuid:02fb72bf-9c52-448a-b0f2-253659837b92",
      "display": "Example Patient"
     },
     "effectivePeriod": {
@@ -270,7 +270,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"SomeReferenceGoesHere5\"><td>Platelets [#/volume] in Blood</td><td>152 THOUS/MCL</td><td>Normal</td><td>150-400</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:4872f1df-d665-4686-acb9-5af7af4ff69a"
+   "fullUrl": "urn:uuid:959776d3-0648-4842-aed6-32651b022b6b"
   }
  ],
  "identifier": {

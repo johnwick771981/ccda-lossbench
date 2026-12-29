@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "6511bbf0-2ef8-4451-85c0-676dc78fa987",
+    "id": "9f0d3eb0-0a55-4c0c-a5bd-ea3ae89457fa",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "withdrawn-patient-reported-oral-medication-no-brand-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:a893904b-58f4-462b-8dd6-e28891d6b7ce",
+     "reference": "urn:uuid:f16070ab-39c5-4428-93a6-db257e6ca04a",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:f348becf-64dd-415d-a15d-017ba43ba07c",
+     "reference": "urn:uuid:902880f3-a1ad-4830-9d56-e9b0e47d18d1",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,18 +56,18 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:ddf4c236-512d-434d-8c6f-0486fd2152be"
+        "reference": "urn:uuid:3e18c9bf-ac4b-4756-8b28-cb410925bfd3"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:6511bbf0-2ef8-4451-85c0-676dc78fa987"
+   "fullUrl": "urn:uuid:9f0d3eb0-0a55-4c0c-a5bd-ea3ae89457fa"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "a893904b-58f4-462b-8dd6-e28891d6b7ce",
+    "id": "f16070ab-39c5-4428-93a6-db257e6ca04a",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -101,12 +101,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:a893904b-58f4-462b-8dd6-e28891d6b7ce"
+   "fullUrl": "urn:uuid:f16070ab-39c5-4428-93a6-db257e6ca04a"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "b0c09668-8bf2-4384-ad33-db6a3a20a1a5",
+    "id": "85eceb50-f0b1-4907-88a3-95dbd8161111",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -123,12 +123,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:b0c09668-8bf2-4384-ad33-db6a3a20a1a5"
+   "fullUrl": "urn:uuid:85eceb50-f0b1-4907-88a3-95dbd8161111"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "f348becf-64dd-415d-a15d-017ba43ba07c",
+    "id": "902880f3-a1ad-4830-9d56-e9b0e47d18d1",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -138,12 +138,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:f348becf-64dd-415d-a15d-017ba43ba07c"
+   "fullUrl": "urn:uuid:902880f3-a1ad-4830-9d56-e9b0e47d18d1"
   },
   {
    "resource": {
     "resourceType": "MedicationStatement",
-    "id": "ddf4c236-512d-434d-8c6f-0486fd2152be",
+    "id": "3e18c9bf-ac4b-4756-8b28-cb410925bfd3",
     "identifier": [
      {
       "system": "urn:uuid:2d359e3f-f2cb-437d-b004-9324d077be4e",
@@ -162,7 +162,7 @@
      "text": "Echinacea angustifolia extract"
     },
     "subject": {
-     "reference": "urn:uuid:a893904b-58f4-462b-8dd6-e28891d6b7ce",
+     "reference": "urn:uuid:f16070ab-39c5-4428-93a6-db257e6ca04a",
      "display": "Example Patient"
     },
     "effectivePeriod": {
@@ -171,7 +171,7 @@
     },
     "dateAsserted": "2014-04-09",
     "informationSource": {
-     "reference": "urn:uuid:74b8d7db-b106-424d-b36e-2bb9cadf3094",
+     "reference": "urn:uuid:b9cbad35-b955-483b-a20a-901b5849d7c1",
      "display": "Heartly Sixer MD"
     },
     "dosage": [
@@ -206,12 +206,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_8\"><td><span id=\"MedicationName_8\">ECHINACEA ANGUSTIFOLIA Extract</span></td><td><span>Patient reports taking once daily</span></td><td><span>unknown</span></td><td>Apr-09-2014 -</td><td>Active</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:ddf4c236-512d-434d-8c6f-0486fd2152be"
+   "fullUrl": "urn:uuid:3e18c9bf-ac4b-4756-8b28-cb410925bfd3"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "74b8d7db-b106-424d-b36e-2bb9cadf3094",
+    "id": "b9cbad35-b955-483b-a20a-901b5849d7c1",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -249,15 +249,15 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:74b8d7db-b106-424d-b36e-2bb9cadf3094"
+   "fullUrl": "urn:uuid:b9cbad35-b955-483b-a20a-901b5849d7c1"
   },
   {
    "resource": {
     "resourceType": "Provenance",
-    "id": "51c60d5a-fb65-4d80-a998-53af86900bfa",
+    "id": "d46a2e8e-8a71-4f57-8b08-aab8df841e56",
     "target": [
      {
-      "reference": "urn:uuid:ddf4c236-512d-434d-8c6f-0486fd2152be"
+      "reference": "urn:uuid:3e18c9bf-ac4b-4756-8b28-cb410925bfd3"
      }
     ],
     "recorded": "2014-04-09",
@@ -273,13 +273,13 @@
        ]
       },
       "who": {
-       "reference": "urn:uuid:74b8d7db-b106-424d-b36e-2bb9cadf3094",
+       "reference": "urn:uuid:b9cbad35-b955-483b-a20a-901b5849d7c1",
        "display": "Heartly Sixer MD"
       }
      }
     ]
    },
-   "fullUrl": "urn:uuid:51c60d5a-fb65-4d80-a998-53af86900bfa"
+   "fullUrl": "urn:uuid:d46a2e8e-8a71-4f57-8b08-aab8df841e56"
   }
  ],
  "identifier": {

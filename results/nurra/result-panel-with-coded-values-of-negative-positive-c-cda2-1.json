@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "22396a55-f146-46f2-93b9-ca84fec63761",
+    "id": "ceb7962b-4368-4a34-b4c7-a4f394512a2c",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "result-panel-with-coded-values-of-negative-positive-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996",
+     "reference": "urn:uuid:400eba68-b813-4e73-9df8-c3eca83c76f9",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:268cc6fe-3cdb-4426-8617-f4644a28882e",
+     "reference": "urn:uuid:2ae50f73-c27a-450b-806a-0b43403a27f5",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,24 +56,24 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:dfafadcb-7f54-46ae-8db8-de2533cb4f4e"
+        "reference": "urn:uuid:c1820149-0760-4451-b748-305fb69d20e7"
        },
        {
-        "reference": "urn:uuid:81c52af1-5836-432c-8d2b-c4425815c055"
+        "reference": "urn:uuid:afb45bdd-d3e8-4ea6-a081-3a4f36a472ca"
        },
        {
-        "reference": "urn:uuid:51f8bb11-fed6-4add-bc48-65c50a8b7ce6"
+        "reference": "urn:uuid:e6b91953-7061-499b-b7ed-95355974e356"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:22396a55-f146-46f2-93b9-ca84fec63761"
+   "fullUrl": "urn:uuid:ceb7962b-4368-4a34-b4c7-a4f394512a2c"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "bb356a96-6607-4ac2-84c3-b61b36b9b996",
+    "id": "400eba68-b813-4e73-9df8-c3eca83c76f9",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -107,12 +107,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996"
+   "fullUrl": "urn:uuid:400eba68-b813-4e73-9df8-c3eca83c76f9"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "d0b7a0b2-a5ae-49d7-8bb2-ed07add6d313",
+    "id": "5fb31e55-f385-4526-9e55-2f5b850e755e",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -129,12 +129,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:d0b7a0b2-a5ae-49d7-8bb2-ed07add6d313"
+   "fullUrl": "urn:uuid:5fb31e55-f385-4526-9e55-2f5b850e755e"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "268cc6fe-3cdb-4426-8617-f4644a28882e",
+    "id": "2ae50f73-c27a-450b-806a-0b43403a27f5",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -144,12 +144,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:268cc6fe-3cdb-4426-8617-f4644a28882e"
+   "fullUrl": "urn:uuid:2ae50f73-c27a-450b-806a-0b43403a27f5"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "dfafadcb-7f54-46ae-8db8-de2533cb4f4e",
+    "id": "c1820149-0760-4451-b748-305fb69d20e7",
     "identifier": [
      {
       "system": "urn:uuid:b5684bf0-eb6f-46dd-9f2e-b6cbcc4196fd",
@@ -178,27 +178,27 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996",
+     "reference": "urn:uuid:400eba68-b813-4e73-9df8-c3eca83c76f9",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2013-10-22T14:26:00-05:00",
     "result": [
      {
-      "reference": "urn:uuid:81c52af1-5836-432c-8d2b-c4425815c055",
+      "reference": "urn:uuid:afb45bdd-d3e8-4ea6-a081-3a4f36a472ca",
       "display": "Chlamydia trachomatis rRNA [Presence] in Urine by NAA with probe detection"
      },
      {
-      "reference": "urn:uuid:51f8bb11-fed6-4add-bc48-65c50a8b7ce6",
+      "reference": "urn:uuid:e6b91953-7061-499b-b7ed-95355974e356",
       "display": "Neisseria gonorrhoeae rRNA [Presence] in Urine by NAA with probe detection"
      }
     ]
    },
-   "fullUrl": "urn:uuid:dfafadcb-7f54-46ae-8db8-de2533cb4f4e"
+   "fullUrl": "urn:uuid:c1820149-0760-4451-b748-305fb69d20e7"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "81c52af1-5836-432c-8d2b-c4425815c055",
+    "id": "afb45bdd-d3e8-4ea6-a081-3a4f36a472ca",
     "identifier": [
      {
       "system": "urn:uuid:5a6be91a-32d5-4d24-a8bd-07d10a3ef14d",
@@ -232,7 +232,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996",
+     "reference": "urn:uuid:400eba68-b813-4e73-9df8-c3eca83c76f9",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2013-10-22T14:26:00-05:00",
@@ -266,12 +266,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"LabResult3\"><td>Chlamydia trachomatis rRNA [Presence] in Urine by Probe and target\n\t\t\t\t\t\tamplification method R</td><td>Negative</td><td>Normal</td><td>Negative</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:81c52af1-5836-432c-8d2b-c4425815c055"
+   "fullUrl": "urn:uuid:afb45bdd-d3e8-4ea6-a081-3a4f36a472ca"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "51f8bb11-fed6-4add-bc48-65c50a8b7ce6",
+    "id": "e6b91953-7061-499b-b7ed-95355974e356",
     "identifier": [
      {
       "system": "urn:uuid:404bba0e-1c76-4265-afb5-1a57b55e128b",
@@ -305,7 +305,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996",
+     "reference": "urn:uuid:400eba68-b813-4e73-9df8-c3eca83c76f9",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2013-10-22T14:26:00-05:00",
@@ -339,7 +339,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"LabResult4\"><td>Neisseria gonorrhoeae rRNA [Presence] in Urine by Probe and target\n\t\t\t\t\t\tamplification method R</td><td>Positive</td><td>Abnormal</td><td>Negative</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:51f8bb11-fed6-4add-bc48-65c50a8b7ce6"
+   "fullUrl": "urn:uuid:e6b91953-7061-499b-b7ed-95355974e356"
   }
  ],
  "identifier": {

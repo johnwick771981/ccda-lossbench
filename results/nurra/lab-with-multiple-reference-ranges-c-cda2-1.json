@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "7c83a439-633d-4647-8844-e6b6adcbad50",
+    "id": "f7ff47bd-d7bb-4071-a100-1810c3fe3fda",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "lab-with-multiple-reference-ranges-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:281b88f9-4826-4bcb-ba7b-1b5404444a3d",
+     "reference": "urn:uuid:f3d7b8ce-bc69-472a-a1a2-02f7bc240a59",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:661273c6-83ef-4bf1-b547-1cd89374066f",
+     "reference": "urn:uuid:a72de14b-8641-43f6-b4be-83e9cfbd5def",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,21 +56,21 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:04708e8e-2648-487f-ac19-c8363cbaab7b"
+        "reference": "urn:uuid:f2d3bcd9-7fa3-421d-87fc-fa10ffc584b0"
        },
        {
-        "reference": "urn:uuid:cd9a405e-e956-45e7-9b43-15d1d7055fef"
+        "reference": "urn:uuid:e689e1e8-ed1d-4884-9d88-d187b82b9054"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:7c83a439-633d-4647-8844-e6b6adcbad50"
+   "fullUrl": "urn:uuid:f7ff47bd-d7bb-4071-a100-1810c3fe3fda"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "281b88f9-4826-4bcb-ba7b-1b5404444a3d",
+    "id": "f3d7b8ce-bc69-472a-a1a2-02f7bc240a59",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -104,12 +104,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:281b88f9-4826-4bcb-ba7b-1b5404444a3d"
+   "fullUrl": "urn:uuid:f3d7b8ce-bc69-472a-a1a2-02f7bc240a59"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "f20b27ca-6f9f-46b0-bc8e-6631cba9e6fa",
+    "id": "68be2648-190d-410c-ba0f-76152e61e306",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -126,12 +126,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:f20b27ca-6f9f-46b0-bc8e-6631cba9e6fa"
+   "fullUrl": "urn:uuid:68be2648-190d-410c-ba0f-76152e61e306"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "661273c6-83ef-4bf1-b547-1cd89374066f",
+    "id": "a72de14b-8641-43f6-b4be-83e9cfbd5def",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -141,12 +141,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:661273c6-83ef-4bf1-b547-1cd89374066f"
+   "fullUrl": "urn:uuid:a72de14b-8641-43f6-b4be-83e9cfbd5def"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "04708e8e-2648-487f-ac19-c8363cbaab7b",
+    "id": "f2d3bcd9-7fa3-421d-87fc-fa10ffc584b0",
     "identifier": [
      {
       "system": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66",
@@ -175,23 +175,23 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:281b88f9-4826-4bcb-ba7b-1b5404444a3d",
+     "reference": "urn:uuid:f3d7b8ce-bc69-472a-a1a2-02f7bc240a59",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2017-03-19T12:30:00-08:00",
     "result": [
      {
-      "reference": "urn:uuid:cd9a405e-e956-45e7-9b43-15d1d7055fef",
+      "reference": "urn:uuid:e689e1e8-ed1d-4884-9d88-d187b82b9054",
       "display": "Nuclear Ab [Titer] in Serum by Immunofluorescence"
      }
     ]
    },
-   "fullUrl": "urn:uuid:04708e8e-2648-487f-ac19-c8363cbaab7b"
+   "fullUrl": "urn:uuid:f2d3bcd9-7fa3-421d-87fc-fa10ffc584b0"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "cd9a405e-e956-45e7-9b43-15d1d7055fef",
+    "id": "e689e1e8-ed1d-4884-9d88-d187b82b9054",
     "identifier": [
      {
       "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
@@ -225,7 +225,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:281b88f9-4826-4bcb-ba7b-1b5404444a3d",
+     "reference": "urn:uuid:f3d7b8ce-bc69-472a-a1a2-02f7bc240a59",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2017-03-19T12:30:00-08:00",
@@ -251,7 +251,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"result1\"><td>Antinuclear Antibodies, IFA</td><td>Borderline, equal to 1:80</td><td>Negative: &lt;1:80 Borderline: 1:80 Positive: &gt;1:80</td><td>Abnormal</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:cd9a405e-e956-45e7-9b43-15d1d7055fef"
+   "fullUrl": "urn:uuid:e689e1e8-ed1d-4884-9d88-d187b82b9054"
   }
  ],
  "identifier": {

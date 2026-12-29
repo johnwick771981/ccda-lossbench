@@ -134,8 +134,9 @@ def _judge(record, resource, bundle, document_date):
 
 def _missing_note(record, bundle):
     words = [str(x).lower() for r in bundle.resources for x in leaves(r) if isinstance(x, str) and "<div" in x]
-    if any(record.label.lower() in w for w in words):
-        return "No structured record exists. The name appears only in narrative text, which software does not normally read."
+    name = record.label.lower().split()[0] if record.label else ""
+    if len(name) > 4 and any(name in w for w in words):
+        return "No structured record exists. The name still appears in narrative text, which software does not normally read."
     return "The whole record is missing from the output."
 
 

@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "5e956cfe-b44c-4456-9945-7b49f89531f2",
+    "id": "38869124-3da8-4063-bcdb-cd8419c57ab5",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "allergy-to-food-egg-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:dc8a3301-cfdc-474f-b6fd-c32cc65bad1a",
+     "reference": "urn:uuid:4eeb7196-082e-4a4e-9dbe-4d2944b76b8a",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:72602d7d-23d3-465c-96a8-0e7e80c604d0",
+     "reference": "urn:uuid:927d26bb-b5c9-4976-b8f7-30f93f97cb52",
      "display": "Example Clinic"
     },
     "section": [
@@ -54,18 +54,18 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:2f0775ff-60b4-4517-8a34-b99548149272"
+        "reference": "urn:uuid:c8a88839-ef3b-490c-bd20-cd02635a0a2a"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:5e956cfe-b44c-4456-9945-7b49f89531f2"
+   "fullUrl": "urn:uuid:38869124-3da8-4063-bcdb-cd8419c57ab5"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "dc8a3301-cfdc-474f-b6fd-c32cc65bad1a",
+    "id": "4eeb7196-082e-4a4e-9dbe-4d2944b76b8a",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -99,12 +99,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:dc8a3301-cfdc-474f-b6fd-c32cc65bad1a"
+   "fullUrl": "urn:uuid:4eeb7196-082e-4a4e-9dbe-4d2944b76b8a"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "935a21a5-f863-4c0b-98c3-1dbb2d0a2647",
+    "id": "d2f4cdab-1ce3-4db3-9cef-c6381340168b",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -121,12 +121,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:935a21a5-f863-4c0b-98c3-1dbb2d0a2647"
+   "fullUrl": "urn:uuid:d2f4cdab-1ce3-4db3-9cef-c6381340168b"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "72602d7d-23d3-465c-96a8-0e7e80c604d0",
+    "id": "927d26bb-b5c9-4976-b8f7-30f93f97cb52",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -136,7 +136,7 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:72602d7d-23d3-465c-96a8-0e7e80c604d0"
+   "fullUrl": "urn:uuid:927d26bb-b5c9-4976-b8f7-30f93f97cb52"
   },
   {
    "resource": {
@@ -146,7 +146,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
      ]
     },
-    "id": "2f0775ff-60b4-4517-8a34-b99548149272",
+    "id": "c8a88839-ef3b-490c-bd20-cd02635a0a2a",
     "identifier": [
      {
       "system": "urn:uuid:0fffb34f-c1e0-47c2-92af-c414a3ff21ec",
@@ -185,13 +185,13 @@
      "text": "Eggs (edible)"
     },
     "patient": {
-     "reference": "urn:uuid:dc8a3301-cfdc-474f-b6fd-c32cc65bad1a",
+     "reference": "urn:uuid:4eeb7196-082e-4a4e-9dbe-4d2944b76b8a",
      "display": "Example Patient"
     },
     "onsetDateTime": "1998",
     "recordedDate": "2014-01-04",
     "recorder": {
-     "reference": "urn:uuid:75d00bce-a501-4054-a649-6f838eb63b59",
+     "reference": "urn:uuid:0052ee9a-6e59-4d94-bd2a-11289c7282a7",
      "display": "Henry Seven"
     },
     "reaction": [
@@ -217,12 +217,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy5\"><td id=\"allergy5allergen\">Egg</td><td id=\"allergy5reaction\">Hives</td><td id=\"allergy5reactionseverity\">Moderate</td><td>Jan 4 2014</td><td>1998</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:2f0775ff-60b4-4517-8a34-b99548149272"
+   "fullUrl": "urn:uuid:c8a88839-ef3b-490c-bd20-cd02635a0a2a"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "75d00bce-a501-4054-a649-6f838eb63b59",
+    "id": "0052ee9a-6e59-4d94-bd2a-11289c7282a7",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -246,15 +246,15 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:75d00bce-a501-4054-a649-6f838eb63b59"
+   "fullUrl": "urn:uuid:0052ee9a-6e59-4d94-bd2a-11289c7282a7"
   },
   {
    "resource": {
     "resourceType": "Provenance",
-    "id": "2e897461-644c-4720-8526-96ec35711947",
+    "id": "3655f4c5-edea-4a4d-a5eb-5a14da700e65",
     "target": [
      {
-      "reference": "urn:uuid:2f0775ff-60b4-4517-8a34-b99548149272"
+      "reference": "urn:uuid:c8a88839-ef3b-490c-bd20-cd02635a0a2a"
      }
     ],
     "recorded": "2014-01-04",
@@ -270,13 +270,13 @@
        ]
       },
       "who": {
-       "reference": "urn:uuid:75d00bce-a501-4054-a649-6f838eb63b59",
+       "reference": "urn:uuid:0052ee9a-6e59-4d94-bd2a-11289c7282a7",
        "display": "Henry Seven"
       }
      }
     ]
    },
-   "fullUrl": "urn:uuid:2e897461-644c-4720-8526-96ec35711947"
+   "fullUrl": "urn:uuid:3655f4c5-edea-4a4d-a5eb-5a14da700e65"
   }
  ],
  "identifier": {

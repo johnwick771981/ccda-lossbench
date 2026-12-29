@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "37079058-2a2e-43aa-b0d1-d8a8d75d82d3",
+    "id": "57e096f5-0779-46c2-830b-2a72dc2e8232",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "result-with-lab-location-c-cdar2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:a13cc1dc-cd30-4b13-9849-201f6e7091fb",
+     "reference": "urn:uuid:441e5e42-d85c-474c-8180-391d614fa845",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:c795e2bd-d6e9-44bf-ba74-a8d6a7375246",
+     "reference": "urn:uuid:836f83c0-cae0-4ec7-9e97-d12a1cb0d053",
      "display": "Example Clinic"
     },
     "section": [
@@ -54,21 +54,21 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:2d51e83f-ff50-4be0-b523-087dfcedfcd0"
+        "reference": "urn:uuid:e4ad7100-e4ff-4a58-8c36-6b6ad5eeb89c"
        },
        {
-        "reference": "urn:uuid:725c813c-99fb-401a-a908-b2bd43a4fd0f"
+        "reference": "urn:uuid:05dad52e-92fe-441b-b3a7-dcfe80f50c96"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:37079058-2a2e-43aa-b0d1-d8a8d75d82d3"
+   "fullUrl": "urn:uuid:57e096f5-0779-46c2-830b-2a72dc2e8232"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "a13cc1dc-cd30-4b13-9849-201f6e7091fb",
+    "id": "441e5e42-d85c-474c-8180-391d614fa845",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -102,12 +102,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:a13cc1dc-cd30-4b13-9849-201f6e7091fb"
+   "fullUrl": "urn:uuid:441e5e42-d85c-474c-8180-391d614fa845"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "fc8b441b-e754-4c8c-9a6c-398152481af6",
+    "id": "ca65a7b6-c81c-4b21-b389-51adbcbf9873",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -124,12 +124,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:fc8b441b-e754-4c8c-9a6c-398152481af6"
+   "fullUrl": "urn:uuid:ca65a7b6-c81c-4b21-b389-51adbcbf9873"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "c795e2bd-d6e9-44bf-ba74-a8d6a7375246",
+    "id": "836f83c0-cae0-4ec7-9e97-d12a1cb0d053",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -139,12 +139,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:c795e2bd-d6e9-44bf-ba74-a8d6a7375246"
+   "fullUrl": "urn:uuid:836f83c0-cae0-4ec7-9e97-d12a1cb0d053"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "2d51e83f-ff50-4be0-b523-087dfcedfcd0",
+    "id": "e4ad7100-e4ff-4a58-8c36-6b6ad5eeb89c",
     "identifier": [
      {
       "system": "urn:oid:1.3.6.1.4.1.22812.20.1.1.4.5",
@@ -172,27 +172,27 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a13cc1dc-cd30-4b13-9849-201f6e7091fb",
+     "reference": "urn:uuid:441e5e42-d85c-474c-8180-391d614fa845",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2015-06-22",
     "resultsInterpreter": [
      {
-      "reference": "urn:uuid:cdd73836-9712-4e62-9782-bacab3ddf25c"
+      "reference": "urn:uuid:8f4efc92-946e-4010-9d6d-6856c8d78776"
      }
     ],
     "result": [
      {
-      "reference": "urn:uuid:725c813c-99fb-401a-a908-b2bd43a4fd0f"
+      "reference": "urn:uuid:05dad52e-92fe-441b-b3a7-dcfe80f50c96"
      }
     ]
    },
-   "fullUrl": "urn:uuid:2d51e83f-ff50-4be0-b523-087dfcedfcd0"
+   "fullUrl": "urn:uuid:e4ad7100-e4ff-4a58-8c36-6b6ad5eeb89c"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "725c813c-99fb-401a-a908-b2bd43a4fd0f",
+    "id": "05dad52e-92fe-441b-b3a7-dcfe80f50c96",
     "identifier": [
      {
       "system": "urn:oid:1.3.6.1.4.1.22812.20.1.1.4.5",
@@ -225,7 +225,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a13cc1dc-cd30-4b13-9849-201f6e7091fb",
+     "reference": "urn:uuid:441e5e42-d85c-474c-8180-391d614fa845",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2015-06-22",
@@ -256,7 +256,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"_13a52df8-79ed-4689-a9da-14c5905de830\"><td></td><td><span id=\"_ea838e08-d5eb-4ed4-a176-e5f9a831a780\" class=\"xSecondary\">Specific gravity of Urine by Test strip</span><span class=\"xSecondary\">1.015</span></td><td><span class=\"xLabel xSecondary\">Range:</span><p id=\"_08b7d0ee-aff1-4144-a3a5-c89d56d855ad\"><span class=\"xSecondary\">1.005</span><span class=\"xSecondary\">-</span><span class=\"xSecondary\">1.030</span></p></td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:725c813c-99fb-401a-a908-b2bd43a4fd0f"
+   "fullUrl": "urn:uuid:05dad52e-92fe-441b-b3a7-dcfe80f50c96"
   }
  ],
  "identifier": {

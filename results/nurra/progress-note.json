@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "b1449f17-cca2-493f-ba7c-cfef58ee5fe8",
+    "id": "f49e7f88-c6f9-4e52-ba34-7db3570a8a41",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19",
      "value": "999022"
@@ -15,7 +15,7 @@
      {
       "mode": "legal",
       "party": {
-       "reference": "urn:uuid:db0d9a1b-d831-4fa2-88d3-25e156d2d030",
+       "reference": "urn:uuid:de807273-57d9-4520-96b2-08a125ec378a",
        "display": "Henry Seven"
       },
       "time": "2005-03-29T22:44:11-05:00"
@@ -23,7 +23,7 @@
      {
       "mode": "professional",
       "party": {
-       "reference": "urn:uuid:2ee7bb2a-ea93-4c4e-bec2-095dbfab32f4",
+       "reference": "urn:uuid:d93dc267-3b16-45b4-8aa3-41f81be7696d",
        "display": "Henry Seven"
       },
       "time": "2005-03-29T22:44:11-05:00"
@@ -33,13 +33,13 @@
      {
       "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/DataEntererExtension",
       "valueReference": {
-       "reference": "urn:uuid:25c8a400-0954-4a33-808f-b0ddff8c31e5"
+       "reference": "urn:uuid:e1158214-1131-4f27-8de9-a13a85f9c1e0"
       }
      },
      {
       "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
       "valueReference": {
-       "reference": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651"
+       "reference": "urn:uuid:5141ad6a-42e8-47c1-ab89-c691fc970577"
       }
      },
      {
@@ -63,19 +63,19 @@
      {
       "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
       "valueReference": {
-       "reference": "urn:uuid:cf5d8275-ba0b-4f32-a824-cf59eb422473"
+       "reference": "urn:uuid:31a75f09-d542-436c-8c16-0e52d70ea276"
       }
      },
      {
       "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
       "valueReference": {
-       "reference": "urn:uuid:1be6ef7a-11e8-4023-9417-4d4c450660c5"
+       "reference": "urn:uuid:c0b9e291-81ef-4784-8965-15261a2cba00"
       }
      },
      {
       "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/OrderExtension",
       "valueReference": {
-       "reference": "urn:uuid:1dfe5761-fa24-4a98-a63f-78375bbf9655"
+       "reference": "urn:uuid:71d50988-040f-4ef8-b4ae-164cc93df83a"
       }
      }
     ],
@@ -90,7 +90,7 @@
      "text": "Progress note"
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "date": "2005-03-29T17:15:04-05:00",
@@ -102,11 +102,11 @@
     "title": "Progress Note",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:96e75168-bd60-4915-bbd5-7027c2c41f16",
+     "reference": "urn:uuid:69555be7-46f0-4935-8fd8-0be6a9449da8",
      "display": "Good Health Clinic"
     },
     "encounter": {
-     "reference": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9"
+     "reference": "urn:uuid:f7267418-a9b3-451c-9ad0-6ccb50d152bb"
     },
     "section": [
      {
@@ -313,12 +313,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:b1449f17-cca2-493f-ba7c-cfef58ee5fe8"
+   "fullUrl": "urn:uuid:f49e7f88-c6f9-4e52-ba34-7db3570a8a41"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+    "id": "aa9b6c17-6392-49a9-a100-09df13f07eed",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19",
@@ -472,7 +472,7 @@
      }
     ],
     "managingOrganization": {
-     "reference": "urn:uuid:8d94a9c1-71ee-456d-adf9-c35f6bd537b8",
+     "reference": "urn:uuid:1ef141db-c482-4af0-bfaa-72d3b470c228",
      "display": "Good Health Clinic"
     },
     "extension": [
@@ -534,12 +534,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2"
+   "fullUrl": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "8d94a9c1-71ee-456d-adf9-c35f6bd537b8",
+    "id": "1ef141db-c482-4af0-bfaa-72d3b470c228",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -567,12 +567,12 @@
     ],
     "active": true
    },
-   "fullUrl": "urn:uuid:8d94a9c1-71ee-456d-adf9-c35f6bd537b8"
+   "fullUrl": "urn:uuid:1ef141db-c482-4af0-bfaa-72d3b470c228"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "1dd1adf9-5fa5-40ff-b81b-c8273dd79651",
+    "id": "5141ad6a-42e8-47c1-ab89-c691fc970577",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -607,14 +607,14 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651"
+   "fullUrl": "urn:uuid:5141ad6a-42e8-47c1-ab89-c691fc970577"
   },
   {
    "resource": {
     "resourceType": "RelatedPerson",
-    "id": "9383e5c4-7cec-400c-9b66-6d0434b44805",
+    "id": "165bff1b-ad2e-41eb-88e9-cd831ed2d872",
     "patient": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "relationship": [
@@ -639,12 +639,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:9383e5c4-7cec-400c-9b66-6d0434b44805"
+   "fullUrl": "urn:uuid:165bff1b-ad2e-41eb-88e9-cd831ed2d872"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "db0d9a1b-d831-4fa2-88d3-25e156d2d030",
+    "id": "de807273-57d9-4520-96b2-08a125ec378a",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19",
@@ -679,12 +679,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:db0d9a1b-d831-4fa2-88d3-25e156d2d030"
+   "fullUrl": "urn:uuid:de807273-57d9-4520-96b2-08a125ec378a"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "25c8a400-0954-4a33-808f-b0ddff8c31e5",
+    "id": "e1158214-1131-4f27-8de9-a13a85f9c1e0",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -719,12 +719,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:25c8a400-0954-4a33-808f-b0ddff8c31e5"
+   "fullUrl": "urn:uuid:e1158214-1131-4f27-8de9-a13a85f9c1e0"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "96e75168-bd60-4915-bbd5-7027c2c41f16",
+    "id": "69555be7-46f0-4935-8fd8-0be6a9449da8",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -753,12 +753,12 @@
     ],
     "active": true
    },
-   "fullUrl": "urn:uuid:96e75168-bd60-4915-bbd5-7027c2c41f16"
+   "fullUrl": "urn:uuid:69555be7-46f0-4935-8fd8-0be6a9449da8"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "cf5d8275-ba0b-4f32-a824-cf59eb422473",
+    "id": "31a75f09-d542-436c-8c16-0e52d70ea276",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19",
@@ -785,12 +785,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:cf5d8275-ba0b-4f32-a824-cf59eb422473"
+   "fullUrl": "urn:uuid:31a75f09-d542-436c-8c16-0e52d70ea276"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "1be6ef7a-11e8-4023-9417-4d4c450660c5",
+    "id": "c0b9e291-81ef-4784-8965-15261a2cba00",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19",
@@ -817,12 +817,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:1be6ef7a-11e8-4023-9417-4d4c450660c5"
+   "fullUrl": "urn:uuid:c0b9e291-81ef-4784-8965-15261a2cba00"
   },
   {
    "resource": {
     "resourceType": "Condition",
-    "id": "acbd5d4f-bada-4c62-9c52-227d7315b828",
+    "id": "35b8b0c1-0c93-487e-b3fc-d715e0bb71e9",
     "identifier": [
      {
       "system": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66",
@@ -868,18 +868,18 @@
      "text": "Type II diabetes mellitus with ulcer (disorder)"
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "onsetDateTime": "2000-07-03",
     "recordedDate": "2013-07-30"
    },
-   "fullUrl": "urn:uuid:acbd5d4f-bada-4c62-9c52-227d7315b828"
+   "fullUrl": "urn:uuid:35b8b0c1-0c93-487e-b3fc-d715e0bb71e9"
   },
   {
    "resource": {
     "resourceType": "Condition",
-    "id": "9c1e373a-2ff3-40e6-a54e-40d4cd9ca090",
+    "id": "ab497283-0254-4d80-ad0a-b6c06e7f073f",
     "identifier": [
      {
       "system": "urn:uuid:11d088a8-b957-401c-8ee0-3bd20a772fc0",
@@ -925,18 +925,18 @@
      "text": "Mixed asthma"
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "onsetDateTime": "2007-04-14",
     "recordedDate": "2007-04-14T15:15:00-08:00"
    },
-   "fullUrl": "urn:uuid:9c1e373a-2ff3-40e6-a54e-40d4cd9ca090"
+   "fullUrl": "urn:uuid:ab497283-0254-4d80-ad0a-b6c06e7f073f"
   },
   {
    "resource": {
     "resourceType": "Condition",
-    "id": "c99d8b80-c0dc-4db7-abd0-0d07ff5ba941",
+    "id": "86e34b37-186a-40ca-b45d-075bf9f5c474",
     "identifier": [
      {
       "system": "urn:uuid:10506b4d-c30a-4220-8bec-97bff9568fd1",
@@ -982,7 +982,7 @@
      "text": "Pneumonia"
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "onsetPeriod": {
@@ -991,7 +991,7 @@
     },
     "recordedDate": "1998-03-16T10:30:00-08:00"
    },
-   "fullUrl": "urn:uuid:c99d8b80-c0dc-4db7-abd0-0d07ff5ba941"
+   "fullUrl": "urn:uuid:86e34b37-186a-40ca-b45d-075bf9f5c474"
   },
   {
    "resource": {
@@ -1001,7 +1001,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
      ]
     },
-    "id": "58b7490e-9f96-4d04-847e-1989845b2d42",
+    "id": "c05d7492-95f5-4d1e-9dd5-536edb432ea1",
     "identifier": [
      {
       "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
@@ -1037,13 +1037,13 @@
      "text": "Penicillin"
     },
     "patient": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "onsetDateTime": "1998-05-01",
     "recordedDate": "1998-05-01T11:45:00-08:00",
     "recorder": {
-     "reference": "urn:uuid:75319a06-d179-4797-bf9a-795642aed01b",
+     "reference": "urn:uuid:2867fc4f-7610-42d6-9c4b-8d372129eae5",
      "display": "Patricia Patty Primary M.D."
     },
     "reaction": [
@@ -1065,7 +1065,7 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:58b7490e-9f96-4d04-847e-1989845b2d42"
+   "fullUrl": "urn:uuid:c05d7492-95f5-4d1e-9dd5-536edb432ea1"
   },
   {
    "resource": {
@@ -1075,7 +1075,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
      ]
     },
-    "id": "44151436-5e0a-4adf-906d-4262351d006d",
+    "id": "2f97d8e9-d707-4abb-8fe5-d31527049e3b",
     "identifier": [
      {
       "system": "urn:uuid:901db0f8-9355-4794-81cd-fd951ef07917",
@@ -1111,7 +1111,7 @@
      "text": "codeine"
     },
     "patient": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "recordedDate": "1998-05-01T11:45:00-08:00",
@@ -1133,12 +1133,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:44151436-5e0a-4adf-906d-4262351d006d"
+   "fullUrl": "urn:uuid:2f97d8e9-d707-4abb-8fe5-d31527049e3b"
   },
   {
    "resource": {
     "resourceType": "MedicationStatement",
-    "id": "b1d662c6-e10b-4c58-a7e4-f1b86310332e",
+    "id": "06a73848-d11d-4c59-b6d4-5f48abcb1a9d",
     "identifier": [
      {
       "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66",
@@ -1157,7 +1157,7 @@
      "text": "albuterol 0.09 MG/ACTUAT [Proventil]"
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectivePeriod": {
@@ -1204,12 +1204,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:b1d662c6-e10b-4c58-a7e4-f1b86310332e"
+   "fullUrl": "urn:uuid:06a73848-d11d-4c59-b6d4-5f48abcb1a9d"
   },
   {
    "resource": {
     "resourceType": "MedicationStatement",
-    "id": "b3f3b932-551d-457c-8cf2-a84a99f082ed",
+    "id": "d74c2514-415d-41bf-b3ba-0708a4589bd4",
     "identifier": [
      {
       "system": "urn:uuid:6c844c75-aa34-411c-b7bd-5e4a9f206e29",
@@ -1228,7 +1228,7 @@
      "text": "atenolol 25 MG Oral Tablet"
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectivePeriod": {
@@ -1275,12 +1275,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:b3f3b932-551d-457c-8cf2-a84a99f082ed"
+   "fullUrl": "urn:uuid:d74c2514-415d-41bf-b3ba-0708a4589bd4"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "592ced33-4366-4a56-ada1-29bc193e5372",
+    "id": "d6913cae-54cd-4ab7-9a87-d676021e92da",
     "identifier": [
      {
       "system": "urn:uuid:31b73bd0-cffc-4599-902e-dbe54bc56cb4",
@@ -1309,28 +1309,28 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2012-09-10",
     "hasMember": [
      {
-      "reference": "urn:uuid:98c178de-bce0-4521-9137-b6807f17d46f"
+      "reference": "urn:uuid:e18a3b0c-2a0c-498c-8f4a-4f52ded41f9d"
      },
      {
-      "reference": "urn:uuid:d11c25f2-d616-4a27-b8da-cd28a417a309"
+      "reference": "urn:uuid:bc6125d4-1254-4923-aaf6-44d772ec159d"
      },
      {
-      "reference": "urn:uuid:c98289fb-fdef-4509-b961-9a19b5f0809c"
+      "reference": "urn:uuid:e2a4a9d0-2117-4f48-b3f6-bfccf2b62cf4"
      }
     ]
    },
-   "fullUrl": "urn:uuid:592ced33-4366-4a56-ada1-29bc193e5372"
+   "fullUrl": "urn:uuid:d6913cae-54cd-4ab7-9a87-d676021e92da"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "98c178de-bce0-4521-9137-b6807f17d46f",
+    "id": "e18a3b0c-2a0c-498c-8f4a-4f52ded41f9d",
     "identifier": [
      {
       "system": "urn:uuid:ed9589fd-fda0-41f7-a3d0-dc537554f5c2",
@@ -1364,7 +1364,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2012-09-10",
@@ -1386,12 +1386,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:98c178de-bce0-4521-9137-b6807f17d46f"
+   "fullUrl": "urn:uuid:e18a3b0c-2a0c-498c-8f4a-4f52ded41f9d"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "d11c25f2-d616-4a27-b8da-cd28a417a309",
+    "id": "bc6125d4-1254-4923-aaf6-44d772ec159d",
     "identifier": [
      {
       "system": "urn:uuid:f4e729e2-a97f-4a7e-8e23-c92f9b6b55cf",
@@ -1425,7 +1425,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2012-09-10",
@@ -1447,12 +1447,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:d11c25f2-d616-4a27-b8da-cd28a417a309"
+   "fullUrl": "urn:uuid:bc6125d4-1254-4923-aaf6-44d772ec159d"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "c98289fb-fdef-4509-b961-9a19b5f0809c",
+    "id": "e2a4a9d0-2117-4f48-b3f6-bfccf2b62cf4",
     "status": "final",
     "identifier": [
      {
@@ -1481,7 +1481,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2012-09-10",
@@ -1555,12 +1555,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:c98289fb-fdef-4509-b961-9a19b5f0809c"
+   "fullUrl": "urn:uuid:e2a4a9d0-2117-4f48-b3f6-bfccf2b62cf4"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "f93fd89e-8e32-448a-9ccb-3177e96c2594",
+    "id": "88603dd7-99d4-456e-b5f0-2b495253ca84",
     "identifier": [
      {
       "system": "urn:uuid:24f6ad18-c512-40fc-82bd-1e131aa9e52b",
@@ -1589,28 +1589,28 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2011-09-01",
     "hasMember": [
      {
-      "reference": "urn:uuid:d72fc9f8-7897-46a7-8ea8-2ea26a8e5c6f"
+      "reference": "urn:uuid:a7ad8f81-5ab1-466e-ac04-6b0843c283a5"
      },
      {
-      "reference": "urn:uuid:8adcf488-37a2-412d-8778-a13e4fbbee30"
+      "reference": "urn:uuid:93aec53c-4e19-46ed-be47-20dbbcf755d6"
      },
      {
-      "reference": "urn:uuid:52ba6c73-efc4-4cbd-99b5-9c982103b8c1"
+      "reference": "urn:uuid:5b30530f-38f3-4c19-8ead-4284e61bd000"
      }
     ]
    },
-   "fullUrl": "urn:uuid:f93fd89e-8e32-448a-9ccb-3177e96c2594"
+   "fullUrl": "urn:uuid:88603dd7-99d4-456e-b5f0-2b495253ca84"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "d72fc9f8-7897-46a7-8ea8-2ea26a8e5c6f",
+    "id": "a7ad8f81-5ab1-466e-ac04-6b0843c283a5",
     "identifier": [
      {
       "system": "urn:uuid:05c047cd-28c3-41cd-be6c-56f8cc0c3f2f",
@@ -1644,7 +1644,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2011-09-01",
@@ -1666,12 +1666,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:d72fc9f8-7897-46a7-8ea8-2ea26a8e5c6f"
+   "fullUrl": "urn:uuid:a7ad8f81-5ab1-466e-ac04-6b0843c283a5"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "8adcf488-37a2-412d-8778-a13e4fbbee30",
+    "id": "93aec53c-4e19-46ed-be47-20dbbcf755d6",
     "identifier": [
      {
       "system": "urn:uuid:21b0f3d5-7d07-4f4f-ad7e-c33dc2ca3835",
@@ -1705,7 +1705,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2011-09-01",
@@ -1727,12 +1727,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:8adcf488-37a2-412d-8778-a13e4fbbee30"
+   "fullUrl": "urn:uuid:93aec53c-4e19-46ed-be47-20dbbcf755d6"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "52ba6c73-efc4-4cbd-99b5-9c982103b8c1",
+    "id": "5b30530f-38f3-4c19-8ead-4284e61bd000",
     "status": "final",
     "identifier": [
      {
@@ -1761,7 +1761,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2011-09-01",
@@ -1835,12 +1835,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:52ba6c73-efc4-4cbd-99b5-9c982103b8c1"
+   "fullUrl": "urn:uuid:5b30530f-38f3-4c19-8ead-4284e61bd000"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "9b6a3437-5802-4be8-800d-4af04d521536",
+    "id": "73bf1b44-d66c-41a3-b48e-099ec5bcce18",
     "identifier": [
      {
       "system": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66",
@@ -1869,39 +1869,39 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
     "result": [
      {
-      "reference": "urn:uuid:4a2d2d03-a612-4eb1-8bb1-87cd51a4c1ea",
+      "reference": "urn:uuid:06ca6758-42e6-4e84-b597-16d13d12df20",
       "display": "Hemoglobin"
      },
      {
-      "reference": "urn:uuid:ba99df36-a69f-4d43-bda3-169035ef90ec",
+      "reference": "urn:uuid:fe37bbf6-baf4-450b-aa5c-32118ffe140b",
       "display": "Leukocytes"
      },
      {
-      "reference": "urn:uuid:55e14a73-654e-4749-b13e-3cc53bd1d77e",
+      "reference": "urn:uuid:f3572155-fbda-4ec6-a68b-4a445fb921e5",
       "display": "Platelets"
      },
      {
-      "reference": "urn:uuid:572411db-ddfe-4f8e-a8b8-5fb70d958e5d",
+      "reference": "urn:uuid:2b8fc2b6-8697-4b97-9147-72a6b53bd0d4",
       "display": "Hematocrit"
      },
      {
-      "reference": "urn:uuid:488c8e8f-173a-4f6a-a344-cf7a15dd50ca",
+      "reference": "urn:uuid:6e2bc235-e556-4d82-9f69-5d0ed0e8a301",
       "display": "Erythrocytes"
      }
     ]
    },
-   "fullUrl": "urn:uuid:9b6a3437-5802-4be8-800d-4af04d521536"
+   "fullUrl": "urn:uuid:73bf1b44-d66c-41a3-b48e-099ec5bcce18"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "4a2d2d03-a612-4eb1-8bb1-87cd51a4c1ea",
+    "id": "06ca6758-42e6-4e84-b597-16d13d12df20",
     "identifier": [
      {
       "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
@@ -1935,7 +1935,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -1973,12 +1973,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:4a2d2d03-a612-4eb1-8bb1-87cd51a4c1ea"
+   "fullUrl": "urn:uuid:06ca6758-42e6-4e84-b597-16d13d12df20"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "ba99df36-a69f-4d43-bda3-169035ef90ec",
+    "id": "fe37bbf6-baf4-450b-aa5c-32118ffe140b",
     "identifier": [
      {
       "system": "urn:uuid:a69b3d60-2ffd-4440-958b-72b3335ff35f",
@@ -2012,7 +2012,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2050,12 +2050,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:ba99df36-a69f-4d43-bda3-169035ef90ec"
+   "fullUrl": "urn:uuid:fe37bbf6-baf4-450b-aa5c-32118ffe140b"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "55e14a73-654e-4749-b13e-3cc53bd1d77e",
+    "id": "f3572155-fbda-4ec6-a68b-4a445fb921e5",
     "identifier": [
      {
       "system": "urn:uuid:ef5c1c58-4665-4556-a8e8-6e720d82f572",
@@ -2089,7 +2089,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2131,12 +2131,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"result3\">Platelets</td></div>"
     }
    },
-   "fullUrl": "urn:uuid:55e14a73-654e-4749-b13e-3cc53bd1d77e"
+   "fullUrl": "urn:uuid:f3572155-fbda-4ec6-a68b-4a445fb921e5"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "572411db-ddfe-4f8e-a8b8-5fb70d958e5d",
+    "id": "2b8fc2b6-8697-4b97-9147-72a6b53bd0d4",
     "identifier": [
      {
       "system": "urn:uuid:7c0704bb-9c40-41b5-9c7d-26b2d59e234f",
@@ -2170,7 +2170,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2212,12 +2212,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"result4\">Hematocrit</td></div>"
     }
    },
-   "fullUrl": "urn:uuid:572411db-ddfe-4f8e-a8b8-5fb70d958e5d"
+   "fullUrl": "urn:uuid:2b8fc2b6-8697-4b97-9147-72a6b53bd0d4"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "488c8e8f-173a-4f6a-a344-cf7a15dd50ca",
+    "id": "6e2bc235-e556-4d82-9f69-5d0ed0e8a301",
     "identifier": [
      {
       "system": "urn:uuid:bccd6fc9-0c7f-455e-8616-923ed0d04d09",
@@ -2251,7 +2251,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2013-03-11T08:30:00-08:00",
@@ -2289,12 +2289,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:488c8e8f-173a-4f6a-a344-cf7a15dd50ca"
+   "fullUrl": "urn:uuid:6e2bc235-e556-4d82-9f69-5d0ed0e8a301"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "9a3a1709-9665-47a7-86da-c54d10fd3631",
+    "id": "c9094e88-6d30-4c54-a4ba-0eff0f8eb6a7",
     "identifier": [
      {
       "system": "urn:uuid:122ed3ae-6d9e-43d0-bfa2-434ea34b1426",
@@ -2323,23 +2323,23 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2008-03-20T09:30:00-08:00",
     "result": [
      {
-      "reference": "urn:uuid:18a30e55-7b00-4c52-a24c-c38095addf02",
+      "reference": "urn:uuid:c43542cb-7898-4c16-9092-3cda8db001e1",
       "display": "Urea nitrogen, Serum"
      }
     ]
    },
-   "fullUrl": "urn:uuid:9a3a1709-9665-47a7-86da-c54d10fd3631"
+   "fullUrl": "urn:uuid:c9094e88-6d30-4c54-a4ba-0eff0f8eb6a7"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "18a30e55-7b00-4c52-a24c-c38095addf02",
+    "id": "c43542cb-7898-4c16-9092-3cda8db001e1",
     "identifier": [
      {
       "system": "urn:uuid:aed821af-3330-4138-97f0-e84dfe5f3c35",
@@ -2373,7 +2373,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "effectiveDateTime": "2008-03-20T09:30:00-08:00",
@@ -2386,7 +2386,7 @@
      ]
     }
    },
-   "fullUrl": "urn:uuid:18a30e55-7b00-4c52-a24c-c38095addf02"
+   "fullUrl": "urn:uuid:c43542cb-7898-4c16-9092-3cda8db001e1"
   },
   {
    "resource": {
@@ -2396,7 +2396,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-goal"
      ]
     },
-    "id": "12a076fe-8351-4165-9c97-9391f53c6872",
+    "id": "9d80cf67-1098-4015-851a-53fc8cd5ba2e",
     "identifier": [
      {
       "system": "urn:uuid:9b56c25d-9104-45ee-9fa4-e0f3afaa01c1",
@@ -2415,11 +2415,11 @@
      "text": "Weight loss"
     },
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "expressedBy": {
-     "reference": "urn:uuid:9d16a9a6-a8d1-47fc-bdb2-fb26f9e8e293"
+     "reference": "urn:uuid:854e398d-588d-45ed-811a-e9bdb73a91fa"
     },
     "priority": {
      "coding": [
@@ -2436,12 +2436,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Care Goal: Weight loss from baseline weight 10%</p></div>"
     }
    },
-   "fullUrl": "urn:uuid:12a076fe-8351-4165-9c97-9391f53c6872"
+   "fullUrl": "urn:uuid:9d80cf67-1098-4015-851a-53fc8cd5ba2e"
   },
   {
    "resource": {
     "resourceType": "Location",
-    "id": "38fbf5bc-a524-41c4-97bd-6e9828bd448e",
+    "id": "0a88ed3a-c41d-4c6f-842d-fd4c2dfadae9",
     "status": "active",
     "mode": "instance",
     "name": "Good Health Clinic",
@@ -2461,12 +2461,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:38fbf5bc-a524-41c4-97bd-6e9828bd448e"
+   "fullUrl": "urn:uuid:0a88ed3a-c41d-4c6f-842d-fd4c2dfadae9"
   },
   {
    "resource": {
     "resourceType": "Encounter",
-    "id": "46a2656a-97ed-48f1-abfc-d9505b1081e9",
+    "id": "f7267418-a9b3-451c-9ad0-6ccb50d152bb",
     "identifier": [
      {
       "value": "2.16.840.1.113883.19:9937012"
@@ -2497,23 +2497,23 @@
     "location": [
      {
       "location": {
-       "reference": "urn:uuid:38fbf5bc-a524-41c4-97bd-6e9828bd448e",
+       "reference": "urn:uuid:0a88ed3a-c41d-4c6f-842d-fd4c2dfadae9",
        "display": "Good Health Clinic"
       },
       "status": "completed"
      }
     ],
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     }
    },
-   "fullUrl": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9"
+   "fullUrl": "urn:uuid:f7267418-a9b3-451c-9ad0-6ccb50d152bb"
   },
   {
    "resource": {
     "resourceType": "DocumentReference",
-    "id": "ca30e63b-78ca-4364-a979-bf4d95be1f8d",
+    "id": "6f141bbf-74e5-4818-8587-fa43d91de9a4",
     "status": "current",
     "type": {
      "coding": [
@@ -2537,7 +2537,7 @@
      }
     ],
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "content": [
@@ -2558,24 +2558,24 @@
     "context": {
      "encounter": [
       {
-       "reference": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9",
+       "reference": "urn:uuid:f7267418-a9b3-451c-9ad0-6ccb50d152bb",
        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
       }
      ]
     },
     "author": [
      {
-      "reference": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651",
+      "reference": "urn:uuid:5141ad6a-42e8-47c1-ab89-c691fc970577",
       "display": "Henry Seven"
      }
     ]
    },
-   "fullUrl": "urn:uuid:ca30e63b-78ca-4364-a979-bf4d95be1f8d"
+   "fullUrl": "urn:uuid:6f141bbf-74e5-4818-8587-fa43d91de9a4"
   },
   {
    "resource": {
     "resourceType": "DocumentReference",
-    "id": "182ad8d4-10bc-4687-9972-b64a60080b71",
+    "id": "db343407-62b1-46d6-b402-9b9e2deff7d5",
     "status": "current",
     "type": {
      "coding": [
@@ -2599,7 +2599,7 @@
      }
     ],
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "content": [
@@ -2620,24 +2620,24 @@
     "context": {
      "encounter": [
       {
-       "reference": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9",
+       "reference": "urn:uuid:f7267418-a9b3-451c-9ad0-6ccb50d152bb",
        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
       }
      ]
     },
     "author": [
      {
-      "reference": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651",
+      "reference": "urn:uuid:5141ad6a-42e8-47c1-ab89-c691fc970577",
       "display": "Henry Seven"
      }
     ]
    },
-   "fullUrl": "urn:uuid:182ad8d4-10bc-4687-9972-b64a60080b71"
+   "fullUrl": "urn:uuid:db343407-62b1-46d6-b402-9b9e2deff7d5"
   },
   {
    "resource": {
     "resourceType": "DocumentReference",
-    "id": "88e4027b-1ba8-4e77-b49a-00e56a67bf83",
+    "id": "e0a83028-9460-4a19-a9f2-081edd35f7c4",
     "status": "current",
     "type": {
      "coding": [
@@ -2661,7 +2661,7 @@
      }
     ],
     "subject": {
-     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "reference": "urn:uuid:aa9b6c17-6392-49a9-a100-09df13f07eed",
      "display": "Mr. Adam Frankie Everyman"
     },
     "content": [
@@ -2682,24 +2682,24 @@
     "context": {
      "encounter": [
       {
-       "reference": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9",
+       "reference": "urn:uuid:f7267418-a9b3-451c-9ad0-6ccb50d152bb",
        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
       }
      ]
     },
     "author": [
      {
-      "reference": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651",
+      "reference": "urn:uuid:5141ad6a-42e8-47c1-ab89-c691fc970577",
       "display": "Henry Seven"
      }
     ]
    },
-   "fullUrl": "urn:uuid:88e4027b-1ba8-4e77-b49a-00e56a67bf83"
+   "fullUrl": "urn:uuid:e0a83028-9460-4a19-a9f2-081edd35f7c4"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "75319a06-d179-4797-bf9a-795642aed01b",
+    "id": "2867fc4f-7610-42d6-9c4b-8d372129eae5",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -2739,15 +2739,15 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:75319a06-d179-4797-bf9a-795642aed01b"
+   "fullUrl": "urn:uuid:2867fc4f-7610-42d6-9c4b-8d372129eae5"
   },
   {
    "resource": {
     "resourceType": "Provenance",
-    "id": "4c9efce6-4b8c-4da3-9614-cd8e191a79bf",
+    "id": "154c6e75-af64-4638-88b5-a5aae918000d",
     "target": [
      {
-      "reference": "urn:uuid:58b7490e-9f96-4d04-847e-1989845b2d42"
+      "reference": "urn:uuid:c05d7492-95f5-4d1e-9dd5-536edb432ea1"
      }
     ],
     "recorded": "1998-05-01T11:45:00-08:00",
@@ -2763,13 +2763,13 @@
        ]
       },
       "who": {
-       "reference": "urn:uuid:75319a06-d179-4797-bf9a-795642aed01b",
+       "reference": "urn:uuid:2867fc4f-7610-42d6-9c4b-8d372129eae5",
        "display": "Patricia Patty Primary M.D."
       }
      }
     ]
    },
-   "fullUrl": "urn:uuid:4c9efce6-4b8c-4da3-9614-cd8e191a79bf"
+   "fullUrl": "urn:uuid:154c6e75-af64-4638-88b5-a5aae918000d"
   }
  ],
  "identifier": {

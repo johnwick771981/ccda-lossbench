@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "14c96e5c-4e9d-4fd7-a215-7bd16babc9e9",
+    "id": "95711a40-5ee0-4069-b31c-dd6469fe6c1c",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "result-with-an-unstructured-string-as-value-urine-color-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:57845334-f110-4deb-8ba7-6edc5333a4dc",
+     "reference": "urn:uuid:eca5d308-9eb3-4540-85e7-a940468d2b85",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:701af1fc-6989-4a85-b1ab-8173387a2832",
+     "reference": "urn:uuid:df9a47ee-96a9-4ccf-8716-083c5ddfb19c",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,21 +56,21 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:c54001da-5dba-4020-add4-be00716f9591"
+        "reference": "urn:uuid:ec3f59a1-8817-456f-b585-bde5788735a8"
        },
        {
-        "reference": "urn:uuid:a429cadf-ee04-479f-acd6-a00755d55ec4"
+        "reference": "urn:uuid:3aef0f6e-6142-42cd-9f2e-12f6f6d2862c"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:14c96e5c-4e9d-4fd7-a215-7bd16babc9e9"
+   "fullUrl": "urn:uuid:95711a40-5ee0-4069-b31c-dd6469fe6c1c"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "57845334-f110-4deb-8ba7-6edc5333a4dc",
+    "id": "eca5d308-9eb3-4540-85e7-a940468d2b85",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -104,12 +104,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:57845334-f110-4deb-8ba7-6edc5333a4dc"
+   "fullUrl": "urn:uuid:eca5d308-9eb3-4540-85e7-a940468d2b85"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "504e7ccf-627c-4cf0-b16a-cf08d4ab7a03",
+    "id": "b3740d85-5e1b-496b-a654-3e7654b3c63a",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -126,12 +126,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:504e7ccf-627c-4cf0-b16a-cf08d4ab7a03"
+   "fullUrl": "urn:uuid:b3740d85-5e1b-496b-a654-3e7654b3c63a"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "701af1fc-6989-4a85-b1ab-8173387a2832",
+    "id": "df9a47ee-96a9-4ccf-8716-083c5ddfb19c",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -141,12 +141,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:701af1fc-6989-4a85-b1ab-8173387a2832"
+   "fullUrl": "urn:uuid:df9a47ee-96a9-4ccf-8716-083c5ddfb19c"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "c54001da-5dba-4020-add4-be00716f9591",
+    "id": "ec3f59a1-8817-456f-b585-bde5788735a8",
     "identifier": [
      {
       "system": "urn:uuid:f1aa44dd-6f39-4f5c-b267-897c3824b563",
@@ -175,23 +175,23 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:57845334-f110-4deb-8ba7-6edc5333a4dc",
+     "reference": "urn:uuid:eca5d308-9eb3-4540-85e7-a940468d2b85",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2013-10-23T09:10:00-05:00",
     "result": [
      {
-      "reference": "urn:uuid:a429cadf-ee04-479f-acd6-a00755d55ec4",
+      "reference": "urn:uuid:3aef0f6e-6142-42cd-9f2e-12f6f6d2862c",
       "display": "Color of Urine"
      }
     ]
    },
-   "fullUrl": "urn:uuid:c54001da-5dba-4020-add4-be00716f9591"
+   "fullUrl": "urn:uuid:ec3f59a1-8817-456f-b585-bde5788735a8"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "a429cadf-ee04-479f-acd6-a00755d55ec4",
+    "id": "3aef0f6e-6142-42cd-9f2e-12f6f6d2862c",
     "identifier": [
      {
       "system": "urn:uuid:f1aa44dd-6f39-4f5c-b267-897c3824b563",
@@ -225,7 +225,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:57845334-f110-4deb-8ba7-6edc5333a4dc",
+     "reference": "urn:uuid:eca5d308-9eb3-4540-85e7-a940468d2b85",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2013-10-23T09:08:23-05:00",
@@ -246,7 +246,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result1\"><td>Urine Color</td><td>Amber</td><td>Normal</td><td>None provided</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:a429cadf-ee04-479f-acd6-a00755d55ec4"
+   "fullUrl": "urn:uuid:3aef0f6e-6142-42cd-9f2e-12f6f6d2862c"
   }
  ],
  "identifier": {

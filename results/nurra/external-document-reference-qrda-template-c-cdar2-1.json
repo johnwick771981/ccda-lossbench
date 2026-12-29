@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "9accf600-b769-41f1-9862-7d986751c656",
+    "id": "f8bf76b0-5738-4b17-bf2f-e7b275cc1fbc",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "external-document-reference-qrda-template-c-cdar2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:b92c1334-bd18-4885-b007-d360c2cedff2",
+     "reference": "urn:uuid:84a0bd5b-11b2-400e-b351-73e29272caac",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:fae50579-0a38-4d12-8a7b-3aefe041dea7",
+     "reference": "urn:uuid:372a3960-c29e-4418-9fba-ffe2151db829",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,18 +56,18 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:c420c5c9-b40c-41d4-9f00-5e7f2691cfbb"
+        "reference": "urn:uuid:f6836a0b-1585-4cea-8b20-8430df668979"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:9accf600-b769-41f1-9862-7d986751c656"
+   "fullUrl": "urn:uuid:f8bf76b0-5738-4b17-bf2f-e7b275cc1fbc"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "b92c1334-bd18-4885-b007-d360c2cedff2",
+    "id": "84a0bd5b-11b2-400e-b351-73e29272caac",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -101,12 +101,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:b92c1334-bd18-4885-b007-d360c2cedff2"
+   "fullUrl": "urn:uuid:84a0bd5b-11b2-400e-b351-73e29272caac"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "7829d6ad-be6d-413f-9ecb-2aee79b34e84",
+    "id": "452359d2-5c45-4ece-b464-31ff8595a5c5",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -123,12 +123,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:7829d6ad-be6d-413f-9ecb-2aee79b34e84"
+   "fullUrl": "urn:uuid:452359d2-5c45-4ece-b464-31ff8595a5c5"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "fae50579-0a38-4d12-8a7b-3aefe041dea7",
+    "id": "372a3960-c29e-4418-9fba-ffe2151db829",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -138,12 +138,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:fae50579-0a38-4d12-8a7b-3aefe041dea7"
+   "fullUrl": "urn:uuid:372a3960-c29e-4418-9fba-ffe2151db829"
   },
   {
    "resource": {
     "resourceType": "Condition",
-    "id": "c420c5c9-b40c-41d4-9f00-5e7f2691cfbb",
+    "id": "f6836a0b-1585-4cea-8b20-8430df668979",
     "identifier": [
      {
       "system": "urn:uuid:35e97377-b63b-4e6a-a53e-9cfb016bea0b",
@@ -189,13 +189,13 @@
      "text": "Community acquired pneumonia"
     },
     "subject": {
-     "reference": "urn:uuid:b92c1334-bd18-4885-b007-d360c2cedff2",
+     "reference": "urn:uuid:84a0bd5b-11b2-400e-b351-73e29272caac",
      "display": "Example Patient"
     },
     "onsetDateTime": "2014-02-27",
     "recordedDate": "2014-03-02",
     "recorder": {
-     "reference": "urn:uuid:1127ba1c-a4a7-4e5c-a5ad-273e748c6c5e",
+     "reference": "urn:uuid:38b00631-5a85-470b-adee-ab466f04a5fb",
      "display": "Heartly Sixer MD"
     },
     "text": {
@@ -203,12 +203,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Problem1\"><td id=\"Problem1Value\">Community Acquired Pneumonia</td><td>Onset: February 27 2014</td><td>Active</td><td>Heartly Sixer, MD (NPI: 66666)</td><td>Mar 2, 2014</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:c420c5c9-b40c-41d4-9f00-5e7f2691cfbb"
+   "fullUrl": "urn:uuid:f6836a0b-1585-4cea-8b20-8430df668979"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "1127ba1c-a4a7-4e5c-a5ad-273e748c6c5e",
+    "id": "38b00631-5a85-470b-adee-ab466f04a5fb",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -246,15 +246,15 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:1127ba1c-a4a7-4e5c-a5ad-273e748c6c5e"
+   "fullUrl": "urn:uuid:38b00631-5a85-470b-adee-ab466f04a5fb"
   },
   {
    "resource": {
     "resourceType": "Provenance",
-    "id": "815c1e28-a62e-4000-b8c9-3a1e48bcd5bb",
+    "id": "c45b3299-6b2f-49bb-86f3-261c2ee32b00",
     "target": [
      {
-      "reference": "urn:uuid:c420c5c9-b40c-41d4-9f00-5e7f2691cfbb"
+      "reference": "urn:uuid:f6836a0b-1585-4cea-8b20-8430df668979"
      }
     ],
     "recorded": "2014-03-02",
@@ -270,13 +270,13 @@
        ]
       },
       "who": {
-       "reference": "urn:uuid:1127ba1c-a4a7-4e5c-a5ad-273e748c6c5e",
+       "reference": "urn:uuid:38b00631-5a85-470b-adee-ab466f04a5fb",
        "display": "Heartly Sixer MD"
       }
      }
     ]
    },
-   "fullUrl": "urn:uuid:815c1e28-a62e-4000-b8c9-3a1e48bcd5bb"
+   "fullUrl": "urn:uuid:c45b3299-6b2f-49bb-86f3-261c2ee32b00"
   }
  ],
  "identifier": {

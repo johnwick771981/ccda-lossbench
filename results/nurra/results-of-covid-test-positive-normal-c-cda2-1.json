@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "e92f2109-f966-4497-b9e1-9cb4ab06a78e",
+    "id": "e368b506-3dbd-4397-aeda-72e3504c577e",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "results-of-covid-test-positive-normal-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:8fea11f8-5394-42c6-b2c3-663e7178a85b",
+     "reference": "urn:uuid:72e3ebc8-15f3-41bc-b08a-ca04b5d6190d",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:4d468039-375d-4764-af53-187ea2d2d201",
+     "reference": "urn:uuid:6b181498-0614-4307-8a5d-44d824961a28",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,21 +56,21 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:dcb50a0b-3daf-4a6f-9d5e-a005de1bf45b"
+        "reference": "urn:uuid:d6309555-79ef-4aa3-aea7-366bbddcdb73"
        },
        {
-        "reference": "urn:uuid:0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62"
+        "reference": "urn:uuid:a3f86ab2-9408-43e3-b617-2f7ecdc2c3d2"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:e92f2109-f966-4497-b9e1-9cb4ab06a78e"
+   "fullUrl": "urn:uuid:e368b506-3dbd-4397-aeda-72e3504c577e"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "8fea11f8-5394-42c6-b2c3-663e7178a85b",
+    "id": "72e3ebc8-15f3-41bc-b08a-ca04b5d6190d",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -104,12 +104,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:8fea11f8-5394-42c6-b2c3-663e7178a85b"
+   "fullUrl": "urn:uuid:72e3ebc8-15f3-41bc-b08a-ca04b5d6190d"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "a527e382-c000-4246-bcea-6a81bae0009a",
+    "id": "48bf007e-d183-4317-9a28-74c601b9f105",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -126,12 +126,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:a527e382-c000-4246-bcea-6a81bae0009a"
+   "fullUrl": "urn:uuid:48bf007e-d183-4317-9a28-74c601b9f105"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "4d468039-375d-4764-af53-187ea2d2d201",
+    "id": "6b181498-0614-4307-8a5d-44d824961a28",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -141,12 +141,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:4d468039-375d-4764-af53-187ea2d2d201"
+   "fullUrl": "urn:uuid:6b181498-0614-4307-8a5d-44d824961a28"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "dcb50a0b-3daf-4a6f-9d5e-a005de1bf45b",
+    "id": "d6309555-79ef-4aa3-aea7-366bbddcdb73",
     "identifier": [
      {
       "system": "urn:uuid:b5684bf0-eb6f-46dd-9f2e-b6cbcc4155fd",
@@ -175,23 +175,23 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:8fea11f8-5394-42c6-b2c3-663e7178a85b",
+     "reference": "urn:uuid:72e3ebc8-15f3-41bc-b08a-ca04b5d6190d",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2020-03-22T14:26:00-05:00",
     "result": [
      {
-      "reference": "urn:uuid:0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62",
+      "reference": "urn:uuid:a3f86ab2-9408-43e3-b617-2f7ecdc2c3d2",
       "display": "SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory specimen by NAA with probe detection"
      }
     ]
    },
-   "fullUrl": "urn:uuid:dcb50a0b-3daf-4a6f-9d5e-a005de1bf45b"
+   "fullUrl": "urn:uuid:d6309555-79ef-4aa3-aea7-366bbddcdb73"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62",
+    "id": "a3f86ab2-9408-43e3-b617-2f7ecdc2c3d2",
     "identifier": [
      {
       "system": "urn:uuid:5a6be91a-32d5-4d24-a8bd-07d10a33414d",
@@ -225,7 +225,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:8fea11f8-5394-42c6-b2c3-663e7178a85b",
+     "reference": "urn:uuid:72e3ebc8-15f3-41bc-b08a-ca04b5d6190d",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2020-03-22T14:26:00-05:00",
@@ -259,7 +259,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"LabResult3\"><td>SARS coronavirus 2 RNA</td><td>Detected</td><td>Abnormal</td><td>Reference (Normal) for this test is not detected</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62"
+   "fullUrl": "urn:uuid:a3f86ab2-9408-43e3-b617-2f7ecdc2c3d2"
   }
  ],
  "identifier": {

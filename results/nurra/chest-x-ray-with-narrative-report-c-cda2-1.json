@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "02bc0772-e6dd-4749-87b5-f2ccb20f021b",
+    "id": "d3fdc988-19bc-4ba1-ac8e-c24c7609b659",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "chest-x-ray-with-narrative-report-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:82d55ae7-5504-4a59-bc8c-4a7c1d8900e4",
+     "reference": "urn:uuid:13568097-11a7-4ed9-a69c-a69566c31a5e",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:af9439a1-0162-4c2b-aeb9-e5deeac5dd03",
+     "reference": "urn:uuid:70100133-ea6b-4983-89bc-1236b790aa3c",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,21 +56,21 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:178459e3-23ea-4d6f-a02d-5fef51dc8b89"
+        "reference": "urn:uuid:da44212a-d4a7-4911-a082-c4ff03da3cd0"
        },
        {
-        "reference": "urn:uuid:9d71db77-d589-4589-96b9-670aecf08ce4"
+        "reference": "urn:uuid:71526a71-74ca-48b8-8288-69ec61d07ac4"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:02bc0772-e6dd-4749-87b5-f2ccb20f021b"
+   "fullUrl": "urn:uuid:d3fdc988-19bc-4ba1-ac8e-c24c7609b659"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "82d55ae7-5504-4a59-bc8c-4a7c1d8900e4",
+    "id": "13568097-11a7-4ed9-a69c-a69566c31a5e",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -104,12 +104,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:82d55ae7-5504-4a59-bc8c-4a7c1d8900e4"
+   "fullUrl": "urn:uuid:13568097-11a7-4ed9-a69c-a69566c31a5e"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "b01b8af4-eb11-4d38-aaf3-d386f9c9e380",
+    "id": "0b13a675-b5b8-44fb-83af-48d6b8cf6135",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -126,12 +126,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:b01b8af4-eb11-4d38-aaf3-d386f9c9e380"
+   "fullUrl": "urn:uuid:0b13a675-b5b8-44fb-83af-48d6b8cf6135"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "af9439a1-0162-4c2b-aeb9-e5deeac5dd03",
+    "id": "70100133-ea6b-4983-89bc-1236b790aa3c",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -141,12 +141,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:af9439a1-0162-4c2b-aeb9-e5deeac5dd03"
+   "fullUrl": "urn:uuid:70100133-ea6b-4983-89bc-1236b790aa3c"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "178459e3-23ea-4d6f-a02d-5fef51dc8b89",
+    "id": "da44212a-d4a7-4911-a082-c4ff03da3cd0",
     "identifier": [
      {
       "system": "urn:uuid:e1aa44dd-6f39-4f5c-b267-897c3821b563",
@@ -175,22 +175,22 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:82d55ae7-5504-4a59-bc8c-4a7c1d8900e4",
+     "reference": "urn:uuid:13568097-11a7-4ed9-a69c-a69566c31a5e",
      "display": "Example Patient"
     },
     "result": [
      {
-      "reference": "urn:uuid:9d71db77-d589-4589-96b9-670aecf08ce4",
+      "reference": "urn:uuid:71526a71-74ca-48b8-8288-69ec61d07ac4",
       "display": "XR Chest 2 Views"
      }
     ]
    },
-   "fullUrl": "urn:uuid:178459e3-23ea-4d6f-a02d-5fef51dc8b89"
+   "fullUrl": "urn:uuid:da44212a-d4a7-4911-a082-c4ff03da3cd0"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "9d71db77-d589-4589-96b9-670aecf08ce4",
+    "id": "71526a71-74ca-48b8-8288-69ec61d07ac4",
     "identifier": [
      {
       "system": "urn:uuid:e1aa44dd-6f39-2f5c-b267-897c3824b563",
@@ -224,7 +224,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:82d55ae7-5504-4a59-bc8c-4a7c1d8900e4",
+     "reference": "urn:uuid:13568097-11a7-4ed9-a69c-a69566c31a5e",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2015-02-25T09:10:59-05:00",
@@ -243,7 +243,7 @@
      "text": "Value not provided in source C-CDA document"
     }
    },
-   "fullUrl": "urn:uuid:9d71db77-d589-4589-96b9-670aecf08ce4"
+   "fullUrl": "urn:uuid:71526a71-74ca-48b8-8288-69ec61d07ac4"
   }
  ],
  "identifier": {

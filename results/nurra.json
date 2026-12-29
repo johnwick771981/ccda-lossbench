@@ -32,7 +32,7 @@
      "label": "Eggs (edible)",
      "line": 75,
      "end": 166,
-     "resource": "AllergyIntolerance/2f0775ff-60b4-4517-8a34-b99548149272",
+     "resource": "AllergyIntolerance/c8a88839-ef3b-490c-bd20-cd02635a0a2a",
      "facts": [
       {
        "field": "code",
@@ -103,7 +103,7 @@
      "label": "Latex",
      "line": 75,
      "end": 152,
-     "resource": "AllergyIntolerance/5806bad1-7503-4e82-abe4-a31d457df637",
+     "resource": "AllergyIntolerance/881c000a-7c0d-4318-a0f3-97a35ebcde4a",
      "facts": [
       {
        "field": "code",
@@ -174,7 +174,7 @@
      "label": "codeine",
      "line": 123,
      "end": 274,
-     "resource": "AllergyIntolerance/099c57ae-5d45-4f81-99de-718d8b5d6397",
+     "resource": "AllergyIntolerance/cf40e39e-af61-44ea-8c63-6afbacac5a5a",
      "facts": [
       {
        "field": "code",
@@ -263,7 +263,7 @@
      "label": "penicillin G",
      "line": 75,
      "end": 153,
-     "resource": "AllergyIntolerance/cbab1b13-62db-4a47-acea-ab2d78974d24",
+     "resource": "AllergyIntolerance/80c62244-2e51-479b-9c31-fce51176b858",
      "facts": [
       {
        "field": "code",
@@ -334,7 +334,7 @@
      "label": "Penicillin",
      "line": 75,
      "end": 150,
-     "resource": "AllergyIntolerance/3770c9eb-96fd-4b3a-a279-c6ca2980688c",
+     "resource": "AllergyIntolerance/2e59c996-d741-426d-8e53-95d5058851f5",
      "facts": [
       {
        "field": "code",
@@ -411,7 +411,7 @@
      "label": "No known: Allergy to substance (disorder)",
      "line": 60,
      "end": 107,
-     "resource": "AllergyIntolerance/5e6eeb6a-ff94-40fc-a5e4-c4fec0d025ed",
+     "resource": "AllergyIntolerance/fd13ff39-7b45-4ac5-9eca-109dd8b2f09b",
      "facts": [
       {
        "field": "none known",
@@ -446,7 +446,7 @@
      "label": "No known: Allergy to drug (finding)",
      "line": 61,
      "end": 100,
-     "resource": "AllergyIntolerance/a74c6d38-8ef8-4e95-b6a3-103ea50d5c70",
+     "resource": "AllergyIntolerance/8be703a6-2a30-43bc-84f4-3c81608148f0",
      "facts": [
       {
        "field": "none known",
@@ -481,7 +481,7 @@
      "label": "Peanut",
      "line": 57,
      "end": 99,
-     "resource": "AllergyIntolerance/bcc1fcbe-ec6a-49ec-bac0-3b9697ab94ee",
+     "resource": "AllergyIntolerance/8de257d8-a876-4969-8e71-b90b14ad2c2b",
      "facts": [
       {
        "field": "negated",
@@ -534,7 +534,7 @@
      "label": "epinephrine",
      "line": 84,
      "end": 190,
-     "resource": "AllergyIntolerance/38a9a643-162c-45be-a58e-8bf1676e961e",
+     "resource": "AllergyIntolerance/1b157859-b9f6-47cc-a81d-76045dd93a65",
      "facts": [
       {
        "field": "code",
@@ -605,7 +605,7 @@
      "label": "No known: Allergy to substance (disorder)",
      "line": 461,
      "end": 497,
-     "resource": "AllergyIntolerance/5488274e-d2f3-4ee0-969b-b723332b007f",
+     "resource": "AllergyIntolerance/4754bbc8-aaab-4bdf-a33f-e3a47ff65f5d",
      "facts": [
       {
        "field": "none known",
@@ -623,7 +623,7 @@
      "label": "Leukocytes [#/\u200bvolume] in Blood by Manual count",
      "line": 753,
      "end": 769,
-     "resource": "Observation/970add09-fcfb-41ba-be6e-91a20cd89c86",
+     "resource": "Observation/189e115c-c87d-41d4-a5e7-383965c7baca",
      "facts": [
       {
        "field": "code",
@@ -676,7 +676,7 @@
      "label": "Penicillin",
      "line": 373,
      "end": 433,
-     "resource": "AllergyIntolerance/e3b8b7d6-c925-4231-aa96-b40f5ee80d69",
+     "resource": "AllergyIntolerance/ca35e79b-d090-43b5-af09-b6f950b0b3e4",
      "facts": [
       {
        "field": "code",
@@ -730,7 +730,7 @@
      "label": "codeine",
      "line": 474,
      "end": 548,
-     "resource": "AllergyIntolerance/f2298cf2-beb5-48f6-a396-ab496f353647",
+     "resource": "AllergyIntolerance/7ded4978-0446-4a2e-bcdb-25f039214413",
      "facts": [
       {
        "field": "code",
@@ -775,7 +775,7 @@
      "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
      "line": 751,
      "end": 840,
-     "resource": "MedicationStatement/8890d46e-b71a-4477-9dba-ae4755f0983d",
+     "resource": "MedicationStatement/4f2fa766-d17a-45f5-b42e-8a55c1ff1d77",
      "facts": [
       {
        "field": "code",
@@ -838,7 +838,7 @@
      "label": "atenolol 25 MG Oral Tablet",
      "line": 843,
      "end": 876,
-     "resource": "MedicationStatement/76ae4e32-baa8-4166-84f8-4fc17fde16a1",
+     "resource": "MedicationStatement/87d0334d-2c3c-4957-a50a-0bc025356e37",
      "facts": [
       {
        "field": "code",
@@ -901,7 +901,7 @@
      "label": "Type II diabetes mellitus with ulcer (disorder)",
      "line": 1404,
      "end": 1434,
-     "resource": "Condition/8bd86e8c-5229-40b8-80f5-5f2df7622bdd",
+     "resource": "Condition/cf973d62-f10f-4e50-b0d7-92bbf9d3de68",
      "facts": [
       {
        "field": "code",
@@ -937,7 +937,7 @@
      "label": "Mixed asthma",
      "line": 1461,
      "end": 1482,
-     "resource": "Condition/6cc4cd67-ea84-49e2-a2f2-df90c11c7713",
+     "resource": "Condition/6f1dd942-03cc-4988-93af-adf800cb6a40",
      "facts": [
       {
        "field": "code",
@@ -973,7 +973,7 @@
      "label": "Acute Asthma",
      "line": 1485,
      "end": 1506,
-     "resource": "Condition/3b994423-ff27-45de-a18a-33eda16f1178",
+     "resource": "Condition/28e0e7fc-4d5c-488a-8964-3bca37ee22b2",
      "facts": [
       {
        "field": "code",
@@ -1009,7 +1009,7 @@
      "label": "Pneumonia",
      "line": 1533,
      "end": 1560,
-     "resource": "Condition/77d95f07-80c4-451c-9e4b-81044a11503e",
+     "resource": "Condition/d19fca58-1a85-4c0f-980c-90ad3c8c013d",
      "facts": [
       {
        "field": "code",
@@ -1054,7 +1054,7 @@
      "label": "Hemoglobin",
      "line": 1695,
      "end": 1720,
-     "resource": "Observation/dc2f4048-24ad-4d65-a8d9-cea5491e25a9",
+     "resource": "Observation/1fb64504-6670-4b1a-8d34-eefaa4d9e8e7",
      "facts": [
       {
        "field": "code",
@@ -1117,7 +1117,7 @@
      "label": "Leukocytes",
      "line": 1723,
      "end": 1751,
-     "resource": "Observation/d0885e4f-6cfd-43b1-aba1-181748649b7f",
+     "resource": "Observation/79122b77-acca-494b-850e-55ff6828cd83",
      "facts": [
       {
        "field": "code",
@@ -1180,7 +1180,7 @@
      "label": "Platelets",
      "line": 1754,
      "end": 1781,
-     "resource": "Observation/54ebbe99-d0f7-4e84-816b-3db3c54a7617",
+     "resource": "Observation/23f8d6c1-7ca5-4c06-a5f5-82c2b995982f",
      "facts": [
       {
        "field": "code",
@@ -1243,7 +1243,7 @@
      "label": "Hematocrit",
      "line": 1784,
      "end": 1811,
-     "resource": "Observation/32afc010-cd83-4e1a-abfc-05a8504850e3",
+     "resource": "Observation/f56b948a-74b5-4915-a3ae-88708cfb8818",
      "facts": [
       {
        "field": "code",
@@ -1306,7 +1306,7 @@
      "label": "Erythrocytes",
      "line": 1814,
      "end": 1838,
-     "resource": "Observation/db5a4175-186d-408f-ab3c-40707524eec5",
+     "resource": "Observation/c5717d81-9dbd-444d-a45c-a1f9d3ae6dfb",
      "facts": [
       {
        "field": "code",
@@ -1369,7 +1369,7 @@
      "label": "Urea nitrogen, Serum",
      "line": 1861,
      "end": 1869,
-     "resource": "Observation/35774b41-08e4-4249-bd94-3afc8264bfda",
+     "resource": "Observation/63de1f51-90dc-4e80-a064-2be4e653f9cd",
      "facts": [
       {
        "field": "code",
@@ -1422,7 +1422,7 @@
      "label": "penicillin G",
      "line": 524,
      "end": 576,
-     "resource": "AllergyIntolerance/59e5fb00-ff33-438a-82f6-713ba193b6bb",
+     "resource": "AllergyIntolerance/faacf104-617c-4c01-8cb2-22b605ddf7a0",
      "facts": [
       {
        "field": "code",
@@ -1476,7 +1476,7 @@
      "label": "codeine",
      "line": 591,
      "end": 643,
-     "resource": "AllergyIntolerance/4793c8be-15b6-4f61-aa88-4b8aeedc52af",
+     "resource": "AllergyIntolerance/3a041158-fc3d-4d14-89e9-ada5a619e5c9",
      "facts": [
       {
        "field": "code",
@@ -1530,7 +1530,7 @@
      "label": "Egg",
      "line": 659,
      "end": 716,
-     "resource": "AllergyIntolerance/2184be6d-59cb-439e-8b69-c57cd18b3168",
+     "resource": "AllergyIntolerance/15e822e0-a836-4635-9c5c-561f7aa5ff06",
      "facts": [
       {
        "field": "code",
@@ -1593,7 +1593,7 @@
        "found": "no matching resource",
        "line": 848,
        "level": "high",
-       "note": "The whole record is missing from the output."
+       "note": "No structured record exists. The name still appears in narrative text, which software does not normally read."
       }
      ]
     },
@@ -1602,7 +1602,7 @@
      "label": "Dark stools",
      "line": 1354,
      "end": 1368,
-     "resource": "Condition/458d8f59-0f45-4418-91a6-614c86c11633",
+     "resource": "Condition/eac85bd2-6426-4bcd-8f68-983739b44075",
      "facts": [
       {
        "field": "code",
@@ -1638,7 +1638,7 @@
      "label": "Appendicitis",
      "line": 1385,
      "end": 1399,
-     "resource": "Condition/7669c871-0ce9-4e9d-8e0f-f975e8152a8f",
+     "resource": "Condition/eae7cd8a-1066-4663-8a6f-60e8bae04c5c",
      "facts": [
       {
        "field": "code",
@@ -1691,7 +1691,7 @@
      "label": "ALLERGENIC EXTRACT, PENICILLIN",
      "line": 378,
      "end": 432,
-     "resource": "AllergyIntolerance/0500b6d3-beb4-4d55-ba89-b9cab7dfa10b",
+     "resource": "AllergyIntolerance/882a06ac-8479-40ea-bf3c-3c398cdc11cc",
      "facts": [
       {
        "field": "code",
@@ -1745,7 +1745,7 @@
      "label": "codeine",
      "line": 448,
      "end": 502,
-     "resource": "AllergyIntolerance/acd051e7-a4d1-4823-9b79-383b8c9117dc",
+     "resource": "AllergyIntolerance/254685a2-1e32-4913-b6c4-a97a50027b5d",
      "facts": [
       {
        "field": "code",
@@ -1799,7 +1799,7 @@
      "label": "aspirin",
      "line": 518,
      "end": 572,
-     "resource": "AllergyIntolerance/6686c59e-2c20-4388-9cf1-1fc5029f2da1",
+     "resource": "AllergyIntolerance/1d0b256e-b528-4812-866f-f6dcba4f3848",
      "facts": [
       {
        "field": "code",
@@ -1853,7 +1853,7 @@
      "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
      "line": 1037,
      "end": 1242,
-     "resource": "MedicationStatement/55fc5a0f-a920-484d-b5a2-b47bba8d6499",
+     "resource": "MedicationStatement/8cc65162-cdf7-4826-9436-8eed82351111",
      "facts": [
       {
        "field": "code",
@@ -1934,7 +1934,7 @@
      "label": "Pneumonia",
      "line": 1377,
      "end": 1413,
-     "resource": "Condition/13047866-1e04-4b02-9adf-8ccd6fae6760",
+     "resource": "Condition/f1d5879d-c866-43eb-ad54-f61b5721bc6f",
      "facts": [
       {
        "field": "code",
@@ -1970,7 +1970,7 @@
      "label": "Asthma",
      "line": 1429,
      "end": 1465,
-     "resource": "Condition/4fe92bd5-89c9-4d35-9104-ba8bc27360c6",
+     "resource": "Condition/5d3ef966-aea6-4a64-aa25-bd144d1ea0fb",
      "facts": [
       {
        "field": "code",
@@ -2006,7 +2006,7 @@
      "label": "HGB",
      "line": 1775,
      "end": 1804,
-     "resource": "Observation/0cd24834-0496-493e-9230-44b0d573d14d",
+     "resource": "Observation/032b016a-4375-46e9-8e49-a193eadbbc75",
      "facts": [
       {
        "field": "code",
@@ -2069,7 +2069,7 @@
      "label": "WBC",
      "line": 1807,
      "end": 1835,
-     "resource": "Observation/c191c965-6b7e-47a0-a8ac-12372235903c",
+     "resource": "Observation/f7b55000-5206-4e29-a36e-ad5d3e020b83",
      "facts": [
       {
        "field": "code",
@@ -2132,7 +2132,7 @@
      "label": "PLT",
      "line": 1838,
      "end": 1866,
-     "resource": "Observation/fca8a98a-7c3a-4544-9f37-c4e0f3e2a03f",
+     "resource": "Observation/6dd473dd-9ff1-4ccd-a7d8-59ad5e96e6dc",
      "facts": [
       {
        "field": "code",
@@ -2212,7 +2212,7 @@
      "label": "Propofol 20 MG/ML Injectable Suspension",
      "line": 395,
      "end": 433,
-     "resource": "MedicationStatement/bb7fc024-2fc0-4c17-bf97-62726efbe252",
+     "resource": "MedicationStatement/2a862856-3278-405c-9174-a2f6bef3b025",
      "facts": [
       {
        "field": "code",
@@ -2301,7 +2301,7 @@
      "label": "Propofol 20 MG/ML Injectable Suspension",
      "line": 563,
      "end": 608,
-     "resource": "MedicationStatement/590d5025-f9c6-47aa-82a0-c924b740f4a6",
+     "resource": "MedicationStatement/40765f1c-3d6b-4119-8863-a6c543f4296c",
      "facts": [
       {
        "field": "code",
@@ -2390,7 +2390,7 @@
      "label": "Penicillin",
      "line": 450,
      "end": 510,
-     "resource": "AllergyIntolerance/58b7490e-9f96-4d04-847e-1989845b2d42",
+     "resource": "AllergyIntolerance/c05d7492-95f5-4d1e-9dd5-536edb432ea1",
      "facts": [
       {
        "field": "code",
@@ -2444,7 +2444,7 @@
      "label": "codeine",
      "line": 551,
      "end": 625,
-     "resource": "AllergyIntolerance/44151436-5e0a-4adf-906d-4262351d006d",
+     "resource": "AllergyIntolerance/2f97d8e9-d707-4abb-8fe5-d31527049e3b",
      "facts": [
       {
        "field": "code",
@@ -2489,7 +2489,7 @@
      "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
      "line": 715,
      "end": 811,
-     "resource": "MedicationStatement/b1d662c6-e10b-4c58-a7e4-f1b86310332e",
+     "resource": "MedicationStatement/06a73848-d11d-4c59-b6d4-5f48abcb1a9d",
      "facts": [
       {
        "field": "code",
@@ -2552,7 +2552,7 @@
      "label": "atenolol 25 MG Oral Tablet",
      "line": 814,
      "end": 854,
-     "resource": "MedicationStatement/b3f3b932-551d-457c-8cf2-a84a99f082ed",
+     "resource": "MedicationStatement/d74c2514-415d-41bf-b3ba-0708a4589bd4",
      "facts": [
       {
        "field": "code",
@@ -2615,7 +2615,7 @@
      "label": "Type II diabetes mellitus with ulcer (disorder)",
      "line": 1168,
      "end": 1198,
-     "resource": "Condition/acbd5d4f-bada-4c62-9c52-227d7315b828",
+     "resource": "Condition/35b8b0c1-0c93-487e-b3fc-d715e0bb71e9",
      "facts": [
       {
        "field": "code",
@@ -2651,7 +2651,7 @@
      "label": "Mixed asthma",
      "line": 1225,
      "end": 1246,
-     "resource": "Condition/9c1e373a-2ff3-40e6-a54e-40d4cd9ca090",
+     "resource": "Condition/ab497283-0254-4d80-ad0a-b6c06e7f073f",
      "facts": [
       {
        "field": "code",
@@ -2687,7 +2687,7 @@
      "label": "Pneumonia",
      "line": 1273,
      "end": 1300,
-     "resource": "Condition/c99d8b80-c0dc-4db7-abd0-0d07ff5ba941",
+     "resource": "Condition/86e34b37-186a-40ca-b45d-075bf9f5c474",
      "facts": [
       {
        "field": "code",
@@ -2732,7 +2732,7 @@
      "label": "Hemoglobin",
      "line": 1398,
      "end": 1423,
-     "resource": "Observation/4a2d2d03-a612-4eb1-8bb1-87cd51a4c1ea",
+     "resource": "Observation/06ca6758-42e6-4e84-b597-16d13d12df20",
      "facts": [
       {
        "field": "code",
@@ -2795,7 +2795,7 @@
      "label": "Leukocytes",
      "line": 1426,
      "end": 1454,
-     "resource": "Observation/ba99df36-a69f-4d43-bda3-169035ef90ec",
+     "resource": "Observation/fe37bbf6-baf4-450b-aa5c-32118ffe140b",
      "facts": [
       {
        "field": "code",
@@ -2858,7 +2858,7 @@
      "label": "Platelets",
      "line": 1457,
      "end": 1484,
-     "resource": "Observation/55e14a73-654e-4749-b13e-3cc53bd1d77e",
+     "resource": "Observation/f3572155-fbda-4ec6-a68b-4a445fb921e5",
      "facts": [
       {
        "field": "code",
@@ -2921,7 +2921,7 @@
      "label": "Hematocrit",
      "line": 1487,
      "end": 1514,
-     "resource": "Observation/572411db-ddfe-4f8e-a8b8-5fb70d958e5d",
+     "resource": "Observation/2b8fc2b6-8697-4b97-9147-72a6b53bd0d4",
      "facts": [
       {
        "field": "code",
@@ -2984,7 +2984,7 @@
      "label": "Erythrocytes",
      "line": 1517,
      "end": 1541,
-     "resource": "Observation/488c8e8f-173a-4f6a-a344-cf7a15dd50ca",
+     "resource": "Observation/6e2bc235-e556-4d82-9f69-5d0ed0e8a301",
      "facts": [
       {
        "field": "code",
@@ -3047,7 +3047,7 @@
      "label": "Urea nitrogen, Serum",
      "line": 1565,
      "end": 1581,
-     "resource": "Observation/18a30e55-7b00-4c52-a24c-c38095addf02",
+     "resource": "Observation/c43542cb-7898-4c16-9092-3cda8db001e1",
      "facts": [
       {
        "field": "code",
@@ -3100,7 +3100,7 @@
      "label": "Penicillin",
      "line": 535,
      "end": 595,
-     "resource": "AllergyIntolerance/5eb06fff-e947-4b36-aea9-a2a00cc22e4b",
+     "resource": "AllergyIntolerance/5e715639-25f4-478d-8479-9f4d3a4edd97",
      "facts": [
       {
        "field": "code",
@@ -3154,7 +3154,7 @@
      "label": "codeine",
      "line": 637,
      "end": 712,
-     "resource": "AllergyIntolerance/5ae4e1ed-0d75-446d-9599-361fccdf4e16",
+     "resource": "AllergyIntolerance/b6b1da59-792a-4a51-a85d-195d4abf0b6f",
      "facts": [
       {
        "field": "code",
@@ -3199,7 +3199,7 @@
      "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
      "line": 1041,
      "end": 1130,
-     "resource": "MedicationStatement/cbf68811-0d8e-49df-8540-fb312649cac6",
+     "resource": "MedicationStatement/93d87d84-55d6-45a2-ac46-07964cb6f023",
      "facts": [
       {
        "field": "code",
@@ -3262,7 +3262,7 @@
      "label": "atenolol 25 MG Oral Tablet",
      "line": 1133,
      "end": 1166,
-     "resource": "MedicationStatement/d0ab8d2e-8e5f-41de-af0a-4ae4b63c1d82",
+     "resource": "MedicationStatement/bd5f5b1c-2587-404c-b0ab-f159f16f9b61",
      "facts": [
       {
        "field": "code",
@@ -3325,7 +3325,7 @@
      "label": "Type II diabetes mellitus with ulcer (disorder)",
      "line": 2200,
      "end": 2247,
-     "resource": "Condition/a2f2cd71-1ef5-42df-aeeb-1be6bdeb0d48",
+     "resource": "Condition/69215553-d38b-4c3f-8aec-835dcb6b5e1c",
      "facts": [
       {
        "field": "code",
@@ -3361,7 +3361,7 @@
      "label": "Mixed asthma",
      "line": 2275,
      "end": 2297,
-     "resource": "Condition/d3440467-129a-4c05-8a20-a2d45ac79549",
+     "resource": "Condition/2df45662-1429-4a86-989d-fc20f1973c7b",
      "facts": [
       {
        "field": "code",
@@ -3397,7 +3397,7 @@
      "label": "Acute Asthma",
      "line": 2300,
      "end": 2321,
-     "resource": "Condition/88fc678b-d425-478d-ac03-3254b2100dc2",
+     "resource": "Condition/0bdcc4b1-bf81-495a-be03-93933f456e32",
      "facts": [
       {
        "field": "code",
@@ -3433,7 +3433,7 @@
      "label": "Pneumonia",
      "line": 2349,
      "end": 2377,
-     "resource": "Condition/37805a76-414b-4c07-830d-f0dc88e13e5c",
+     "resource": "Condition/f4c0f003-13b8-4ed1-9d60-bb63e6803050",
      "facts": [
       {
        "field": "code",
@@ -3478,7 +3478,7 @@
      "label": "Hemoglobin",
      "line": 2743,
      "end": 2768,
-     "resource": "Observation/98bca5ab-7544-451a-8e84-5e249ea3ac26",
+     "resource": "Observation/3906781a-de29-4833-a967-63854a46bfb5",
      "facts": [
       {
        "field": "code",
@@ -3541,7 +3541,7 @@
      "label": "Leukocytes",
      "line": 2771,
      "end": 2800,
-     "resource": "Observation/d11e3caf-31b1-4ece-a9ee-b5cc4d5abdc4",
+     "resource": "Observation/a3c68889-a8ec-4ef3-8b18-3344e8895978",
      "facts": [
       {
        "field": "code",
@@ -3604,7 +3604,7 @@
      "label": "Platelets",
      "line": 2803,
      "end": 2831,
-     "resource": "Observation/2a0e3de3-f2ab-4564-9482-9992be905d5d",
+     "resource": "Observation/1837b293-0340-46d1-a80e-842994bdf8b0",
      "facts": [
       {
        "field": "code",
@@ -3667,7 +3667,7 @@
      "label": "Hematocrit",
      "line": 2834,
      "end": 2862,
-     "resource": "Observation/5b97762d-0a3f-45d1-9cd9-63d5f8a3a3ef",
+     "resource": "Observation/37d7bb71-c6aa-4e59-b975-bfe756158eec",
      "facts": [
       {
        "field": "code",
@@ -3730,7 +3730,7 @@
      "label": "Erythrocytes",
      "line": 2865,
      "end": 2890,
-     "resource": "Observation/095f6fb7-7773-4940-8a30-7e67483bf89b",
+     "resource": "Observation/2675aece-83dc-4c6c-beee-340b0eb3e332",
      "facts": [
       {
        "field": "code",
@@ -3793,7 +3793,7 @@
      "label": "Urea nitrogen, Serum",
      "line": 2906,
      "end": 2914,
-     "resource": "Observation/cba76a10-4d85-4909-9b91-ac952b41d926",
+     "resource": "Observation/75d3b0e9-c05b-4163-a783-f1a4df8c4a66",
      "facts": [
       {
        "field": "code",
@@ -3846,7 +3846,7 @@
      "label": "Penicillin",
      "line": 505,
      "end": 570,
-     "resource": "AllergyIntolerance/4a6920e6-058d-4514-9356-4685f3941ebd",
+     "resource": "AllergyIntolerance/698d0667-07b4-4012-917d-b177878567cd",
      "facts": [
       {
        "field": "code",
@@ -3900,7 +3900,7 @@
      "label": "codeine",
      "line": 615,
      "end": 698,
-     "resource": "AllergyIntolerance/53ba89d9-0786-4fe0-a7ae-36ad4f40ffaa",
+     "resource": "AllergyIntolerance/f350c3fa-b2be-4885-89e2-6bf12a760fc3",
      "facts": [
       {
        "field": "code",
@@ -3945,7 +3945,7 @@
      "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
      "line": 2422,
      "end": 2517,
-     "resource": "MedicationStatement/b1a84eca-491b-4a5d-bd6c-562920ce0575",
+     "resource": "MedicationStatement/a65f1558-d901-4c1d-9787-c33a7b060c3f",
      "facts": [
       {
        "field": "code",
@@ -4008,7 +4008,7 @@
      "label": "atenolol 25 MG Oral Tablet",
      "line": 2520,
      "end": 2556,
-     "resource": "MedicationStatement/b640b2c9-79cc-4284-b33c-6b6adf5b5a2b",
+     "resource": "MedicationStatement/006bebaa-d962-461a-bad8-b4dd523679f3",
      "facts": [
       {
        "field": "code",
@@ -4071,7 +4071,7 @@
      "label": "Malignant neoplasm of liver (disorder)",
      "line": 3696,
      "end": 3762,
-     "resource": "Condition/771976e9-ee53-48d6-a0ac-c4573987cde8",
+     "resource": "Condition/618d61d9-fddb-4195-8f8f-8c6b7e280b85",
      "facts": [
       {
        "field": "code",
@@ -4107,7 +4107,7 @@
      "label": "Chest pain",
      "line": 3791,
      "end": 3814,
-     "resource": "Condition/4b307447-3105-493d-9f2c-eb2ab016999a",
+     "resource": "Condition/cc283733-52e6-416f-a65e-3cb32260a9be",
      "facts": [
       {
        "field": "code",
@@ -4143,7 +4143,7 @@
      "label": "Angina",
      "line": 3817,
      "end": 3839,
-     "resource": "Condition/3a1d2fe6-9f57-4b59-aaba-ea9f7d118050",
+     "resource": "Condition/446fcdca-1238-4a8a-be13-834cd852851f",
      "facts": [
       {
        "field": "code",
@@ -4179,7 +4179,7 @@
      "label": "Pneumonia",
      "line": 3871,
      "end": 3900,
-     "resource": "Condition/3fe9272f-3739-4191-9973-8a9f2a8c8cd0",
+     "resource": "Condition/19b0985b-ead2-4dec-af8a-42e18a9a07f9",
      "facts": [
       {
        "field": "code",
@@ -4224,7 +4224,7 @@
      "label": "Hemoglobin",
      "line": 4285,
      "end": 4311,
-     "resource": "Observation/75577abf-554c-493d-892d-c0aa5c1c93a3",
+     "resource": "Observation/eb6c6212-4b4e-4ef1-bb5a-b67aa01f6bd1",
      "facts": [
       {
        "field": "code",
@@ -4287,7 +4287,7 @@
      "label": "Leukocytes",
      "line": 4314,
      "end": 4344,
-     "resource": "Observation/048c958a-357e-4be7-b977-35cdd3e1e1cd",
+     "resource": "Observation/9ea76e89-7841-4229-a7ac-3cffd7637016",
      "facts": [
       {
        "field": "code",
@@ -4350,7 +4350,7 @@
      "label": "Platelets",
      "line": 4347,
      "end": 4376,
-     "resource": "Observation/e040da1b-196b-46e7-af16-a23a31d1c283",
+     "resource": "Observation/3a5c2414-cbbe-422a-922f-7d798a049497",
      "facts": [
       {
        "field": "code",
@@ -4413,7 +4413,7 @@
      "label": "Hematocrit",
      "line": 4379,
      "end": 4408,
-     "resource": "Observation/0a2476ff-bb38-48a7-9d83-eb7b7223684e",
+     "resource": "Observation/371c9f0b-2bc2-4433-95b8-4f62afabd4d1",
      "facts": [
       {
        "field": "code",
@@ -4476,7 +4476,7 @@
      "label": "Erythrocytes",
      "line": 4411,
      "end": 4438,
-     "resource": "Observation/363bfc8b-aa0f-4ba1-b2a9-41921aac91a7",
+     "resource": "Observation/854a3476-c547-4ac3-9854-ed52fb695b74",
      "facts": [
       {
        "field": "code",
@@ -4539,7 +4539,7 @@
      "label": "Urea nitrogen, Serum",
      "line": 4455,
      "end": 4465,
-     "resource": "Observation/ba1b0d1e-715e-49a2-a63f-da4b2862db5c",
+     "resource": "Observation/2eabfce6-8477-462f-a02d-8f0432916944",
      "facts": [
       {
        "field": "code",
@@ -4601,7 +4601,7 @@
      "label": "Community acquired pneumonia",
      "line": 64,
      "end": 145,
-     "resource": "Condition/c420c5c9-b40c-41d4-9f00-5e7f2691cfbb",
+     "resource": "Condition/f6836a0b-1585-4cea-8b20-8430df668979",
      "facts": [
       {
        "field": "code",
@@ -4654,7 +4654,7 @@
      "label": "No known: Allergy to drug (finding)",
      "line": 419,
      "end": 441,
-     "resource": "AllergyIntolerance/09a448ac-cfd6-45c3-83bb-131d40d3422c",
+     "resource": "AllergyIntolerance/416072aa-65be-42c6-a755-ae88f786ac90",
      "facts": [
       {
        "field": "none known",
@@ -4672,7 +4672,7 @@
      "label": "drug or medication",
      "line": 460,
      "end": 482,
-     "resource": "MedicationRequest/2e62f965-20c9-456a-8ea7-b8817313514d",
+     "resource": "MedicationRequest/ac36f02e-3714-4947-b576-24ee98c4cda0",
      "facts": [
       {
        "field": "none known",
@@ -4690,7 +4690,7 @@
      "label": "drug or medication",
      "line": 503,
      "end": 525,
-     "resource": "MedicationRequest/399bd151-85d6-4f6c-9ac9-f521c3bba815",
+     "resource": "MedicationRequest/c80338eb-7fb5-4b8b-8bdb-7435afb196ab",
      "facts": [
       {
        "field": "none known",
@@ -4708,7 +4708,7 @@
      "label": "Below Knee Amputation Status",
      "line": 597,
      "end": 626,
-     "resource": "Condition/ad60bf38-24ee-4698-9b03-3bc0e155c34f",
+     "resource": "Condition/4e244c45-254e-4d05-877b-a1a697d7d1cb",
      "facts": [
       {
        "field": "code",
@@ -4744,7 +4744,7 @@
      "label": "Community acquired pneumonia",
      "line": 643,
      "end": 719,
-     "resource": "Condition/7871db24-92d6-4519-a9fd-f5b1bfc4506c",
+     "resource": "Condition/af596f6b-8474-4530-9fa3-b51314246c8c",
      "facts": [
       {
        "field": "code",
@@ -4797,7 +4797,7 @@
      "label": "No known: Allergy to drug (finding)",
      "line": 426,
      "end": 448,
-     "resource": "AllergyIntolerance/119785dc-c3e6-469f-ab94-b0afb607ff25",
+     "resource": "AllergyIntolerance/c500dc6f-84ba-44f3-8459-45e1456f7ab1",
      "facts": [
       {
        "field": "none known",
@@ -4815,7 +4815,7 @@
      "label": "drug or medication",
      "line": 467,
      "end": 489,
-     "resource": "MedicationRequest/d6d8a298-e616-461d-b492-222519be3876",
+     "resource": "MedicationRequest/e6f47767-414b-43c4-80e6-db6d0df9230c",
      "facts": [
       {
        "field": "none known",
@@ -4833,7 +4833,7 @@
      "label": "drug or medication",
      "line": 510,
      "end": 532,
-     "resource": "MedicationRequest/b1e30b6c-ed90-47c4-8320-dcb3c85f7c68",
+     "resource": "MedicationRequest/b707b3e6-6f6c-4ba9-ba47-6957c8d9848e",
      "facts": [
       {
        "field": "none known",
@@ -4851,7 +4851,7 @@
      "label": "No known problems",
      "line": 591,
      "end": 622,
-     "resource": "Condition/4283b237-0e6d-4500-9979-de86e973b679",
+     "resource": "Condition/8672b95f-f333-4b8b-a25d-f38385d0ec76",
      "facts": [
       {
        "field": "none known",
@@ -4886,7 +4886,7 @@
      "label": "No known problems",
      "line": 70,
      "end": 108,
-     "resource": "Condition/f2e2e38c-dd35-4484-b842-d34d9fc224a8",
+     "resource": "Condition/5d562b12-2a74-4171-9a6b-dfae89633a0f",
      "facts": [
       {
        "field": "none known",
@@ -4921,7 +4921,7 @@
      "label": "diphenhydrAMINE hydrochloride 5 mg, lidocaine 50 mg, aluminum & magnesium hydroxide-simethicone 80-80-8 mg/mL SUSP 1.6667 mL",
      "line": 34,
      "end": 168,
-     "resource": "MedicationRequest/2aa5e34c-6bb7-4740-9358-499b59f6ebd1",
+     "resource": "MedicationRequest/ac3e4717-a33f-40db-afc2-cb626f2685b7",
      "facts": [
       {
        "field": "name",
@@ -5010,7 +5010,7 @@
      "label": "(unnamed)",
      "line": 42,
      "end": 81,
-     "resource": "MedicationStatement/81b085a5-97d1-49c4-a27e-c8209e9c62bd",
+     "resource": "MedicationStatement/f3e0ca7a-4266-4ded-be67-561b33cfdcc1",
      "facts": [
       {
        "field": "start",
@@ -5054,7 +5054,7 @@
      "label": "4 ML bevacizumab 25 MG/ML Injection",
      "line": 49,
      "end": 121,
-     "resource": "MedicationRequest/f605cc7f-0ce6-41f8-8f6c-b969f708a8ba",
+     "resource": "MedicationRequest/5b7e11d4-007a-47fc-893c-109be87f3f57",
      "facts": [
       {
        "field": "code",
@@ -5125,7 +5125,7 @@
      "label": "3 ML insulin glargine 100 UNT/ML Pen Injector [Lantus]",
      "line": 50,
      "end": 106,
-     "resource": "MedicationStatement/b3dd34a3-7ec2-496b-a1be-aa7851cbebbc",
+     "resource": "MedicationStatement/b7803ec6-ef13-4ca2-8587-ba3d2f59fd4a",
      "facts": [
       {
        "field": "code",
@@ -5205,7 +5205,7 @@
      "label": "pseudoephedrine hydrochloride 30 MG Oral Tablet [Sudafed]",
      "line": 51,
      "end": 121,
-     "resource": "MedicationRequest/f660b383-da1a-4d92-aaa6-7084c2a4b09e",
+     "resource": "MedicationRequest/a2cccad3-13fb-4854-8022-f699a8df2846",
      "facts": [
       {
        "field": "code",
@@ -5285,7 +5285,7 @@
      "label": "ibuprofen 600 MG Oral Tablet",
      "line": 51,
      "end": 130,
-     "resource": "MedicationRequest/d45889a2-4132-4f21-9937-5c8966500e23",
+     "resource": "MedicationRequest/53769fae-4f7f-49b8-be90-52824f057c4e",
      "facts": [
       {
        "field": "code",
@@ -5374,7 +5374,7 @@
      "label": "Noscapine 3 MG/ML Oral Solution",
      "line": 56,
      "end": 126,
-     "resource": "MedicationRequest/11aadbe2-1e14-4ec2-b544-e25773b833c8",
+     "resource": "MedicationRequest/9b40e137-e1a1-4f77-8ebc-cc2bd8c48145",
      "facts": [
       {
        "field": "code",
@@ -5472,7 +5472,7 @@
      "label": "ibuprofen 600 MG Oral Tablet",
      "line": 93,
      "end": 157,
-     "resource": "MedicationStatement/b48455cc-64cc-47fa-bced-e44388d78ec5",
+     "resource": "MedicationStatement/8188a87d-f3ec-436c-a712-e42e531d2099",
      "facts": [
       {
        "field": "code",
@@ -5535,7 +5535,7 @@
      "label": "ibuprofen 600 MG Oral Tablet",
      "line": 162,
      "end": 227,
-     "resource": "MedicationStatement/8ee37982-1bff-4aa5-b3e9-9f0d49df2727",
+     "resource": "MedicationStatement/db40efb0-6747-426a-b64e-71a6a1c69baa",
      "facts": [
       {
        "field": "code",
@@ -5589,7 +5589,7 @@
      "label": "ibuprofen 600 MG Oral Tablet",
      "line": 234,
      "end": 302,
-     "resource": "MedicationStatement/d117419a-9f7d-4695-bbd9-32be31cb5e1e",
+     "resource": "MedicationStatement/336ef14a-77a7-4ed7-a2be-308801a63647",
      "facts": [
       {
        "field": "code",
@@ -5660,7 +5660,7 @@
      "label": "lisinopril 10 MG Oral Tablet",
      "line": 50,
      "end": 129,
-     "resource": "MedicationRequest/64910a7b-d762-4bba-a3e8-7bf0b95d751c",
+     "resource": "MedicationRequest/9a1b633c-a244-4299-aa64-9bbe99de88dd",
      "facts": [
       {
        "field": "negated",
@@ -5704,7 +5704,7 @@
      "label": "Drug or medicament",
      "line": 29,
      "end": 78,
-     "resource": "MedicationRequest/a1ac2da4-9139-4cb0-97cc-f91cb1139737",
+     "resource": "MedicationRequest/c5b19b0a-8f42-40e0-b894-40538f2ccac6",
      "facts": [
       {
        "field": "none known",
@@ -5739,7 +5739,7 @@
      "label": "aspirin 81 MG Oral Tablet",
      "line": 45,
      "end": 104,
-     "resource": "MedicationStatement/b9d2b124-a01e-4a11-bb2c-e3aa308477a5",
+     "resource": "MedicationStatement/de1d6a19-1c33-4e91-a8e6-52dec0ef0832",
      "facts": [
       {
        "field": "code",
@@ -5810,7 +5810,7 @@
      "label": "Echinacea angustifolia extract",
      "line": 51,
      "end": 141,
-     "resource": "MedicationStatement/ddf4c236-512d-434d-8c6f-0486fd2152be",
+     "resource": "MedicationStatement/3e18c9bf-ac4b-4756-8b28-cb410925bfd3",
      "facts": [
       {
        "field": "code",
@@ -5890,7 +5890,7 @@
      "label": "Community acquired pneumonia",
      "line": 55,
      "end": 99,
-     "resource": "Condition/69c03c3d-f6b1-40ab-9eea-814b1831f2b6",
+     "resource": "Condition/4326a7cd-c50e-4ee5-b97e-55a696a0cc1b",
      "facts": [
       {
        "field": "code",
@@ -5943,7 +5943,7 @@
      "label": "Acute pharyngitis",
      "line": 59,
      "end": 112,
-     "resource": "Condition/4f48401d-e0ab-44e4-a901-b52af592c8c4",
+     "resource": "Condition/f445a1e6-188e-4a18-82a9-faa336487890",
      "facts": [
       {
        "field": "code",
@@ -6005,7 +6005,7 @@
      "label": "No known problems",
      "line": 75,
      "end": 109,
-     "resource": "Condition/0484a2d1-9935-4ba0-817d-b45b4ff5c435",
+     "resource": "Condition/12299b69-6af4-4c52-9b55-f1c3689673db",
      "facts": [
       {
        "field": "none known",
@@ -6040,7 +6040,7 @@
      "label": "Diabetes mellitus type 2 (disorder)",
      "line": 82,
      "end": 110,
-     "resource": "Condition/1a79ebd0-1b45-4754-8747-7fa2a19d227f",
+     "resource": "Condition/35a95dac-0393-42ae-a319-a8f1f0c5a999",
      "facts": [
       {
        "field": "negated",
@@ -6093,7 +6093,7 @@
      "label": "Pregnancy",
      "line": 60,
      "end": 123,
-     "resource": "Condition/d4e5d232-ea9e-4906-9985-c6b9b10c1312",
+     "resource": "Condition/da4d03da-0596-4c2a-8004-9d0e00527cc1",
      "facts": [
       {
        "field": "code",
@@ -6146,7 +6146,7 @@
      "label": "Below Knee Amputation Status",
      "line": 56,
      "end": 85,
-     "resource": "Condition/1cdd78a4-77b4-4b2c-af43-e683201a7ba8",
+     "resource": "Condition/6a42ad18-3ee4-4666-ba5d-cd34723f916a",
      "facts": [
       {
        "field": "code",
@@ -6199,7 +6199,7 @@
      "label": "Secondary diabetes mellitus",
      "line": 55,
      "end": 122,
-     "resource": "Condition/5258d4d4-c798-49a4-b343-aacca3d8afd7",
+     "resource": "Condition/dd119aa0-93c0-421d-975b-24ed4fa2d1db",
      "facts": [
       {
        "field": "code",
@@ -6252,7 +6252,7 @@
      "label": "Nutrition impaired due to limited access to healthful foods (finding)",
      "line": 62,
      "end": 119,
-     "resource": "Condition/ee67409b-614a-4aba-9cd7-412d77c85ad6",
+     "resource": "Condition/44d22fd9-1520-4652-8294-2e57c2108133",
      "facts": [
       {
        "field": "code",
@@ -6296,7 +6296,7 @@
      "label": "SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory specimen by NAA with probe detection",
      "line": 63,
      "end": 89,
-     "resource": "Observation/0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62",
+     "resource": "Observation/a3f86ab2-9408-43e3-b617-2f7ecdc2c3d2",
      "facts": [
       {
        "field": "code",
@@ -6367,7 +6367,7 @@
      "label": "Chlamydia trachomatis rRNA [Presence] in Urine by NAA with probe detection",
      "line": 69,
      "end": 95,
-     "resource": "Observation/81c52af1-5836-432c-8d2b-c4425815c055",
+     "resource": "Observation/afb45bdd-d3e8-4ea6-a081-3a4f36a472ca",
      "facts": [
       {
        "field": "code",
@@ -6421,7 +6421,7 @@
      "label": "Neisseria gonorrhoeae rRNA [Presence] in Urine by NAA with probe detection",
      "line": 98,
      "end": 133,
-     "resource": "Observation/51f8bb11-fed6-4add-bc48-65c50a8b7ce6",
+     "resource": "Observation/e6b91953-7061-499b-b7ed-95355974e356",
      "facts": [
       {
        "field": "code",
@@ -6492,7 +6492,7 @@
      "label": "Nuclear Ab [Titer] in Serum by Immunofluorescence",
      "line": 58,
      "end": 116,
-     "resource": "Observation/cd9a405e-e956-45e7-9b43-15d1d7055fef",
+     "resource": "Observation/e689e1e8-ed1d-4884-9d88-d187b82b9054",
      "facts": [
       {
        "field": "code",
@@ -6563,7 +6563,7 @@
      "label": "Color of Urine",
      "line": 63,
      "end": 78,
-     "resource": "Observation/a429cadf-ee04-479f-acd6-a00755d55ec4",
+     "resource": "Observation/3aef0f6e-6142-42cd-9f2e-12f6f6d2862c",
      "facts": [
       {
        "field": "code",
@@ -6634,7 +6634,7 @@
      "label": "Glucose [Mass/Volume] In Capillary Blood",
      "line": 59,
      "end": 104,
-     "resource": "Observation/74b17f0b-0c62-43d9-9594-b7720315af04",
+     "resource": "Observation/9367d03d-b739-419f-94fc-9ea199244d4c",
      "facts": [
       {
        "field": "code",
@@ -6714,7 +6714,7 @@
      "label": "5811-5",
      "line": 117,
      "end": 146,
-     "resource": "Observation/725c813c-99fb-401a-a908-b2bd43a4fd0f",
+     "resource": "Observation/05dad52e-92fe-441b-b3a7-dcfe80f50c96",
      "facts": [
       {
        "field": "code",
@@ -6785,7 +6785,7 @@
      "label": "Triglycerides",
      "line": 70,
      "end": 83,
-     "resource": "Observation/bf128b2b-74de-4c08-8e6b-59da122406de",
+     "resource": "Observation/568d2eb2-1130-4c90-9d95-913a57db19cd",
      "facts": [
       {
        "field": "code",
@@ -6830,7 +6830,7 @@
      "label": "Cholesterol in LDL by calculation",
      "line": 86,
      "end": 113,
-     "resource": "Observation/2bbcd145-e6eb-454c-815c-d13f709839bf",
+     "resource": "Observation/a9a40734-7c80-46ab-8ded-9d2e6bdff717",
      "facts": [
       {
        "field": "code",
@@ -6892,7 +6892,7 @@
      "label": "XR Chest 2 Views",
      "line": 66,
      "end": 106,
-     "resource": "Observation/9d71db77-d589-4589-96b9-670aecf08ce4",
+     "resource": "Observation/71526a71-74ca-48b8-8288-69ec61d07ac4",
      "facts": [
       {
        "field": "code",
@@ -6945,7 +6945,7 @@
      "label": "Platelets [#/volume] in Blood",
      "line": 64,
      "end": 111,
-     "resource": "Observation/3dcad7b4-7e27-4f2f-9786-455741179f70",
+     "resource": "Observation/4edfa67a-f603-451e-86d7-bd72dd0360c2",
      "facts": [
       {
        "field": "code",
@@ -7007,7 +7007,7 @@
      "label": "Sodium [Moles/\u200bvolume] in Blood",
      "line": 132,
      "end": 162,
-     "resource": "Observation/5c01bb71-7d71-4cf8-8717-d0722db320f4",
+     "resource": "Observation/2b90efad-2577-4b02-806c-da3dc5391c66",
      "facts": [
       {
        "field": "code",
@@ -7070,7 +7070,7 @@
      "label": "Potassium [Moles/\u200bvolume] in Blood",
      "line": 165,
      "end": 193,
-     "resource": "Observation/1a069e98-9861-42e5-bca8-30927718e6f5",
+     "resource": "Observation/f853a76f-1531-44f9-884e-ec4ac7e6507d",
      "facts": [
       {
        "field": "code",
@@ -7133,7 +7133,7 @@
      "label": "Chloride [Moles/volume] in Blood",
      "line": 196,
      "end": 224,
-     "resource": "Observation/8a5840bd-33f3-4f45-a45a-429c7541c43d",
+     "resource": "Observation/d8da78a0-da4e-4d82-ad26-72004df59c44",
      "facts": [
       {
        "field": "code",
@@ -7196,7 +7196,7 @@
      "label": "Carbon dioxide, total [Moles/volume] in Serum or Plasma",
      "line": 227,
      "end": 256,
-     "resource": "Observation/6d8c30e5-ca81-4125-9eb5-937926b98194",
+     "resource": "Observation/ef3b859e-8114-4f32-be3e-ffe60ff222f9",
      "facts": [
       {
        "field": "code",
@@ -7259,7 +7259,7 @@
      "label": "Urea nitrogen [Mass/volume] in Blood",
      "line": 259,
      "end": 287,
-     "resource": "Observation/051b5d29-b297-47d1-9118-955d98c6f607",
+     "resource": "Observation/23d2552d-1d99-4b4e-a2ac-f81c6918db1d",
      "facts": [
       {
        "field": "code",
@@ -7322,7 +7322,7 @@
      "label": "Creatinine [Mass/volume] in Blood",
      "line": 290,
      "end": 318,
-     "resource": "Observation/7c7691ab-0d3e-4f62-9afe-1aa3eca63900",
+     "resource": "Observation/e69dcc2b-6b53-4396-9637-92eb19e96788",
      "facts": [
       {
        "field": "code",
@@ -7385,7 +7385,7 @@
      "label": "Glucose [Mass/volume] in Blood",
      "line": 321,
      "end": 361,
-     "resource": "Observation/8707e30a-e1f7-4bfb-ac3a-2869f49d30ad",
+     "resource": "Observation/52eef0eb-aad5-4edf-872f-71e5935b7dd1",
      "facts": [
       {
        "field": "code",
@@ -7448,7 +7448,7 @@
      "label": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma",
      "line": 379,
      "end": 407,
-     "resource": "Observation/ac2238ba-7788-4b1c-a612-e1d7132ad049",
+     "resource": "Observation/29b14ef5-d043-4312-8a0a-15f925ff74d2",
      "facts": [
       {
        "field": "code",
@@ -7511,7 +7511,7 @@
      "label": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma",
      "line": 424,
      "end": 452,
-     "resource": "Observation/dd940fc1-6f40-4e80-8420-025a61678071",
+     "resource": "Observation/141999e0-5fdf-4759-9278-bccbd51283ac",
      "facts": [
       {
        "field": "code",
@@ -7591,7 +7591,7 @@
      "label": "Carbon dioxide",
      "line": 57,
      "end": 90,
-     "resource": "Observation/adb3bf67-8892-4607-9766-941c3bf85e26",
+     "resource": "Observation/077ec8b5-eb87-42a2-8ade-d0f2a0293f23",
      "facts": [
       {
        "field": "code",
@@ -7671,7 +7671,7 @@
      "label": "Leukocytes [#/\u200bvolume] in Blood by Manual count",
      "line": 60,
      "end": 78,
-     "resource": "Observation/36c26e4b-bda4-4b50-bb53-fa6a3e487717",
+     "resource": "Observation/ec3e5555-8f34-4bf0-88c8-4de107736ef7",
      "facts": [
       {
        "field": "code",
@@ -7724,7 +7724,7 @@
      "label": "Natriuretic Peptide B [Mass/Volume] In Blood",
      "line": 61,
      "end": 93,
-     "resource": "Observation/d8d0e6db-b00c-491a-aedd-3115395ee314",
+     "resource": "Observation/aa328d81-a8d9-4cea-bb73-378b20eaa691",
      "facts": [
       {
        "field": "code",
@@ -7804,7 +7804,7 @@
      "label": "Platelets [#/volume] in Blood",
      "line": 59,
      "end": 98,
-     "resource": "Observation/4872f1df-d665-4686-acb9-5af7af4ff69a",
+     "resource": "Observation/959776d3-0648-4842-aed6-32651b022b6b",
      "facts": [
       {
        "field": "code",

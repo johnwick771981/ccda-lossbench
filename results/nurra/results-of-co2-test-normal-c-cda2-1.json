@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "e6cb6f05-6b86-4245-bcbd-e004adbe1ef7",
+    "id": "6ee97e0f-b2da-4e57-879d-8029a2ac784a",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "results-of-co2-test-normal-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:628878d1-c8ee-43d0-a7f2-329795f07d41",
+     "reference": "urn:uuid:895e5206-9343-4c35-ab1a-0929375e83a1",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:7107dcc6-c67a-4ebf-98cb-e2fcfa2121e7",
+     "reference": "urn:uuid:5e577dbb-c7e2-474c-a985-59c07f174257",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,21 +56,21 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:3662fcd8-e804-4178-aa83-0fa0ebc0502f"
+        "reference": "urn:uuid:06d10db2-6ec9-493b-acb9-33818a782b75"
        },
        {
-        "reference": "urn:uuid:adb3bf67-8892-4607-9766-941c3bf85e26"
+        "reference": "urn:uuid:077ec8b5-eb87-42a2-8ade-d0f2a0293f23"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:e6cb6f05-6b86-4245-bcbd-e004adbe1ef7"
+   "fullUrl": "urn:uuid:6ee97e0f-b2da-4e57-879d-8029a2ac784a"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "628878d1-c8ee-43d0-a7f2-329795f07d41",
+    "id": "895e5206-9343-4c35-ab1a-0929375e83a1",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -104,12 +104,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:628878d1-c8ee-43d0-a7f2-329795f07d41"
+   "fullUrl": "urn:uuid:895e5206-9343-4c35-ab1a-0929375e83a1"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "74b958fc-137e-4b61-95d7-40f299aa7cf2",
+    "id": "c3749feb-0dd8-4fe6-b48d-8e34412a7b9a",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -126,12 +126,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:74b958fc-137e-4b61-95d7-40f299aa7cf2"
+   "fullUrl": "urn:uuid:c3749feb-0dd8-4fe6-b48d-8e34412a7b9a"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "7107dcc6-c67a-4ebf-98cb-e2fcfa2121e7",
+    "id": "5e577dbb-c7e2-474c-a985-59c07f174257",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -141,12 +141,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:7107dcc6-c67a-4ebf-98cb-e2fcfa2121e7"
+   "fullUrl": "urn:uuid:5e577dbb-c7e2-474c-a985-59c07f174257"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "3662fcd8-e804-4178-aa83-0fa0ebc0502f",
+    "id": "06d10db2-6ec9-493b-acb9-33818a782b75",
     "identifier": [
      {
       "system": "urn:uuid:8DFF4B72-E8FE-11E4-B48A-460231621F93",
@@ -175,22 +175,22 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:628878d1-c8ee-43d0-a7f2-329795f07d41",
+     "reference": "urn:uuid:895e5206-9343-4c35-ab1a-0929375e83a1",
      "display": "Example Patient"
     },
     "result": [
      {
-      "reference": "urn:uuid:adb3bf67-8892-4607-9766-941c3bf85e26",
+      "reference": "urn:uuid:077ec8b5-eb87-42a2-8ade-d0f2a0293f23",
       "display": "Carbon dioxide"
      }
     ]
    },
-   "fullUrl": "urn:uuid:3662fcd8-e804-4178-aa83-0fa0ebc0502f"
+   "fullUrl": "urn:uuid:06d10db2-6ec9-493b-acb9-33818a782b75"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "adb3bf67-8892-4607-9766-941c3bf85e26",
+    "id": "077ec8b5-eb87-42a2-8ade-d0f2a0293f23",
     "identifier": [
      {
       "system": "urn:uuid:503B5578-E8FF-11E4-B48A-460231621F93",
@@ -224,7 +224,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:628878d1-c8ee-43d0-a7f2-329795f07d41",
+     "reference": "urn:uuid:895e5206-9343-4c35-ab1a-0929375e83a1",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-08-15T10:05:00-08:00",
@@ -267,7 +267,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"ResultComp1\"><td id=\"ResultComp1Name\">CO2</td><td>27</td><td>mmol/L</td><td>23-29 mmol/L</td><td>8/15/2012</td><td>Normal</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:adb3bf67-8892-4607-9766-941c3bf85e26"
+   "fullUrl": "urn:uuid:077ec8b5-eb87-42a2-8ade-d0f2a0293f23"
   }
  ],
  "identifier": {

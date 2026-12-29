@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "7fabb6f9-48b3-475f-968d-273fcd80042b",
+    "id": "02cba7ec-3c32-4635-b3d1-2506773e05fa",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "allergy-to-specific-drug-class-penicillins-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:8d6af1a9-5c59-4561-8405-aff731329635",
+     "reference": "urn:uuid:143bcfcb-2ba2-4dd7-80c1-08ee5c1fcd28",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:b4a716c2-1341-418f-9ff2-5a9cb30b78b4",
+     "reference": "urn:uuid:b7863d6a-e9b7-40ee-9487-73e986960756",
      "display": "Example Clinic"
     },
     "section": [
@@ -54,18 +54,18 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:3770c9eb-96fd-4b3a-a279-c6ca2980688c"
+        "reference": "urn:uuid:2e59c996-d741-426d-8e53-95d5058851f5"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:7fabb6f9-48b3-475f-968d-273fcd80042b"
+   "fullUrl": "urn:uuid:02cba7ec-3c32-4635-b3d1-2506773e05fa"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "8d6af1a9-5c59-4561-8405-aff731329635",
+    "id": "143bcfcb-2ba2-4dd7-80c1-08ee5c1fcd28",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -99,12 +99,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:8d6af1a9-5c59-4561-8405-aff731329635"
+   "fullUrl": "urn:uuid:143bcfcb-2ba2-4dd7-80c1-08ee5c1fcd28"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "44aeac35-d819-4dd1-8641-5f88f7d1d38e",
+    "id": "8fc2ed5c-d2ee-4708-ba9e-859269395101",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -121,12 +121,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:44aeac35-d819-4dd1-8641-5f88f7d1d38e"
+   "fullUrl": "urn:uuid:8fc2ed5c-d2ee-4708-ba9e-859269395101"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "b4a716c2-1341-418f-9ff2-5a9cb30b78b4",
+    "id": "b7863d6a-e9b7-40ee-9487-73e986960756",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -136,7 +136,7 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:b4a716c2-1341-418f-9ff2-5a9cb30b78b4"
+   "fullUrl": "urn:uuid:b7863d6a-e9b7-40ee-9487-73e986960756"
   },
   {
    "resource": {
@@ -146,7 +146,7 @@
       "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
      ]
     },
-    "id": "3770c9eb-96fd-4b3a-a279-c6ca2980688c",
+    "id": "2e59c996-d741-426d-8e53-95d5058851f5",
     "identifier": [
      {
       "system": "urn:uuid:4a2ac5fc-0c85-4223-baee-c2e254803974",
@@ -185,13 +185,13 @@
      "text": "Penicillin"
     },
     "patient": {
-     "reference": "urn:uuid:8d6af1a9-5c59-4561-8405-aff731329635",
+     "reference": "urn:uuid:143bcfcb-2ba2-4dd7-80c1-08ee5c1fcd28",
      "display": "Example Patient"
     },
     "onsetDateTime": "2006",
     "recordedDate": "2014-01-04",
     "recorder": {
-     "reference": "urn:uuid:4e331c28-d2f3-4cfd-881c-eaf7c85e0f8f",
+     "reference": "urn:uuid:c93dabef-511e-4cf6-8e4d-d0e4e0eca8ca",
      "display": "Henry Seven"
     },
     "reaction": [
@@ -217,12 +217,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy3\"><td id=\"allergy3allergen\">Penicillins (drug class)</td><td id=\"allergy3reaction\">Anaphylaxis</td><td id=\"allergy3reactionseverity\">Severe</td><td>Jan 4 2014</td><td>2006</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:3770c9eb-96fd-4b3a-a279-c6ca2980688c"
+   "fullUrl": "urn:uuid:2e59c996-d741-426d-8e53-95d5058851f5"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "4e331c28-d2f3-4cfd-881c-eaf7c85e0f8f",
+    "id": "c93dabef-511e-4cf6-8e4d-d0e4e0eca8ca",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -246,15 +246,15 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:4e331c28-d2f3-4cfd-881c-eaf7c85e0f8f"
+   "fullUrl": "urn:uuid:c93dabef-511e-4cf6-8e4d-d0e4e0eca8ca"
   },
   {
    "resource": {
     "resourceType": "Provenance",
-    "id": "1e0f005a-b9e9-4360-9720-5b9608301f90",
+    "id": "01189048-7aad-49df-9dd3-9ab349a81c0d",
     "target": [
      {
-      "reference": "urn:uuid:3770c9eb-96fd-4b3a-a279-c6ca2980688c"
+      "reference": "urn:uuid:2e59c996-d741-426d-8e53-95d5058851f5"
      }
     ],
     "recorded": "2014-01-04",
@@ -270,13 +270,13 @@
        ]
       },
       "who": {
-       "reference": "urn:uuid:4e331c28-d2f3-4cfd-881c-eaf7c85e0f8f",
+       "reference": "urn:uuid:c93dabef-511e-4cf6-8e4d-d0e4e0eca8ca",
        "display": "Henry Seven"
       }
      }
     ]
    },
-   "fullUrl": "urn:uuid:1e0f005a-b9e9-4360-9720-5b9608301f90"
+   "fullUrl": "urn:uuid:01189048-7aad-49df-9dd3-9ab349a81c0d"
   }
  ],
  "identifier": {

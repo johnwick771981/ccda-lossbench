@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "8438436e-46f6-4f55-9312-ca26889a6139",
+    "id": "4923876f-f875-4ecb-ba48-f45bf89fccf9",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "basic-metabolic-panel-with-troponin-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:6ecbe286-cdec-4a8d-b075-c54aad817e59",
+     "reference": "urn:uuid:802929e8-777f-4dc9-9666-23ed01b8024a",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,51 +56,51 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:8844cb6d-04a3-407e-8289-8cf383b17843"
+        "reference": "urn:uuid:4e7f2cc0-ba72-4e30-b36d-9a1bf7fb7599"
        },
        {
-        "reference": "urn:uuid:5c01bb71-7d71-4cf8-8717-d0722db320f4"
+        "reference": "urn:uuid:2b90efad-2577-4b02-806c-da3dc5391c66"
        },
        {
-        "reference": "urn:uuid:1a069e98-9861-42e5-bca8-30927718e6f5"
+        "reference": "urn:uuid:f853a76f-1531-44f9-884e-ec4ac7e6507d"
        },
        {
-        "reference": "urn:uuid:8a5840bd-33f3-4f45-a45a-429c7541c43d"
+        "reference": "urn:uuid:d8da78a0-da4e-4d82-ad26-72004df59c44"
        },
        {
-        "reference": "urn:uuid:6d8c30e5-ca81-4125-9eb5-937926b98194"
+        "reference": "urn:uuid:ef3b859e-8114-4f32-be3e-ffe60ff222f9"
        },
        {
-        "reference": "urn:uuid:051b5d29-b297-47d1-9118-955d98c6f607"
+        "reference": "urn:uuid:23d2552d-1d99-4b4e-a2ac-f81c6918db1d"
        },
        {
-        "reference": "urn:uuid:7c7691ab-0d3e-4f62-9afe-1aa3eca63900"
+        "reference": "urn:uuid:e69dcc2b-6b53-4396-9637-92eb19e96788"
        },
        {
-        "reference": "urn:uuid:8707e30a-e1f7-4bfb-ac3a-2869f49d30ad"
+        "reference": "urn:uuid:52eef0eb-aad5-4edf-872f-71e5935b7dd1"
        },
        {
-        "reference": "urn:uuid:4631f78f-1978-4d4b-b38d-ffd40e518deb"
+        "reference": "urn:uuid:8c84b3bb-34db-4692-a81c-51e5a1655bb8"
        },
        {
-        "reference": "urn:uuid:ac2238ba-7788-4b1c-a612-e1d7132ad049"
+        "reference": "urn:uuid:29b14ef5-d043-4312-8a0a-15f925ff74d2"
        },
        {
-        "reference": "urn:uuid:0229da7e-4d04-4fd7-bbc5-2d7a3ce39602"
+        "reference": "urn:uuid:2d38faee-5d07-47ca-95f8-96d94d65eae6"
        },
        {
-        "reference": "urn:uuid:dd940fc1-6f40-4e80-8420-025a61678071"
+        "reference": "urn:uuid:141999e0-5fdf-4759-9278-bccbd51283ac"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:8438436e-46f6-4f55-9312-ca26889a6139"
+   "fullUrl": "urn:uuid:4923876f-f875-4ecb-ba48-f45bf89fccf9"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+    "id": "47df9d5a-0994-4077-bc30-85253a095b43",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -134,12 +134,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78"
+   "fullUrl": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "5cea1cdd-0a47-41db-89e0-bad13f3dfa9b",
+    "id": "1201847f-d131-429c-87d1-13be371a6903",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -156,12 +156,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:5cea1cdd-0a47-41db-89e0-bad13f3dfa9b"
+   "fullUrl": "urn:uuid:1201847f-d131-429c-87d1-13be371a6903"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "6ecbe286-cdec-4a8d-b075-c54aad817e59",
+    "id": "802929e8-777f-4dc9-9666-23ed01b8024a",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -171,12 +171,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:6ecbe286-cdec-4a8d-b075-c54aad817e59"
+   "fullUrl": "urn:uuid:802929e8-777f-4dc9-9666-23ed01b8024a"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "8844cb6d-04a3-407e-8289-8cf383b17843",
+    "id": "4e7f2cc0-ba72-4e30-b36d-9a1bf7fb7599",
     "identifier": [
      {
       "system": "urn:uuid:cda1fc54-59fb-412d-86e0-acf6b78aa9a6",
@@ -205,46 +205,46 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "result": [
      {
-      "reference": "urn:uuid:5c01bb71-7d71-4cf8-8717-d0722db320f4",
+      "reference": "urn:uuid:2b90efad-2577-4b02-806c-da3dc5391c66",
       "display": "Sodium [Moles/\u200bvolume] in Blood"
      },
      {
-      "reference": "urn:uuid:1a069e98-9861-42e5-bca8-30927718e6f5",
+      "reference": "urn:uuid:f853a76f-1531-44f9-884e-ec4ac7e6507d",
       "display": "Potassium [Moles/\u200bvolume] in Blood"
      },
      {
-      "reference": "urn:uuid:8a5840bd-33f3-4f45-a45a-429c7541c43d",
+      "reference": "urn:uuid:d8da78a0-da4e-4d82-ad26-72004df59c44",
       "display": "Chloride [Moles/volume] in Blood"
      },
      {
-      "reference": "urn:uuid:6d8c30e5-ca81-4125-9eb5-937926b98194",
+      "reference": "urn:uuid:ef3b859e-8114-4f32-be3e-ffe60ff222f9",
       "display": "Carbon dioxide, total [Moles/volume] in Serum or Plasma"
      },
      {
-      "reference": "urn:uuid:051b5d29-b297-47d1-9118-955d98c6f607",
+      "reference": "urn:uuid:23d2552d-1d99-4b4e-a2ac-f81c6918db1d",
       "display": "Urea nitrogen [Mass/volume] in Blood"
      },
      {
-      "reference": "urn:uuid:7c7691ab-0d3e-4f62-9afe-1aa3eca63900",
+      "reference": "urn:uuid:e69dcc2b-6b53-4396-9637-92eb19e96788",
       "display": "Creatinine [Mass/volume] in Blood"
      },
      {
-      "reference": "urn:uuid:8707e30a-e1f7-4bfb-ac3a-2869f49d30ad",
+      "reference": "urn:uuid:52eef0eb-aad5-4edf-872f-71e5935b7dd1",
       "display": "Glucose [Mass/volume] in Blood"
      }
     ]
    },
-   "fullUrl": "urn:uuid:8844cb6d-04a3-407e-8289-8cf383b17843"
+   "fullUrl": "urn:uuid:4e7f2cc0-ba72-4e30-b36d-9a1bf7fb7599"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "5c01bb71-7d71-4cf8-8717-d0722db320f4",
+    "id": "2b90efad-2577-4b02-806c-da3dc5391c66",
     "identifier": [
      {
       "system": "urn:uuid:d8fe6100-c31a-4b8c-b97d-57a6bd415bf7",
@@ -278,7 +278,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-02T09:08:00-05:00",
@@ -321,12 +321,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result1\"><td id=\"Result1Name\">Na</td><td>140 mmol/L</td><td>Normal</td><td>135-145 mmol/L</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:5c01bb71-7d71-4cf8-8717-d0722db320f4"
+   "fullUrl": "urn:uuid:2b90efad-2577-4b02-806c-da3dc5391c66"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "1a069e98-9861-42e5-bca8-30927718e6f5",
+    "id": "f853a76f-1531-44f9-884e-ec4ac7e6507d",
     "identifier": [
      {
       "system": "urn:uuid:3ee6ac58-d22c-4416-9acc-c1c75c1c2c91",
@@ -360,7 +360,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-02T09:08:00-05:00",
@@ -403,12 +403,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result2\"><td id=\"Result2Name\">K</td><td>4.2 mmol/L</td><td>Normal</td><td>3.5-5.2 mmol/L</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:1a069e98-9861-42e5-bca8-30927718e6f5"
+   "fullUrl": "urn:uuid:f853a76f-1531-44f9-884e-ec4ac7e6507d"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "8a5840bd-33f3-4f45-a45a-429c7541c43d",
+    "id": "d8da78a0-da4e-4d82-ad26-72004df59c44",
     "identifier": [
      {
       "system": "urn:uuid:0431a3ec-8ad6-49da-9de1-0a8704b7609d",
@@ -442,7 +442,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-02T09:08:00-05:00",
@@ -485,12 +485,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result3\"><td id=\"Result3Name\">Cl</td><td>98 mmol/L</td><td>Normal</td><td>95-110 mmol/L</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:8a5840bd-33f3-4f45-a45a-429c7541c43d"
+   "fullUrl": "urn:uuid:d8da78a0-da4e-4d82-ad26-72004df59c44"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "6d8c30e5-ca81-4125-9eb5-937926b98194",
+    "id": "ef3b859e-8114-4f32-be3e-ffe60ff222f9",
     "identifier": [
      {
       "system": "urn:uuid:70c62997-9f12-4b7c-9023-0cdf249336a7",
@@ -524,7 +524,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-02T09:08:00-05:00",
@@ -567,12 +567,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result4\"><td id=\"Result4Name\">CO2</td><td>24 mmol/L</td><td>Normal</td><td>23-29 mmol/L</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:6d8c30e5-ca81-4125-9eb5-937926b98194"
+   "fullUrl": "urn:uuid:ef3b859e-8114-4f32-be3e-ffe60ff222f9"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "051b5d29-b297-47d1-9118-955d98c6f607",
+    "id": "23d2552d-1d99-4b4e-a2ac-f81c6918db1d",
     "identifier": [
      {
       "system": "urn:uuid:e3db8661-71b7-4cf3-a666-4ed9e127e134",
@@ -606,7 +606,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-02T09:08:00-05:00",
@@ -649,12 +649,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result5\"><td id=\"Result5Name\">BUN</td><td>10 mg/dL</td><td>Normal</td><td>8-24 mg/dL</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:051b5d29-b297-47d1-9118-955d98c6f607"
+   "fullUrl": "urn:uuid:23d2552d-1d99-4b4e-a2ac-f81c6918db1d"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "7c7691ab-0d3e-4f62-9afe-1aa3eca63900",
+    "id": "e69dcc2b-6b53-4396-9637-92eb19e96788",
     "identifier": [
      {
       "system": "urn:uuid:21261c16-b527-49f2-916b-2ad5dabf4381",
@@ -688,7 +688,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-02T09:08:00-05:00",
@@ -731,12 +731,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result6\"><td id=\"Result6Name\">Cr</td><td>1.2 mg/dL</td><td>Normal</td><td>0.8-1.3 mg/dL</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:7c7691ab-0d3e-4f62-9afe-1aa3eca63900"
+   "fullUrl": "urn:uuid:e69dcc2b-6b53-4396-9637-92eb19e96788"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "8707e30a-e1f7-4bfb-ac3a-2869f49d30ad",
+    "id": "52eef0eb-aad5-4edf-872f-71e5935b7dd1",
     "identifier": [
      {
       "system": "urn:uuid:7e68c2a8-a507-413b-aed4-87de5081b369",
@@ -770,7 +770,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-02T09:08:00-05:00",
@@ -813,12 +813,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result7\"><td id=\"Result7Name\">Glu</td><td>185 mg/dL</td><td>High</td><td>70-140 mg/dL</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:8707e30a-e1f7-4bfb-ac3a-2869f49d30ad"
+   "fullUrl": "urn:uuid:52eef0eb-aad5-4edf-872f-71e5935b7dd1"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "4631f78f-1978-4d4b-b38d-ffd40e518deb",
+    "id": "8c84b3bb-34db-4692-a81c-51e5a1655bb8",
     "identifier": [
      {
       "system": "urn:uuid:950c948f-e5b2-4973-b7c0-e9ee08875e04",
@@ -847,22 +847,22 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "result": [
      {
-      "reference": "urn:uuid:ac2238ba-7788-4b1c-a612-e1d7132ad049",
+      "reference": "urn:uuid:29b14ef5-d043-4312-8a0a-15f925ff74d2",
       "display": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma"
      }
     ]
    },
-   "fullUrl": "urn:uuid:4631f78f-1978-4d4b-b38d-ffd40e518deb"
+   "fullUrl": "urn:uuid:8c84b3bb-34db-4692-a81c-51e5a1655bb8"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "ac2238ba-7788-4b1c-a612-e1d7132ad049",
+    "id": "29b14ef5-d043-4312-8a0a-15f925ff74d2",
     "identifier": [
      {
       "system": "urn:uuid:01323ca7-4a72-4ae3-963d-af903df828d2",
@@ -896,7 +896,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-02T09:08:00-05:00",
@@ -939,12 +939,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result8\"><td id=\"Result8Name\">Troponin T</td><td>0.01 ng/mL</td><td>Normal</td><td>0.0-0.10 ng/mL</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:ac2238ba-7788-4b1c-a612-e1d7132ad049"
+   "fullUrl": "urn:uuid:29b14ef5-d043-4312-8a0a-15f925ff74d2"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "0229da7e-4d04-4fd7-bbc5-2d7a3ce39602",
+    "id": "2d38faee-5d07-47ca-95f8-96d94d65eae6",
     "identifier": [
      {
       "system": "urn:uuid:a4307cb2-b3b4-4f42-be03-1d9077376f4a",
@@ -973,22 +973,22 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "result": [
      {
-      "reference": "urn:uuid:dd940fc1-6f40-4e80-8420-025a61678071",
+      "reference": "urn:uuid:141999e0-5fdf-4759-9278-bccbd51283ac",
       "display": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma"
      }
     ]
    },
-   "fullUrl": "urn:uuid:0229da7e-4d04-4fd7-bbc5-2d7a3ce39602"
+   "fullUrl": "urn:uuid:2d38faee-5d07-47ca-95f8-96d94d65eae6"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "dd940fc1-6f40-4e80-8420-025a61678071",
+    "id": "141999e0-5fdf-4759-9278-bccbd51283ac",
     "identifier": [
      {
       "system": "urn:uuid:bf9c0a26-4524-4395-b3ce-100450b9c9ac",
@@ -1022,7 +1022,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:05a6c84c-c403-49cb-b4e8-082ff95d5c78",
+     "reference": "urn:uuid:47df9d5a-0994-4077-bc30-85253a095b43",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2012-10-03T10:08:00-05:00",
@@ -1065,7 +1065,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result9\"><td id=\"Result9Name\">Troponin T</td><td>0.01 ng/mL</td><td>Normal</td><td>0.0-0.10 ng/mL</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:dd940fc1-6f40-4e80-8420-025a61678071"
+   "fullUrl": "urn:uuid:141999e0-5fdf-4759-9278-bccbd51283ac"
   }
  ],
  "identifier": {

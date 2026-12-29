@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "1370a55f-6fbb-4fca-b49e-6abf50d15d39",
+    "id": "47e4976c-66ff-461f-b0cc-3a414e2b7dc5",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "free-text-medication-sig-c-cdar2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:cdaa2da1-377b-40b9-b928-39d8cd1cf3cd",
+     "reference": "urn:uuid:a36b681b-0a01-44c5-bce4-bed93a5c88b6",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:e25ff91a-bd9d-438f-9075-c1c0ccf1527f",
+     "reference": "urn:uuid:94498168-094b-42c0-bb21-728f78df042d",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,18 +56,18 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:81b085a5-97d1-49c4-a27e-c8209e9c62bd"
+        "reference": "urn:uuid:f3e0ca7a-4266-4ded-be67-561b33cfdcc1"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:1370a55f-6fbb-4fca-b49e-6abf50d15d39"
+   "fullUrl": "urn:uuid:47e4976c-66ff-461f-b0cc-3a414e2b7dc5"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "cdaa2da1-377b-40b9-b928-39d8cd1cf3cd",
+    "id": "a36b681b-0a01-44c5-bce4-bed93a5c88b6",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -101,12 +101,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:cdaa2da1-377b-40b9-b928-39d8cd1cf3cd"
+   "fullUrl": "urn:uuid:a36b681b-0a01-44c5-bce4-bed93a5c88b6"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "35ce980c-6536-4f06-a762-3c182fc77860",
+    "id": "3439cf17-c186-4e9e-9481-92fe0d1f8b86",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -123,12 +123,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:35ce980c-6536-4f06-a762-3c182fc77860"
+   "fullUrl": "urn:uuid:3439cf17-c186-4e9e-9481-92fe0d1f8b86"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "e25ff91a-bd9d-438f-9075-c1c0ccf1527f",
+    "id": "94498168-094b-42c0-bb21-728f78df042d",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -138,12 +138,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:e25ff91a-bd9d-438f-9075-c1c0ccf1527f"
+   "fullUrl": "urn:uuid:94498168-094b-42c0-bb21-728f78df042d"
   },
   {
    "resource": {
     "resourceType": "MedicationStatement",
-    "id": "81b085a5-97d1-49c4-a27e-c8209e9c62bd",
+    "id": "f3e0ca7a-4266-4ded-be67-561b33cfdcc1",
     "identifier": [
      {
       "system": "urn:uuid:1310a2d3-f888-4722-b4c4-a3c5911ac7f9",
@@ -155,7 +155,7 @@
      "text": "Medication information not available"
     },
     "subject": {
-     "reference": "urn:uuid:cdaa2da1-377b-40b9-b928-39d8cd1cf3cd",
+     "reference": "urn:uuid:a36b681b-0a01-44c5-bce4-bed93a5c88b6",
      "display": "Example Patient"
     },
     "effectivePeriod": {
@@ -177,7 +177,7 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_1\"><td><span id=\"MedicationSIG\">Experimental &#39;150 cure-all drug&#39;, take one tab by mouth every morning</span></td><td>Jan 10 2018</td><td>Active</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:81b085a5-97d1-49c4-a27e-c8209e9c62bd"
+   "fullUrl": "urn:uuid:f3e0ca7a-4266-4ded-be67-561b33cfdcc1"
   }
  ],
  "identifier": {

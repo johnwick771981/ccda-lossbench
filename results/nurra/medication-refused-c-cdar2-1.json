@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "c7eddcb5-1d25-4749-a03b-d78a1d6a2e84",
+    "id": "12eeeada-c20b-464c-806b-8034d5b72c2f",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "medication-refused-c-cdar2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:3027f13a-b6e7-4638-9c4a-20c80dcf6ea2",
+     "reference": "urn:uuid:44ebfba4-39af-43c0-84a0-dbfd8afa7e5c",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:3c00fe53-5fda-48cd-9dc2-44f170f853da",
+     "reference": "urn:uuid:eee6ddf7-7b33-48a5-a1c4-c28124d60710",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,18 +56,18 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:64910a7b-d762-4bba-a3e8-7bf0b95d751c"
+        "reference": "urn:uuid:9a1b633c-a244-4299-aa64-9bbe99de88dd"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:c7eddcb5-1d25-4749-a03b-d78a1d6a2e84"
+   "fullUrl": "urn:uuid:12eeeada-c20b-464c-806b-8034d5b72c2f"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "3027f13a-b6e7-4638-9c4a-20c80dcf6ea2",
+    "id": "44ebfba4-39af-43c0-84a0-dbfd8afa7e5c",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -101,12 +101,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:3027f13a-b6e7-4638-9c4a-20c80dcf6ea2"
+   "fullUrl": "urn:uuid:44ebfba4-39af-43c0-84a0-dbfd8afa7e5c"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "9eb35a87-1643-4775-9cfc-2b8f9b4484a8",
+    "id": "7cbc5608-de93-47dc-aa80-6d0163542abd",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -123,12 +123,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:9eb35a87-1643-4775-9cfc-2b8f9b4484a8"
+   "fullUrl": "urn:uuid:7cbc5608-de93-47dc-aa80-6d0163542abd"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "3c00fe53-5fda-48cd-9dc2-44f170f853da",
+    "id": "eee6ddf7-7b33-48a5-a1c4-c28124d60710",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -138,12 +138,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:3c00fe53-5fda-48cd-9dc2-44f170f853da"
+   "fullUrl": "urn:uuid:eee6ddf7-7b33-48a5-a1c4-c28124d60710"
   },
   {
    "resource": {
     "resourceType": "MedicationRequest",
-    "id": "64910a7b-d762-4bba-a3e8-7bf0b95d751c",
+    "id": "9a1b633c-a244-4299-aa64-9bbe99de88dd",
     "identifier": [
      {
       "system": "urn:uuid:47d3e719-f688-459d-bcdc-47c6de0767b9",
@@ -164,12 +164,12 @@
      "text": "lisinopril 10 MG Oral Tablet"
     },
     "subject": {
-     "reference": "urn:uuid:3027f13a-b6e7-4638-9c4a-20c80dcf6ea2",
+     "reference": "urn:uuid:44ebfba4-39af-43c0-84a0-dbfd8afa7e5c",
      "display": "Example Patient"
     },
     "authoredOn": "2018-03-15T11:23:05-05:00",
     "requester": {
-     "reference": "urn:uuid:0b1a98df-fa49-4803-8c93-503b3afee3f8",
+     "reference": "urn:uuid:6e0eccb1-2f96-4607-b4df-9ba818217204",
      "display": "Heartly Sixer MD"
     },
     "dosageInstruction": [
@@ -188,12 +188,12 @@
      "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_0\"><td>Patient refused:<span id=\"MedicationName_0\">Lisinopril 10mg Oral Tablet</span></td><td>NA</td><td>March 15, 2018</td><td id=\"Medication_0_comment\">Patient refused</td></tr></div>"
     }
    },
-   "fullUrl": "urn:uuid:64910a7b-d762-4bba-a3e8-7bf0b95d751c"
+   "fullUrl": "urn:uuid:9a1b633c-a244-4299-aa64-9bbe99de88dd"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "0b1a98df-fa49-4803-8c93-503b3afee3f8",
+    "id": "6e0eccb1-2f96-4607-b4df-9ba818217204",
     "identifier": [
      {
       "system": "http://hl7.org/fhir/sid/us-npi",
@@ -231,15 +231,15 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:0b1a98df-fa49-4803-8c93-503b3afee3f8"
+   "fullUrl": "urn:uuid:6e0eccb1-2f96-4607-b4df-9ba818217204"
   },
   {
    "resource": {
     "resourceType": "Provenance",
-    "id": "ee986ad2-709c-4442-b2ca-bba6eddabfda",
+    "id": "3d500ad4-6eca-4349-9ad6-e911efa4bb48",
     "target": [
      {
-      "reference": "urn:uuid:64910a7b-d762-4bba-a3e8-7bf0b95d751c"
+      "reference": "urn:uuid:9a1b633c-a244-4299-aa64-9bbe99de88dd"
      }
     ],
     "recorded": "2018-03-15T11:23:05-05:00",
@@ -255,13 +255,13 @@
        ]
       },
       "who": {
-       "reference": "urn:uuid:0b1a98df-fa49-4803-8c93-503b3afee3f8",
+       "reference": "urn:uuid:6e0eccb1-2f96-4607-b4df-9ba818217204",
        "display": "Heartly Sixer MD"
       }
      }
     ]
    },
-   "fullUrl": "urn:uuid:ee986ad2-709c-4442-b2ca-bba6eddabfda"
+   "fullUrl": "urn:uuid:3d500ad4-6eca-4349-9ad6-e911efa4bb48"
   }
  ],
  "identifier": {

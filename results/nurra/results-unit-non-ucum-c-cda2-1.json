@@ -5,7 +5,7 @@
   {
    "resource": {
     "resourceType": "Composition",
-    "id": "49bc14fc-7e9c-444c-8586-caed032dd46c",
+    "id": "d71b3f85-b3f2-49e5-8017-587355710e0c",
     "identifier": {
      "system": "urn:oid:2.16.840.1.113883.19.5",
      "value": "results-unit-non-ucum-c-cda2-1"
@@ -22,7 +22,7 @@
      "text": "Summarization of Episode Note"
     },
     "subject": {
-     "reference": "urn:uuid:16c6afa2-6467-4e9a-a16d-747f93cb40a7",
+     "reference": "urn:uuid:da068125-8580-4f8d-a5d5-ad1c26ffb43f",
      "display": "Example Patient"
     },
     "date": "2024-01-01T12:00:00+00:00",
@@ -34,7 +34,7 @@
     "title": "Example",
     "confidentiality": "N",
     "custodian": {
-     "reference": "urn:uuid:da057461-c4e6-4d79-999c-946fe07baa56",
+     "reference": "urn:uuid:ad5dcbd0-7b8d-4bb3-a546-678d64d5d6e4",
      "display": "Example Clinic"
     },
     "section": [
@@ -56,21 +56,21 @@
       },
       "entry": [
        {
-        "reference": "urn:uuid:15fd04f6-314a-477c-8f24-2fcaa61804fc"
+        "reference": "urn:uuid:f56313d0-b3b4-4f14-8d3b-484ca1778ac9"
        },
        {
-        "reference": "urn:uuid:3dcad7b4-7e27-4f2f-9786-455741179f70"
+        "reference": "urn:uuid:4edfa67a-f603-451e-86d7-bd72dd0360c2"
        }
       ]
      }
     ]
    },
-   "fullUrl": "urn:uuid:49bc14fc-7e9c-444c-8586-caed032dd46c"
+   "fullUrl": "urn:uuid:d71b3f85-b3f2-49e5-8017-587355710e0c"
   },
   {
    "resource": {
     "resourceType": "Patient",
-    "id": "16c6afa2-6467-4e9a-a16d-747f93cb40a7",
+    "id": "da068125-8580-4f8d-a5d5-ad1c26ffb43f",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -104,12 +104,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:16c6afa2-6467-4e9a-a16d-747f93cb40a7"
+   "fullUrl": "urn:uuid:da068125-8580-4f8d-a5d5-ad1c26ffb43f"
   },
   {
    "resource": {
     "resourceType": "Practitioner",
-    "id": "4395854c-8eec-4cff-8b96-e81ea3e3e7c4",
+    "id": "8068f145-2973-4e84-8260-76d786f755ca",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -126,12 +126,12 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:4395854c-8eec-4cff-8b96-e81ea3e3e7c4"
+   "fullUrl": "urn:uuid:8068f145-2973-4e84-8260-76d786f755ca"
   },
   {
    "resource": {
     "resourceType": "Organization",
-    "id": "da057461-c4e6-4d79-999c-946fe07baa56",
+    "id": "ad5dcbd0-7b8d-4bb3-a546-678d64d5d6e4",
     "identifier": [
      {
       "system": "urn:oid:2.16.840.1.113883.19.5",
@@ -141,12 +141,12 @@
     "name": "Example Clinic",
     "active": true
    },
-   "fullUrl": "urn:uuid:da057461-c4e6-4d79-999c-946fe07baa56"
+   "fullUrl": "urn:uuid:ad5dcbd0-7b8d-4bb3-a546-678d64d5d6e4"
   },
   {
    "resource": {
     "resourceType": "DiagnosticReport",
-    "id": "15fd04f6-314a-477c-8f24-2fcaa61804fc",
+    "id": "f56313d0-b3b4-4f14-8d3b-484ca1778ac9",
     "identifier": [
      {
       "system": "urn:oid:1.2.3.4",
@@ -175,23 +175,23 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:16c6afa2-6467-4e9a-a16d-747f93cb40a7",
+     "reference": "urn:uuid:da068125-8580-4f8d-a5d5-ad1c26ffb43f",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2014-02-13T10:37:00-06:00",
     "result": [
      {
-      "reference": "urn:uuid:3dcad7b4-7e27-4f2f-9786-455741179f70",
+      "reference": "urn:uuid:4edfa67a-f603-451e-86d7-bd72dd0360c2",
       "display": "Platelets [#/volume] in Blood"
      }
     ]
    },
-   "fullUrl": "urn:uuid:15fd04f6-314a-477c-8f24-2fcaa61804fc"
+   "fullUrl": "urn:uuid:f56313d0-b3b4-4f14-8d3b-484ca1778ac9"
   },
   {
    "resource": {
     "resourceType": "Observation",
-    "id": "3dcad7b4-7e27-4f2f-9786-455741179f70",
+    "id": "4edfa67a-f603-451e-86d7-bd72dd0360c2",
     "identifier": [
      {
       "system": "urn:oid:1.2.3.4.5",
@@ -225,7 +225,7 @@
      ]
     },
     "subject": {
-     "reference": "urn:uuid:16c6afa2-6467-4e9a-a16d-747f93cb40a7",
+     "reference": "urn:uuid:da068125-8580-4f8d-a5d5-ad1c26ffb43f",
      "display": "Example Patient"
     },
     "effectiveDateTime": "2014-02-13T10:37:00-06:00",
@@ -245,7 +245,7 @@
      }
     ]
    },
-   "fullUrl": "urn:uuid:3dcad7b4-7e27-4f2f-9786-455741179f70"
+   "fullUrl": "urn:uuid:4edfa67a-f603-451e-86d7-bd72dd0360c2"
   }
  ],
  "identifier": {
