@@ -1,0 +1,270 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "e92f2109-f966-4497-b9e1-9cb4ab06a78e",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "results-of-covid-test-positive-normal-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:8fea11f8-5394-42c6-b2c3-663e7178a85b",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:4d468039-375d-4764-af53-187ea2d2d201",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "Relevant diagnostic tests and/or laboratory data"
+        }
+       ],
+       "text": "Relevant diagnostic tests and/or laboratory data"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Description</th><th>Value / Unit</th><th>Interpretation</th><th>Reference Range</th></tr></thead><tbody><tr><th>SARS coronavirus 2 RNA panel</th></tr><tr id=\"LabResult3\"><td>SARS coronavirus 2 RNA</td><td>Detected</td><td>Abnormal</td><td>Reference (Normal) for this test is not detected</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dcb50a0b-3daf-4a6f-9d5e-a005de1bf45b"
+       },
+       {
+        "reference": "urn:uuid:0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e92f2109-f966-4497-b9e1-9cb4ab06a78e"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "8fea11f8-5394-42c6-b2c3-663e7178a85b",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:8fea11f8-5394-42c6-b2c3-663e7178a85b"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "a527e382-c000-4246-bcea-6a81bae0009a",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:a527e382-c000-4246-bcea-6a81bae0009a"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "4d468039-375d-4764-af53-187ea2d2d201",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:4d468039-375d-4764-af53-187ea2d2d201"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "dcb50a0b-3daf-4a6f-9d5e-a005de1bf45b",
+    "identifier": [
+     {
+      "system": "urn:uuid:b5684bf0-eb6f-46dd-9f2e-b6cbcc4155fd",
+      "value": "urn:uuid:b5684bf0-eb6f-46dd-9f2e-b6cbcc4155fd"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "94531-1",
+       "display": "SARS-CoV-2 (COVID-19) RNA panel - Respiratory specimen by NAA with probe detection"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8fea11f8-5394-42c6-b2c3-663e7178a85b",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2020-03-22T14:26:00-05:00",
+    "result": [
+     {
+      "reference": "urn:uuid:0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62",
+      "display": "SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory specimen by NAA with probe detection"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:dcb50a0b-3daf-4a6f-9d5e-a005de1bf45b"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62",
+    "identifier": [
+     {
+      "system": "urn:uuid:5a6be91a-32d5-4d24-a8bd-07d10a33414d",
+      "value": "urn:uuid:5a6be91a-32d5-4d24-a8bd-07d10a33414d"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "94500-6",
+       "display": "SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory specimen by NAA with probe detection"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8fea11f8-5394-42c6-b2c3-663e7178a85b",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2020-03-22T14:26:00-05:00",
+    "valueCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "260373001",
+       "display": "Detected"
+      }
+     ]
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "A",
+        "display": "Abnormal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "text": "Reference (Normal) for this test is not detected"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"LabResult3\"><td>SARS coronavirus 2 RNA</td><td>Detected</td><td>Abnormal</td><td>Reference (Normal) for this test is not detected</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "results-of-covid-test-positive-normal-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

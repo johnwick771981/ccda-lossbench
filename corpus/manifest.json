@@ -1,0 +1,420 @@
+{
+ "source": "https://github.com/HL7/C-CDA-Examples",
+ "commit": "ad5007abd912a45bbd04ce96e871c70954c2b2c2",
+ "license": "CC0-1.0",
+ "documents": [
+  {
+   "file": "allergy-to-food-egg-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to food egg/Allergy to food egg(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "95fc13cb77170bb11252c25276bdb6b2e1421b240b952f54c426c54a64ffa88f"
+  },
+  {
+   "file": "allergy-to-specific-substance-latex-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to latex/Allergy to specific substance latex(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "16a7ba6cf8a53aee98f50cae6fe38b8a9a3bb03d72d4a4ad25d1db67b6bf3b87"
+  },
+  {
+   "file": "allergy-to-specific-drug-codeine-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to specific drug Codeine/Allergy to specific drug Codeine(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "c7b788a86b5b0125faee3ca8a3ea2207228d55ee675d9e757dc23f580d125146"
+  },
+  {
+   "file": "allergy-to-specific-drug-penicillin-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to specific drug Penicillin/Allergy to specific drug Penicillin(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "f23a333a1b24691d426d770c30943d7b234b8ba74ed6943459d41a22f8c8608e"
+  },
+  {
+   "file": "allergy-to-specific-drug-class-penicillins-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to specific drug class Penicillins/Allergy to specific drug class Penicillins(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "10e046e8e4de95a0b983810649184293883e9e6904f836b47359175d70b81f49"
+  },
+  {
+   "file": "free-text-allergy-to-clinical-trial-drug-c-cda2-1.xml",
+   "origin": "Allergies/Free-text Allergy to clinical trial drug/Free-text Allergy to clinical trial drug(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "28cde149fc2e787d6c4e7334a27638bbdfd714e1aa7f6efd19363540801a88eb"
+  },
+  {
+   "file": "no-known-allergies-with-author-timestamp-c-cda2-1.xml",
+   "origin": "Allergies/No Known Allergies/No Known Allergies with Author Timestamp(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "0cfda704f3e0d0d50192fed4fdda7ef52a2f633a60f6c5edaa9c44ae4676a850"
+  },
+  {
+   "file": "no-known-medication-allergies-c-cda2-1.xml",
+   "origin": "Allergies/No Known Medication Allergies/No Known Medication Allergies(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "63e85a08cc2a6f0fc6e7160171cadca36e7fb6eabca996bbcf677c548bc90406"
+  },
+  {
+   "file": "not-allergic-to-peanuts-c-cdar2-1.xml",
+   "origin": "Allergies/Not Allergic to Peanuts/Not Allergic to Peanuts(C-CDAR2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "20762732c90f3c21267bbb1afe4640a95492885643fd964c406b0e1e40431141"
+  },
+  {
+   "file": "withdrawn-allergy-to-specific-drug-epinephrine-c-cda2-1.xml",
+   "origin": "Allergies/Withdrawn Allergy to specific drug Epinephrine/Withdrawn_Allergy to specific drug Epinephrine(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "09236bd24a0d67f6557aa3c840b0196fce10c5c7c952a83472e2112b388c7174"
+  },
+  {
+   "file": "ccd.xml",
+   "origin": "Documents/CCD/CCD 2/CCD.xml",
+   "wrapped": false,
+   "records": 2,
+   "sha256": "c5c60ef2281f66a69581ea7671188adb0bc3585c37828470eeb565c778a5970e"
+  },
+  {
+   "file": "consultation-note.xml",
+   "origin": "Documents/Consultation Note/Consultation_Note.xml",
+   "wrapped": false,
+   "records": 14,
+   "sha256": "7903ca60ecc2d9cd39f4f01842c9021afbef350569f43ea90f44e659cd7c7cff"
+  },
+  {
+   "file": "discharge-summary.xml",
+   "origin": "Documents/Discharge Summary/Discharge_Summary.xml",
+   "wrapped": false,
+   "records": 6,
+   "sha256": "f6fcbff1e5148c7165c9d8bca52d30bab53c57dd1c8400bb469be0f1d017b1be"
+  },
+  {
+   "file": "history-and-physical.xml",
+   "origin": "Documents/History and Physical/History_and_Physical.xml",
+   "wrapped": false,
+   "records": 9,
+   "sha256": "b737891abaa2e3fae2d5065461573b5e762bf4b9af74c19fb0498c1ad69fc281"
+  },
+  {
+   "file": "operative-note.xml",
+   "origin": "Documents/Operative Note/Operative_Note.xml",
+   "wrapped": false,
+   "records": 1,
+   "sha256": "243ed517484fd169ec8e96753baffa032f80aa4d3637dc69713bb579315347fe"
+  },
+  {
+   "file": "procedure-note.xml",
+   "origin": "Documents/Procedure Note/Procedure_Note.xml",
+   "wrapped": false,
+   "records": 1,
+   "sha256": "d390e32216cc2979d8be2aea0d1eea757c4c8625110710cc04853d8625660701"
+  },
+  {
+   "file": "progress-note.xml",
+   "origin": "Documents/Progress Note/Progress_Note.xml",
+   "wrapped": false,
+   "records": 13,
+   "sha256": "70f514ffc202fff55d12a1639c409897b110a7db884c9c4df029b7fe67821e1a"
+  },
+  {
+   "file": "referral-note.xml",
+   "origin": "Documents/Referral Note/Referral_Note.xml",
+   "wrapped": false,
+   "records": 14,
+   "sha256": "4cdf0189a82c46fb2bfcb190fc7acb78ce6a6c2651ae8baa869b69e9fc3498bc"
+  },
+  {
+   "file": "transfer-summary.xml",
+   "origin": "Documents/Transfer Summary/Transfer_Summary.xml",
+   "wrapped": false,
+   "records": 14,
+   "sha256": "ae4d4f69730794d33cca74afd60d3e978e104fc32762f2942587556b27ed382b"
+  },
+  {
+   "file": "external-document-reference-qrda-template-c-cdar2-1.xml",
+   "origin": "General/External Document Reference/External Document Reference QRDA Template (C-CDAR2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "660f1c7cf5c694ed8c734049e19abb2a009a94325e81767cd3748d36823d4f14"
+  },
+  {
+   "file": "problems-in-empty-c-cda-2-1-c-cdar2-1.xml",
+   "origin": "General/External Document Reference/PROBLEMS_in_Empty_C-CDA_2.1 (C-CDAR2.1).xml",
+   "wrapped": false,
+   "records": 5,
+   "sha256": "13563a2e1fe1a4f964340e973b5a1b13df08b6fe17112082bedae882bc2b002a"
+  },
+  {
+   "file": "ccd-parent-document-replace-c-cdar2-1.xml",
+   "origin": "General/Parent Document Replace Relationship/CCD Parent Document Replace (C-CDAR2.1).xml",
+   "wrapped": false,
+   "records": 4,
+   "sha256": "60da89db6951d3d8edd21e9682bb1992447786321a297db05cd506b27784450b"
+  },
+  {
+   "file": "no-known-problems-section-example.xml",
+   "origin": "Guide Examples/Problem Section (entries required) (V3)_2.16.840.1.113883.10.20.22.2.5.1/No Known Problems Section Example.xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "16fc84647285b05edb625b7555754f07b4fee59ca2c7a948be869d6c87910276"
+  },
+  {
+   "file": "drug-mixture-c-cdar2-1.xml",
+   "origin": "Medications/Drug Mixture/Drug Mixture (C-CDAR2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "c5b0a551c8504bf25b9fd6a335454a389ff907046266e9a2b5e016e9dbdf4d64"
+  },
+  {
+   "file": "free-text-medication-sig-c-cdar2-1.xml",
+   "origin": "Medications/Free Text Medication SIG/Free Text Medication SIG (C-CDAR2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "38df948773705afbf928e3406881f2974f62a19a4a39dca4ebf9d7e705e4f9be"
+  },
+  {
+   "file": "med-relative-dose-iv-drug-c-cda2-1.xml",
+   "origin": "Medications/Med Relative Dose IV Drug/Med Relative Dose IV Drug(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "2180cb3ed936af2a41f0bb5143a9e27ea314fddb6bcb6e1d5bd59e258d367f22"
+  },
+  {
+   "file": "med-at-bedtime-c-cdar2-1.xml",
+   "origin": "Medications/Med at bedtime/Med at bedtime(C-CDAR2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "639ce140aa811ffc565c3b7c310523c0321d6d8b7011ae871273cf89c8626588"
+  },
+  {
+   "file": "med-every-4-6-hours-c-cda2-1.xml",
+   "origin": "Medications/Med every 4-6 hours/Med every 4-6 hours(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "d56586d7db43e2f54fa428c4af11be38106552f25b1168231b01b227ae81da08"
+  },
+  {
+   "file": "med-oral-qid-with-prn-c-cda2-1.xml",
+   "origin": "Medications/Med oral QID with PRN/Med oral QID with PRN(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "ba6a4034911c07128fdbe7cad1b031221056232acac3a4358bb32d58e578dd1e"
+  },
+  {
+   "file": "med-oral-liquid-prn-c-cda2-1.xml",
+   "origin": "Medications/Med oral liquid PRN/Med oral liquid PRN(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "2f3be25e1d0a73bf9de02737c7928b93ff4c6d1c50ff0f93b8fc4dd93563fc66"
+  },
+  {
+   "file": "med-oral-with-indications-and-instructions-c-cda2-1.xml",
+   "origin": "Medications/Med oral with indications and instructions/Med oral with indications and instructions(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 3,
+   "sha256": "fd012ecb698e91f8c39506da0680a995d4bae6ad0245fe8fc7901e6acd6e5061"
+  },
+  {
+   "file": "medication-refused-c-cdar2-1.xml",
+   "origin": "Medications/Medication Refused/Medication Refused(C-CDAR2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "92b10fabf9b13578fd355ab58af13c53df86bdbe548907c8ea35eb0d3b337c19"
+  },
+  {
+   "file": "no-medications-c-cda2-1.xml",
+   "origin": "Medications/No Medications/No Medications(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "5471b5ae920f99dad77cc34ebbeee03e7b48f99c785a873e0844f81f7bae5a3b"
+  },
+  {
+   "file": "single-administration-of-medication-at-single-point-in-time-c-cda2-1.xml",
+   "origin": "Medications/Single administration of medication/Single administration of medication at single point in time(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "0b41c746e9189e4a31c197658653ac4cdfa741080a05795583505eff6089e92c"
+  },
+  {
+   "file": "withdrawn-patient-reported-oral-medication-no-brand-c-cda2-1.xml",
+   "origin": "Medications/Withdrawn Patient reported oral medication/Withdrawn Patient reported oral medication no brand(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "e14ef40ac0f20b0778a4c43709e234ae07b5bd8917ee27219e9611e0e0634b89"
+  },
+  {
+   "file": "active-problem-c-cda2-1.xml",
+   "origin": "Problems/Active Problem/Active Problem(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "c8400a1e34404747e19b34672b575af99fa31f1d42a1e79f6bf9c3e81ad35464"
+  },
+  {
+   "file": "resolved-problem-c-cda2-1.xml",
+   "origin": "Problems/Complete or Resolved Problem/Resolved Problem(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "cf206509754642f3b3756633cddbc2b09312037c49ba6e2011075235c24c14db"
+  },
+  {
+   "file": "no-known-problems-c-cda2-1.xml",
+   "origin": "Problems/No Known Problems/No Known Problems(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "bc53bd82410bb46a91fa9f518cf07bb630903c4eb689bef143a6a9b9d8483d4b"
+  },
+  {
+   "file": "patient-does-not-have-diabetes-c-cda2-1.xml",
+   "origin": "Problems/Patient Does Not Have Diabetes/Patient Does Not Have Diabetes(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "b9184ff439358e0fd1bfd5526f348f137b374d88df30b8e3c996ea41deeee886"
+  },
+  {
+   "file": "pregnancy-with-week-gestation-c-cda2-1.xml",
+   "origin": "Problems/Pregnancy with Week Gestation/Pregnancy with Week Gestation(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "00291c5aca99496cdbe533289c8f9db7db929e26235780eda0b4e65148e77622"
+  },
+  {
+   "file": "problem-targetsitecode-qualifier-c-cdar2-1.xml",
+   "origin": "Problems/Problem TargetSiteCode Qualifier/Problem TargetSiteCode Qualifier(C-CDAR2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "47dbf4c6f4ebf9fe2a87ff16a77e65277abb7ccfbcd83516886faa4473fa1e99"
+  },
+  {
+   "file": "problem-list-with-different-translation-and-qualifier-usages-c-cda2-1.xml",
+   "origin": "Problems/Problem Value, Translation, Qualifier examples/Problem List with different translation and qualifier usages(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "b9f8eebcbf38184dd97c90c22e808a25a57f579ae3671c6954d2aae9fb6edf5b"
+  },
+  {
+   "file": "sdoh-problem-c-cda2-1.xml",
+   "origin": "Problems/SDOH Problem/SDOH Problem(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "812a1d1f0d6edd2ad29fe697d8c79e43c96c043a1c72f4746b7eb4684aa18f9a"
+  },
+  {
+   "file": "results-of-covid-test-positive-normal-c-cda2-1.xml",
+   "origin": "Results/Result COVID Positive/Results of COVID Test Positive Normal(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "c83ea81b2ba8fefbc95bc0dad9407fa7d33b04ccb0839f72e59f0745327534dc"
+  },
+  {
+   "file": "result-panel-with-coded-values-of-negative-positive-c-cda2-1.xml",
+   "origin": "Results/Result panel with coded values of negative-positive/Result panel with coded values of negative-positive(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 2,
+   "sha256": "1c971731ab8e75d967b3a316ddb89089bf82939e14bbffde19b3df9c91500aea"
+  },
+  {
+   "file": "lab-with-multiple-reference-ranges-c-cda2-1.xml",
+   "origin": "Results/Result with Multiple Reference Ranges/Lab with Multiple Reference Ranges(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "b679a7fd9fe67cd000f7842851843eac8ce8543510921f3160d41a3733f1b4ad"
+  },
+  {
+   "file": "result-with-an-unstructured-string-as-value-urine-color-c-cda2-1.xml",
+   "origin": "Results/Result with an unstructured string as value (urine color)/Result with an unstructured string as value urine color (C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "c8c3dca88bd7902ab201a51d291e02c20533989ff9dd5826a177c6ccd4ed097d"
+  },
+  {
+   "file": "result-with-greater-than-a-specified-value-c-cda2-1.xml",
+   "origin": "Results/Result with greater than a specified value/Result with greater than a specified value(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "cc720e3c6e364e9e775f3a098a90f9f94e76d582be13f44c3f04d5ccfec208cb"
+  },
+  {
+   "file": "result-with-lab-location-c-cdar2-1.xml",
+   "origin": "Results/Result with lab location/Result with lab location(C-CDAR2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "15dee15be7c4721a7ac70b54ceed4433f2be75720a082228c30b7d460e7c3f60"
+  },
+  {
+   "file": "result-with-non-numeric-physical-quantity-and-unit-c-cda2-1.xml",
+   "origin": "Results/Result with non-numeric physical quantity and unit/Result with non-numeric physical quantity and unit(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 2,
+   "sha256": "b56528b8fd9eec0764e84e87421cb4e8eacc054b8206f41e29e3e55fbc257def"
+  },
+  {
+   "file": "chest-x-ray-with-narrative-report-c-cda2-1.xml",
+   "origin": "Results/Results Radiology with Image Narrative/Chest X ray with Narrative Report(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "b07ec2a8c644fd91d9985b30bc630dd2cfdb81c2092a7cf92ffb1c4c56f1493a"
+  },
+  {
+   "file": "results-unit-non-ucum-c-cda2-1.xml",
+   "origin": "Results/Results Unit Non-UCUM/Results Unit Non-UCUM(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "f7bde8402a55f47f23575f7b6f042c215e0280fb9ef7a8fa708d2df21fc7c56c"
+  },
+  {
+   "file": "basic-metabolic-panel-with-troponin-c-cda2-1.xml",
+   "origin": "Results/Results of Basic Metabolic Panel and Troponin/Basic Metabolic Panel with Troponin(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 9,
+   "sha256": "f7dfcfa1cdf62ea2beb50328799eeca686668c3ec8e786552424690f1a6aec36"
+  },
+  {
+   "file": "results-of-co2-test-normal-c-cda2-1.xml",
+   "origin": "Results/Results of CO2 Test/Results of CO2 Test Normal(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "75c76c2dc178cb30f0badcce97e90121c9b24db39c9d1431cf91d17ee16ed03d"
+  },
+  {
+   "file": "results-panel-with-pending-component-c-cda2-1.xml",
+   "origin": "Results/Results panel with pending component/Results panel with pending component(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "7b6ae4abd43d3781fc3063b010c57292d898fb7b26b1333de982237220e149de"
+  },
+  {
+   "file": "results-with-less-than-specific-value-c-cda2-1.xml",
+   "origin": "Results/Results with less than specific value/Results with less than specific value(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "caae58416625bd7f7ad24517c03c95e97792c6d7b2795178e88e16aa77701e01"
+  },
+  {
+   "file": "results-with-translation-unit-c-cda2-1.xml",
+   "origin": "Results/Results with translation unit/Results with translation unit(C-CDA2.1).xml",
+   "wrapped": true,
+   "records": 1,
+   "sha256": "515cf3acd3122feefb736bf333b628f5b3abf8b2d9fc34aee246bcdcf7eb0b37"
+  }
+ ],
+ "skipped": [
+  {
+   "origin": "Guide Examples/Basic Occupation Observation_2.16.840.1.113883.10.20.22.4.503/Basic Occupation Observation Example.xml",
+   "reason": "not well-formed XML: mismatched tag: line 25, column 4"
+  },
+  {
+   "origin": "Health Concerns/Health Concerns Link to Problems Section/Health Concerns Link to Problems Section(C-CDA2.1).xml",
+   "reason": "unbound prefix: line 61, column 36"
+  },
+  {
+   "origin": "Health Concerns/Health Concerns Link to Problems Section with linkHTML/Health Concerns Link to Problems Section with linkHTML(C-CDA2.1).xml",
+   "reason": "unbound prefix: line 61, column 36"
+  }
+ ]
+}

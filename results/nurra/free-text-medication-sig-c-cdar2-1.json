@@ -1,0 +1,188 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "1370a55f-6fbb-4fca-b49e-6abf50d15d39",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "free-text-medication-sig-c-cdar2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:cdaa2da1-377b-40b9-b928-39d8cd1cf3cd",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:e25ff91a-bd9d-438f-9075-c1c0ccf1527f",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "History of Medication Use"
+        }
+       ],
+       "text": "History of Medication Use"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Date</th><th>Status</th></tr></thead><tbody><tr id=\"Medication_1\"><td><span id=\"MedicationSIG\">Experimental &#39;150 cure-all drug&#39;, take one tab by mouth every morning</span></td><td>Jan 10 2018</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:81b085a5-97d1-49c4-a27e-c8209e9c62bd"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:1370a55f-6fbb-4fca-b49e-6abf50d15d39"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "cdaa2da1-377b-40b9-b928-39d8cd1cf3cd",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:cdaa2da1-377b-40b9-b928-39d8cd1cf3cd"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "35ce980c-6536-4f06-a762-3c182fc77860",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:35ce980c-6536-4f06-a762-3c182fc77860"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "e25ff91a-bd9d-438f-9075-c1c0ccf1527f",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:e25ff91a-bd9d-438f-9075-c1c0ccf1527f"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "81b085a5-97d1-49c4-a27e-c8209e9c62bd",
+    "identifier": [
+     {
+      "system": "urn:uuid:1310a2d3-f888-4722-b4c4-a3c5911ac7f9",
+      "value": "urn:uuid:1310a2d3-f888-4722-b4c4-a3c5911ac7f9"
+     }
+    ],
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Medication information not available"
+    },
+    "subject": {
+     "reference": "urn:uuid:cdaa2da1-377b-40b9-b928-39d8cd1cf3cd",
+     "display": "Example Patient"
+    },
+    "effectivePeriod": {
+     "start": "2018-01-10"
+    },
+    "dosage": [
+     {
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1
+        }
+       }
+      ]
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_1\"><td><span id=\"MedicationSIG\">Experimental &#39;150 cure-all drug&#39;, take one tab by mouth every morning</span></td><td>Jan 10 2018</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:81b085a5-97d1-49c4-a27e-c8209e9c62bd"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "free-text-medication-sig-c-cdar2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

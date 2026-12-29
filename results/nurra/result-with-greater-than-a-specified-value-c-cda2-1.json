@@ -1,0 +1,279 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "1c240cf7-1926-4e84-882a-832860cf935a",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "result-with-greater-than-a-specified-value-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:7b890b3b-cec5-41c2-b5ba-055015f76a4c",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:13202e42-a97d-401b-a6e1-9bd33a2b3025",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "Relevant diagnostic tests and/or laboratory data"
+        }
+       ],
+       "text": "Relevant diagnostic tests and/or laboratory data"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Description</th><th>Value / Unit</th><th>Interpretation</th><th>Reference Range</th></tr></thead><tbody><tr><th>Glucose [Mass/Volume] In Capillary Blood at 03-02-2014 9:08a</th></tr><tr><td id=\"SomeReferenceGoesHere4\">Glucose [Mass/Volume] In Capillary Blood</td><td>&gt; 500 mg/dL</td><td>High - Above Instrument Scale</td><td>80-140 mg/dL</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:cbbf4705-402e-40da-b6ab-ba811113945b"
+       },
+       {
+        "reference": "urn:uuid:74b17f0b-0c62-43d9-9594-b7720315af04"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:1c240cf7-1926-4e84-882a-832860cf935a"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7b890b3b-cec5-41c2-b5ba-055015f76a4c",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:7b890b3b-cec5-41c2-b5ba-055015f76a4c"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "7e049b7d-09ae-4a09-a117-d2cdf7fd28d6",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:7e049b7d-09ae-4a09-a117-d2cdf7fd28d6"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "13202e42-a97d-401b-a6e1-9bd33a2b3025",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:13202e42-a97d-401b-a6e1-9bd33a2b3025"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "cbbf4705-402e-40da-b6ab-ba811113945b",
+    "identifier": [
+     {
+      "system": "urn:uuid:cda1fc54-59fb-412d-86e0-acf6b78aa9a6",
+      "value": "urn:uuid:cda1fc54-59fb-412d-86e0-acf6b78aa9a6"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "32016-8",
+       "display": "Glucose [Mass/Volume] In Capillary Blood"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7b890b3b-cec5-41c2-b5ba-055015f76a4c",
+     "display": "Example Patient"
+    },
+    "result": [
+     {
+      "reference": "urn:uuid:74b17f0b-0c62-43d9-9594-b7720315af04",
+      "display": "Glucose [Mass/Volume] In Capillary Blood"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:cbbf4705-402e-40da-b6ab-ba811113945b"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "74b17f0b-0c62-43d9-9594-b7720315af04",
+    "identifier": [
+     {
+      "system": "urn:uuid:cda1fc54-59fb-412d-86e0-acf6b78aa9a6",
+      "value": "urn:uuid:cda1fc54-59fb-412d-86e0-acf6b78aa9a6"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "32016-8",
+       "display": "Glucose [Mass/Volume] In Capillary Blood"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7b890b3b-cec5-41c2-b5ba-055015f76a4c",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2014-03-02T09:08:00-05:00",
+    "valueRange": {
+     "low": {
+      "value": 500,
+      "unit": "mg/dL",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/dL"
+     }
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": ">",
+        "display": "Off scale high"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 80,
+       "unit": "mg/dL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/dL"
+      },
+      "high": {
+       "value": 140,
+       "unit": "mg/dL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/dL"
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"SomeReferenceGoesHere4\">Glucose [Mass/Volume] In Capillary Blood</td></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:74b17f0b-0c62-43d9-9594-b7720315af04"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "result-with-greater-than-a-specified-value-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

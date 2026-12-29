@@ -1,0 +1,267 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "37079058-2a2e-43aa-b0d1-d8a8d75d82d3",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "result-with-lab-location-c-cdar2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:a13cc1dc-cd30-4b13-9849-201f6e7091fb",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:c795e2bd-d6e9-44bf-ba74-a8d6a7375246",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tbody><tr><td><span id=\"_3ffb46b1-9fe4-45f3-9a0f-e0e492563e7b\" class=\"xLabel xContentWrapping\">Urinanalysis macro (dipstick) panel</span><span class=\"xSecondary xContentWrapping\">22-Jun-2015</span></td><td><span class=\"xLabel\">Laboratory:</span><span>Value Labs</span><span>2474, Rocky place Beaverton OR 97006</span><span>tel:+1-(555)666-1002</span></td><td></td></tr><tr id=\"_13a52df8-79ed-4689-a9da-14c5905de830\"><td></td><td><span id=\"_ea838e08-d5eb-4ed4-a176-e5f9a831a780\" class=\"xSecondary\">Specific gravity of Urine by Test strip</span><span class=\"xSecondary\">1.015</span></td><td><span class=\"xLabel xSecondary\">Range:</span><p id=\"_08b7d0ee-aff1-4144-a3a5-c89d56d855ad\"><span class=\"xSecondary\">1.005</span><span class=\"xSecondary\">-</span><span class=\"xSecondary\">1.030</span></p></td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2d51e83f-ff50-4be0-b523-087dfcedfcd0"
+       },
+       {
+        "reference": "urn:uuid:725c813c-99fb-401a-a908-b2bd43a4fd0f"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:37079058-2a2e-43aa-b0d1-d8a8d75d82d3"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "a13cc1dc-cd30-4b13-9849-201f6e7091fb",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:a13cc1dc-cd30-4b13-9849-201f6e7091fb"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "fc8b441b-e754-4c8c-9a6c-398152481af6",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:fc8b441b-e754-4c8c-9a6c-398152481af6"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "c795e2bd-d6e9-44bf-ba74-a8d6a7375246",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:c795e2bd-d6e9-44bf-ba74-a8d6a7375246"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "2d51e83f-ff50-4be0-b523-087dfcedfcd0",
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.22812.20.1.1.4.5",
+      "value": "1"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "24357-6"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a13cc1dc-cd30-4b13-9849-201f6e7091fb",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2015-06-22",
+    "resultsInterpreter": [
+     {
+      "reference": "urn:uuid:cdd73836-9712-4e62-9782-bacab3ddf25c"
+     }
+    ],
+    "result": [
+     {
+      "reference": "urn:uuid:725c813c-99fb-401a-a908-b2bd43a4fd0f"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2d51e83f-ff50-4be0-b523-087dfcedfcd0"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "725c813c-99fb-401a-a908-b2bd43a4fd0f",
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.22812.20.1.1.4.5",
+      "value": "13"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5811-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a13cc1dc-cd30-4b13-9849-201f6e7091fb",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2015-06-22",
+    "valueQuantity": {
+     "value": 1.015,
+     "unit": "1",
+     "system": "http://unitsofmeasure.org",
+     "code": "1"
+    },
+    "referenceRange": [
+     {
+      "low": {
+       "value": 1.005,
+       "unit": "1",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      },
+      "high": {
+       "value": 1.03,
+       "unit": "1",
+       "system": "http://unitsofmeasure.org",
+       "code": "1"
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"_13a52df8-79ed-4689-a9da-14c5905de830\"><td></td><td><span id=\"_ea838e08-d5eb-4ed4-a176-e5f9a831a780\" class=\"xSecondary\">Specific gravity of Urine by Test strip</span><span class=\"xSecondary\">1.015</span></td><td><span class=\"xLabel xSecondary\">Range:</span><p id=\"_08b7d0ee-aff1-4144-a3a5-c89d56d855ad\"><span class=\"xSecondary\">1.005</span><span class=\"xSecondary\">-</span><span class=\"xSecondary\">1.030</span></p></td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:725c813c-99fb-401a-a908-b2bd43a4fd0f"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "result-with-lab-location-c-cdar2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

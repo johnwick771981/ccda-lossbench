@@ -1,0 +1,287 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "1fce4c9e-b65c-40cc-8cf2-4b4647022ecb",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "allergy-to-specific-drug-penicillin-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9199886-87d7-4d34-949f-5956c68123d8",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:a1727b15-c944-4947-8d4e-a9567a40bdbf",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Allergies, Adverse Reactions and Alerts",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Allergen</th><th>Reaction</th><th>Reaction Severity</th><th>Documentation Date</th><th>Start Date</th></tr></thead><tbody><tr id=\"allergy2\"><td id=\"allergy2allergen\">Penicillin</td><td id=\"allergy2reaction\">Anaphylaxis</td><td id=\"allergy2reactionseverity\">Severe</td><td>Jan 4 2014</td><td>2006</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:cbab1b13-62db-4a47-acea-ab2d78974d24"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:1fce4c9e-b65c-40cc-8cf2-4b4647022ecb"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d9199886-87d7-4d34-949f-5956c68123d8",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d9199886-87d7-4d34-949f-5956c68123d8"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "b370a63b-c1f7-40e2-8eac-047fba85362e",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b370a63b-c1f7-40e2-8eac-047fba85362e"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "a1727b15-c944-4947-8d4e-a9567a40bdbf",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:a1727b15-c944-4947-8d4e-a9567a40bdbf"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "cbab1b13-62db-4a47-acea-ab2d78974d24",
+    "identifier": [
+     {
+      "system": "urn:uuid:4a2ac5fc-0c85-4223-baee-c2e254803974",
+      "value": "urn:uuid:4a2ac5fc-0c85-4223-baee-c2e254803974"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "medication"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7980",
+       "display": "penicillin G"
+      }
+     ],
+     "text": "penicillin G"
+    },
+    "patient": {
+     "reference": "urn:uuid:d9199886-87d7-4d34-949f-5956c68123d8",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "2006",
+    "recordedDate": "2014-01-04",
+    "recorder": {
+     "reference": "urn:uuid:b3dfcef1-89f1-4f97-ba9c-605e5413e03a",
+     "display": "Henry Seven"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "39579001",
+          "display": "Anaphylaxis"
+         }
+        ],
+        "text": "Anaphylaxis"
+       }
+      ],
+      "onset": "2006",
+      "severity": "severe"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy2\"><td id=\"allergy2allergen\">Penicillin</td><td id=\"allergy2reaction\">Anaphylaxis</td><td id=\"allergy2reactionseverity\">Severe</td><td>Jan 4 2014</td><td>2006</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:cbab1b13-62db-4a47-acea-ab2d78974d24"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "b3dfcef1-89f1-4f97-ba9c-605e5413e03a",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b3dfcef1-89f1-4f97-ba9c-605e5413e03a"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "851830f5-0492-4caa-9ea4-4cce9cfa0589",
+    "target": [
+     {
+      "reference": "urn:uuid:cbab1b13-62db-4a47-acea-ab2d78974d24"
+     }
+    ],
+    "recorded": "2014-01-04",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:b3dfcef1-89f1-4f97-ba9c-605e5413e03a",
+       "display": "Henry Seven"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:851830f5-0492-4caa-9ea4-4cce9cfa0589"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "allergy-to-specific-drug-penicillin-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

@@ -1,0 +1,2196 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "04001950-8e83-481e-8979-730a084173e4",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+     "value": "TT988"
+    },
+    "status": "final",
+    "attester": [
+     {
+      "mode": "legal",
+      "party": {
+       "reference": "urn:uuid:9fbf3044-5327-4b9e-a952-6a0c301b8aa4",
+       "display": "Henry Seven"
+      },
+      "time": "2014-09-17T19:04:00-05:00"
+     },
+     {
+      "mode": "professional",
+      "party": {
+       "reference": "urn:uuid:9fbf3044-5327-4b9e-a952-6a0c301b8aa4",
+       "display": "Henry Seven"
+      },
+      "time": "2014-09-17T19:04:00-05:00"
+     }
+    ],
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/DataEntererExtension",
+      "valueReference": {
+       "reference": "urn:uuid:9e3df8d4-4ddb-48e9-b13b-7565c2f9608c"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "reference": "urn:uuid:4c3b7864-18e5-4a9d-a7a3-0e734444dd32"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "display": "Frank Jones (SPOUSE)"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformationRecipientExtension",
+      "valueReference": {
+       "display": "Henry Seven"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/ParticipantExtension",
+      "valueReference": {
+       "display": "Martha Jones"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
+      "valueReference": {
+       "reference": "urn:uuid:24bff311-2808-4b3b-98eb-b979444340a5"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
+      "valueReference": {
+       "reference": "urn:uuid:ed795913-e193-4589-9009-084766fe6dc3"
+      }
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "18842-5",
+       "display": "Discharge summary"
+      }
+     ],
+     "text": "Discharge summary"
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "date": "2014-09-17T19:04:00-05:00",
+    "author": [
+     {
+      "display": "Henry Seven"
+     },
+     {
+      "display": "Generic EHR Clinical System 2.0.0.0.0.0 (Generic EHR C-CDA Factory 2.0.0.0.0.0 - C-CDA Transform 2.0.0.0.0)"
+     }
+    ],
+    "title": "Community Health and Hospitals: Discharge Summary",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:f3b7bb86-def0-48a1-be50-116755336881",
+     "display": "Community Health and Hospitals"
+    },
+    "encounter": {
+     "reference": "urn:uuid:e4e1ac74-4835-4111-84e6-9921bf38f8e8"
+    },
+    "section": [
+     {
+      "title": "ADMISSION DIAGNOSIS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42347-5",
+         "display": "Admission Diagnosis"
+        }
+       ],
+       "text": "Admission Diagnosis"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><span id=\"AdmDx\">Appendicitis</span></div>"
+      }
+     },
+     {
+      "title": "ALLERGIES, ADVERSE REACTIONS, ALERTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Substance</th><th>Reaction</th><th>Severity</th><th>Status</th></tr></thead><tbody><tr id=\"allergy1\"><td id=\"allergen1\">Penicillin</td><td><span id=\"reaction1\">Nausea</span></td><td><span id=\"severity1\">Moderate to severe</span></td><td>Active</td></tr><tr id=\"allergy2\"><td id=\"allergen2\">Codeine</td><td><span id=\"reaction2\">Wheezing</span></td><td><span id=\"severity2\">Moderate</span></td><td>Active</td></tr><tr id=\"allergy3\"><td id=\"allergen3\">Eggs</td><td><span id=\"reaction3\">Hives</span></td><td><span id=\"severity3\">Moderate</span></td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:59e5fb00-ff33-438a-82f6-713ba193b6bb"
+       },
+       {
+        "reference": "urn:uuid:4793c8be-15b6-4f61-aa88-4b8aeedc52af"
+       },
+       {
+        "reference": "urn:uuid:2184be6d-59cb-439e-8b69-c57cd18b3168"
+       }
+      ]
+     },
+     {
+      "title": "REASON FOR VISIT/CHIEF COMPLAINT",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46239-0",
+         "display": "REASON FOR VISIT + CHIEF COMPLAINT"
+        }
+       ],
+       "text": "REASON FOR VISIT + CHIEF COMPLAINT"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Dark stools.</p></div>"
+      }
+     },
+     {
+      "title": "DISCHARGE DIAGNOSIS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "C-CDAV2-DDN",
+         "display": "Hospital Discharge Diagnosis"
+        }
+       ],
+       "text": "Hospital Discharge Diagnosis"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><span id=\"DschDx\">Appendicitis</span></div>"
+      }
+     },
+     {
+      "title": "DISCHARGE MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "75311-1",
+         "display": "Discharge Medications"
+        }
+       ],
+       "text": "Discharge Medications"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Instructions</th><th>Dosage</th><th>Effective Dates (start - stop)</th><th>Status</th></tr></thead><tbody><tr id=\"Medication_0\"><td><span id=\"MedicationName_0\">Ibuprofen 600mg Oral Tablet</span></td><td><span id=\"MedicationSig_0\">take 1 tablet QID PRN</span></td><td><span id=\"MedicationDosage_0\">600 MG</span></td><td>Sep-16-2014 -</td><td>Active</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "FAMILY HISTORY",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Father (deceased)</p><table><thead><tr><th>Diagnosis</th><th>Age At Onset</th></tr></thead><tbody><tr><td>Myocardial Infarction (cause of death)</td><td>57</td></tr><tr><td>Diabetes</td><td>6</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "Functional Status",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47420-5",
+         "display": "Functional status assessment note"
+        }
+       ],
+       "text": "Functional status assessment note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Functional Status Finding</th><th>Observation Date</th><th>Condition Status</th></tr></thead><tbody><tr id=\"FunCogStatus1\"><td>Dyspnea</td><td>February 2007</td><td>Active</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "PAST MEDICAL HISTORY",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11348-0",
+         "display": "HISTORY OF PAST ILLNESS"
+        }
+       ],
+       "text": "HISTORY OF PAST ILLNESS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>See History of Present Illness.</p></div>"
+      }
+     },
+     {
+      "title": "HISTORY OF PRESENT ILLNESS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10164-2",
+         "display": "HISTORY OF PRESENT ILLNESS"
+        }
+       ],
+       "text": "HISTORY OF PRESENT ILLNESS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>This patient was only recently discharged for a recurrent GI pain ....</p><p>She presented to the ER today c/o a dark stool yesterday but a normal brown stool today. On exam\n              she reported lower quadrant abdominal pain .... .... ....</p><p>Patient has previously reported functional limitations of trouble breathing ...</p><p>Lab at discharge: Glucose 112, BUN 16, creatinine 1.1, electrolytes normal. H. pylori antibody\n              pending. Admission hematocrit 16%, discharge hematocrit 29%. WBC 7300, platelet count 256,000. Urinalysis\n              normal. Urine culture: No growth. INR 1.1, PTT 40.</p><p>Procedure: Appendectomy performed on ....</p></div>"
+      }
+     },
+     {
+      "title": "HOSPITAL CONSULTATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "18841-7",
+         "display": "Hospital Consultations Section"
+        }
+       ],
+       "text": "Hospital Consultations Section"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tbody><tr><td>Gastroenterology</td></tr><tr><td>Cardiology</td></tr><tr><td>Dietitian</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "HOSPITAL COURSE",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8648-8",
+         "display": "HOSPITAL COURSE"
+        }
+       ],
+       "text": "HOSPITAL COURSE"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patient presented with dark stools and pain lower left quadrant of abdomen. After examination and\n            imaging, patient was diagnosed with acute appendicitis and scheduled for emergengent appendectomy. Appendix\n            was removed with additional consults for cardiology and nurtition concerns during hsoptialization. Patient\n            can ambulate with well-managed pain. Will discharge.</div>"
+      }
+     },
+     {
+      "title": "HOSPITAL DISCHARGE INSTRUCTIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8653-8",
+         "display": "Hospital Discharge instructions"
+        }
+       ],
+       "text": "Hospital Discharge instructions"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>Take all of your prescription medication as directed.</li><li>Make an appointment with your doctor to be seen two weeks from the date of your procedure.</li><li>You may feel slightly bloated after the procedure because of air that was introduced during the\n                examination.</li><li>Call your physician if you notice:</li><li>Do not drink alcohol for 24 hours. Alcohol amplifies the effect of the sedatives given.</li><li>Do not drive or operate machinery for 24 hours.</li></ol></div>"
+      }
+     },
+     {
+      "title": "HOSPITAL DISCHARGE PHYSICAL",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10184-0",
+         "display": "HOSPITAL DISCHARGE PHYSICAL"
+        }
+       ],
+       "text": "HOSPITAL DISCHARGE PHYSICAL"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">GENERAL: Slightly obese female with inflamed appendix.</div>"
+      }
+     },
+     {
+      "title": "HOSPITAL DISCHARGE STUDIES SUMMARY",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11493-4",
+         "display": "HOSPITAL DISCHARGE STUDIES SUMMARY"
+        }
+       ],
+       "text": "HOSPITAL DISCHARGE STUDIES SUMMARY"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Laboratory Information</th><th>Chemistries and drug levels</th></tr></thead><tbody><tr><td>Potasium</td><td>4.0</td></tr><tr><td>NA (135-145meq/l)</td><td>140</td></tr></tbody></table><table><thead><tr><th>Other Tests</th><th>Results</th></tr></thead><tbody><tr><td>Abdominal CT</td><td>Clear evidence of appendicitis.</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "IMMUNIZATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6",
+         "display": "History of immunizations"
+        }
+       ],
+       "text": "History of immunizations"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Vaccine</th><th>Date</th><th>Status / Notes</th></tr></thead><tbody><tr><td><span id=\"immun1\"></span>Influenza virus vaccine, IM</td><td>Sep 1, 2014</td><td>Completed.<span id=\"immun1instr\">Possible flu-like symptoms for three days.</span></td></tr><tr><td><span id=\"immun4\"></span>Tetanus and diphtheria toxoids, IM (NOT ADMINISTERED)</td><td>Sep 1, 2014</td><td>Patient Refused</td></tr></tbody></table><span id=\"immunSect\"></span></div>"
+      }
+     },
+     {
+      "title": "PLAN OF CARE",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "18776-5",
+         "display": "Plan of care note"
+        }
+       ],
+       "text": "Plan of care note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Planned Activity</th><th>Planned Date</th></tr></thead><tbody><tr><td>Colonoscopy</td><td>Oct 12, 2014</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "Problem List"
+        }
+       ],
+       "text": "Problem List"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Name</th><th>Dates</th><th>Status</th></tr></thead><tbody><tr id=\"Problem1\"><td>Dark stools</td><td><span>Onset: Sept 6 2014</span></td><td>Active</td></tr><tr id=\"Problem2\"><td>Appendicitis</td><td><span>Onset: Sept 8 2014</span></td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:458d8f59-0f45-4418-91a6-614c86c11633"
+       },
+       {
+        "reference": "urn:uuid:7669c871-0ce9-4e9d-8e0f-f975e8152a8f"
+       }
+      ]
+     },
+     {
+      "title": "Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4",
+         "display": "HISTORY OF PROCEDURES"
+        }
+       ],
+       "text": "HISTORY OF PROCEDURES"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Description</th><th>Date and Time (Range)</th><th>Status</th></tr></thead><tbody><tr id=\"Procedure1\"><td id=\"ProcedureDesc1\">Laparoscopic appendectomy</td><td>(10 Sep 2014 09:22am- 10 Sep 2014 11:15am)</td><td>Completed</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b833d102-bfea-4b50-897c-2f87ff3698e7"
+       }
+      ]
+     },
+     {
+      "title": "REVIEW OF SYSTEMS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10187-3",
+         "display": "REVIEW OF SYSTEMS"
+        }
+       ],
+       "text": "REVIEW OF SYSTEMS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Patient denies recent history of fever or malaise. Positive for weakness and shortness of breath.\n              ....</p></div>"
+      }
+     },
+     {
+      "title": "Social History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "29762-2",
+         "display": "Social History"
+        }
+       ],
+       "text": "Social History"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><strong>Smoking Status</strong><li><span>Never smoked</span><span>Started:</span><span>Stopped:</span><span>Recorded Sept 10, 2014 12:54pm</span></li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ae0c8f4c-63e8-48e6-95b7-61ed66b2b7a0"
+       }
+      ]
+     },
+     {
+      "title": "VITAL SIGNS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3",
+         "display": "Vital signs"
+        }
+       ],
+       "text": "Vital signs"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Date / Time:</th><th>Sept 16, 2014 8:45am</th></tr></thead><tbody><tr><th>Height</th><td><span id=\"vit1\">177 cm</span></td></tr><tr><th>Weight</th><td><span id=\"vit4\">86 kg</span></td></tr><tr><th>Blood Pressure</th><td><span id=\"vit5\">80 / 55mm[Hg]</span></td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ea8d5393-7efc-4eb7-9f85-155f5e022d7a"
+       },
+       {
+        "reference": "urn:uuid:594423f4-35a0-48cf-b545-ef910036c3a7"
+       },
+       {
+        "reference": "urn:uuid:4fbcf1e8-6f39-401c-afc2-0ef00a19e29f"
+       },
+       {
+        "reference": "urn:uuid:bf3767fe-a6fb-464a-8ea5-20f9e9c2f691"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:04001950-8e83-481e-8979-730a084173e4"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "3d91df9e-9562-402a-8493-0515fc5ab180",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5.99999.2",
+      "value": "998991",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     },
+     {
+      "system": "http://hl7.org/fhir/sid/us-ssn",
+      "value": "111-00-2330",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "SS",
+         "display": "Social Security Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "use": "usual",
+      "text": "Isabella Jones",
+      "family": "Jones",
+      "given": [
+       "Isabella"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(816)276-6909",
+      "use": "home"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2005-05-01",
+    "address": [
+     {
+      "use": "home",
+      "type": "physical",
+      "line": [
+       "1357 Amber Drive"
+      ],
+      "city": "Beaverton",
+      "state": "OR",
+      "postalCode": "97867",
+      "country": "US"
+     }
+    ],
+    "maritalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+       "code": "M",
+       "display": "Married"
+      }
+     ],
+     "text": "Married"
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GRPRN",
+          "display": "grandparent"
+         }
+        ],
+        "text": "grandparent"
+       },
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GUARD",
+          "display": "Guardian"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Ralph Jones",
+       "family": "Jones",
+       "given": [
+        "Ralph"
+       ]
+      },
+      "telecom": [
+       {
+        "system": "phone",
+        "value": "(816)276-6909",
+        "use": "home"
+       }
+      ],
+      "address": {
+       "use": "home",
+       "type": "physical",
+       "line": [
+        "1357 Amber Drive"
+       ],
+       "city": "Beaverton",
+       "state": "OR",
+       "postalCode": "97867",
+       "country": "US"
+      }
+     }
+    ],
+    "communication": [
+     {
+      "language": {
+       "coding": [
+        {
+         "system": "urn:ietf:bcp:47",
+         "code": "eng"
+        }
+       ]
+      },
+      "preferred": true,
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-proficiency",
+        "extension": [
+         {
+          "url": "type",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityMode",
+           "code": "ESP",
+           "display": "Expressed spoken"
+          }
+         },
+         {
+          "url": "level",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityProficiency",
+           "code": "G",
+           "display": "Good"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "managingOrganization": {
+     "reference": "urn:uuid:8019dc4f-25c4-4d9f-a42a-6a77702aa363",
+     "display": "Community Health and Hospitals"
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+      "extension": [
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2028-9",
+         "display": "Asian"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "Asian"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+      "extension": [
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2186-5",
+         "display": "Not Hispanic or Latino"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "Not Hispanic or Latino"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+      "valueAddress": {
+       "type": "physical",
+       "city": "Beaverton",
+       "state": "OR",
+       "postalCode": "97867",
+       "country": "US"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-religion",
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v3-ReligiousAffiliation",
+         "code": "1013",
+         "display": "Christian (non-Catholic, non-specific)"
+        }
+       ],
+       "text": "Christian (non-Catholic, non-specific)"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "8019dc4f-25c4-4d9f-a42a-6a77702aa363",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5.9999.1393",
+      "value": "2.16.840.1.113883.19.5.9999.1393"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": " 555-555-5000",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:8019dc4f-25c4-4d9f-a42a-6a77702aa363"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "af17055e-8fce-406b-bcd5-13639aaabb50",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:af17055e-8fce-406b-bcd5-13639aaabb50"
+  },
+  {
+   "resource": {
+    "resourceType": "Device",
+    "id": "ec08cdbf-25d6-4310-b11f-c4af25df8b0d",
+    "deviceName": [
+     {
+      "name": "Generic EHR Clinical System 2.0.0.0.0.0",
+      "type": "manufacturer-name"
+     },
+     {
+      "name": "Generic EHR C-CDA Factory 2.0.0.0.0.0 - C-CDA Transform 2.0.0.0.0",
+      "type": "model-name"
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "706689003",
+       "display": "Electronic health record"
+      }
+     ],
+     "text": "Electronic Health Record System"
+    }
+   },
+   "fullUrl": "urn:uuid:ec08cdbf-25d6-4310-b11f-c4af25df8b0d"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "4c3b7864-18e5-4a9d-a7a3-0e734444dd32",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "KP00017"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:4c3b7864-18e5-4a9d-a7a3-0e734444dd32"
+  },
+  {
+   "resource": {
+    "resourceType": "RelatedPerson",
+    "id": "5e86b0f5-4ff6-4d10-abfe-e9298ccaa31f",
+    "patient": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "relationship": [
+     {
+      "coding": [
+       {
+        "system": "urn:oid:2.16.840.1.113883.1.11.19563",
+        "code": "SPS",
+        "display": "SPOUSE"
+       }
+      ],
+      "text": "SPOUSE"
+     }
+    ],
+    "name": [
+     {
+      "text": "Frank Jones",
+      "family": "Jones",
+      "given": [
+       "Frank"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:5e86b0f5-4ff6-4d10-abfe-e9298ccaa31f"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "9fbf3044-5327-4b9e-a952-6a0c301b8aa4",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "999999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9fbf3044-5327-4b9e-a952-6a0c301b8aa4"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "9e3df8d4-4ddb-48e9-b13b-7565c2f9608c",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "999999943252"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9e3df8d4-4ddb-48e9-b13b-7565c2f9608c"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "f3b7bb86-def0-48a1-be50-116755336881",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": " 555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "use": "work",
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:f3b7bb86-def0-48a1-be50-116755336881"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "24bff311-2808-4b3b-98eb-b979444340a5",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "PseudoMD-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr. Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ],
+      "prefix": [
+       "Dr."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1-555-555-5000",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:24bff311-2808-4b3b-98eb-b979444340a5"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "ed795913-e193-4589-9009-084766fe6dc3",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "PseudoMD-3"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr. Herman Eight",
+      "family": "Eight",
+      "given": [
+       "Herman"
+      ],
+      "prefix": [
+       "Dr."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1-555-555-5000",
+      "use": "home"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ed795913-e193-4589-9009-084766fe6dc3"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "458d8f59-0f45-4418-91a6-614c86c11633",
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.22812.4.111.0.4.1.2.1",
+      "value": "10241104348"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "35064005",
+       "display": "Dark stools"
+      }
+     ],
+     "text": "Dark stools"
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "onsetDateTime": "2014-09-06",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Problem1\"><td>Dark stools</td><td><span>Onset: Sept 6 2014</span></td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:458d8f59-0f45-4418-91a6-614c86c11633"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7669c871-0ce9-4e9d-8e0f-f975e8152a8f",
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.22812.4.111.0.4.1.2.1",
+      "value": "10241104348"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "74400008",
+       "display": "Appendicitis"
+      }
+     ],
+     "text": "Appendicitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "onsetDateTime": "2014-09-08",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Problem2\"><td>Appendicitis</td><td><span>Onset: Sept 8 2014</span></td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:7669c871-0ce9-4e9d-8e0f-f975e8152a8f"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "59e5fb00-ff33-438a-82f6-713ba193b6bb",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "medication"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7980",
+       "display": "penicillin G"
+      }
+     ],
+     "text": "penicillin G"
+    },
+    "patient": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "onsetDateTime": "2007-05-01",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "73879007",
+          "display": "Nausea"
+         }
+        ],
+        "text": "Nausea"
+       }
+      ],
+      "onset": "2007-05-01"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy1\"><td id=\"allergen1\">Penicillin</td><td><span id=\"reaction1\">Nausea</span></td><td><span id=\"severity1\">Moderate to severe</span></td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:59e5fb00-ff33-438a-82f6-713ba193b6bb"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "4793c8be-15b6-4f61-aa88-4b8aeedc52af",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "medication"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2670",
+       "display": "codeine"
+      }
+     ],
+     "text": "codeine"
+    },
+    "patient": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "onsetDateTime": "2006-05-01",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "56018004",
+          "display": "Wheezing"
+         }
+        ],
+        "text": "Wheezing"
+       }
+      ],
+      "onset": "2006-05-01",
+      "severity": "moderate"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy2\"><td id=\"allergen2\">Codeine</td><td><span id=\"reaction2\">Wheezing</span></td><td><span id=\"severity2\">Moderate</span></td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:4793c8be-15b6-4f61-aa88-4b8aeedc52af"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "2184be6d-59cb-439e-8b69-c57cd18b3168",
+    "identifier": [
+     {
+      "system": "urn:uuid:0fffb34f-c1e0-47c2-92af-c414a3ff21ec",
+      "value": "urn:uuid:0fffb34f-c1e0-47c2-92af-c414a3ff21ec"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "food"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "urn:oid:2.16.840.1.113883.4.9",
+       "code": "291P45F896",
+       "display": "Egg"
+      }
+     ],
+     "text": "Egg"
+    },
+    "patient": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "onsetDateTime": "1998",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "247472004",
+          "display": "Wheal"
+         }
+        ],
+        "text": "Wheal"
+       }
+      ],
+      "onset": "1998",
+      "severity": "moderate"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy3\"><td id=\"allergen3\">Eggs</td><td><span id=\"reaction3\">Hives</span></td><td><span id=\"severity3\">Moderate</span></td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:2184be6d-59cb-439e-8b69-c57cd18b3168"
+  },
+  {
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "510fec5d-ee0b-4866-9cec-4addc13c0fab",
+    "identifier": [
+     {
+      "system": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92",
+      "value": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92"
+     }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "141",
+       "display": "Influenza, seasonal, injectable"
+      }
+     ],
+     "text": "Influenza virus vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "occurrenceString": "unknown",
+    "doseQuantity": {
+     "value": 50,
+     "unit": "ug"
+    },
+    "lotNumber": "11234654AA",
+    "manufacturer": {
+     "display": "Health LS - Immuno Inc."
+    },
+    "route": {
+     "coding": [
+      {
+       "system": "http://ncimeta.nci.nih.gov",
+       "code": "C28161",
+       "display": "Intramuscular Route of Administration"
+      }
+     ],
+     "text": "Intramuscular Route of Administration"
+    }
+   },
+   "fullUrl": "urn:uuid:510fec5d-ee0b-4866-9cec-4addc13c0fab"
+  },
+  {
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "24d489b9-fbc3-432e-9b5b-f769845b49b7",
+    "identifier": [
+     {
+      "system": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92",
+      "value": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92"
+     }
+    ],
+    "status": "not-done",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "103",
+       "display": "meningococcal C conjugate vaccine"
+      }
+     ],
+     "text": "Tetanus and diphtheria toxoids - preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "occurrenceString": "unknown",
+    "doseQuantity": {
+     "value": 50,
+     "unit": "ug"
+    },
+    "manufacturer": {
+     "display": "Health LS - Immuno Inc."
+    },
+    "route": {
+     "coding": [
+      {
+       "system": "http://ncimeta.nci.nih.gov",
+       "code": "C28161",
+       "display": "Intramuscular Route of Administration"
+      }
+     ],
+     "text": "Intramuscular Route of Administration"
+    },
+    "statusReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "PATOBJ",
+       "display": "patient objection"
+      }
+     ],
+     "text": "patient objection"
+    }
+   },
+   "fullUrl": "urn:uuid:24d489b9-fbc3-432e-9b5b-f769845b49b7"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ea8d5393-7efc-4eb7-9f85-155f5e022d7a",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88320-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88320-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85353-1",
+       "display": "Vital signs, weight, height, head circumference, oxygen saturation and BMI panel"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "effectiveDateTime": "2014-09-16T08:45:00-05:00",
+    "hasMember": [
+     {
+      "reference": "urn:uuid:594423f4-35a0-48cf-b545-ef910036c3a7"
+     },
+     {
+      "reference": "urn:uuid:4fbcf1e8-6f39-401c-afc2-0ef00a19e29f"
+     },
+     {
+      "reference": "urn:uuid:bf3767fe-a6fb-464a-8ea5-20f9e9c2f691"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ea8d5393-7efc-4eb7-9f85-155f5e022d7a"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "594423f4-35a0-48cf-b545-ef910036c3a7",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8302-2",
+       "display": "Body height"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "effectiveDateTime": "2014-09-16T08:45:00-05:00",
+    "valueQuantity": {
+     "value": 177,
+     "unit": "cm",
+     "system": "http://unitsofmeasure.org",
+     "code": "cm"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:594423f4-35a0-48cf-b545-ef910036c3a7"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4fbcf1e8-6f39-401c-afc2-0ef00a19e29f",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3141-9",
+       "display": "Patient Body Weight - Measured"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "effectiveDateTime": "2014-09-16T08:45:00-05:00",
+    "valueQuantity": {
+     "value": 86,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:4fbcf1e8-6f39-401c-afc2-0ef00a19e29f"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "bf3767fe-a6fb-464a-8ea5-20f9e9c2f691",
+    "status": "final",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "effectiveDateTime": "2014-09-16T08:45:00-05:00",
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "L",
+        "display": "Low"
+       }
+      ]
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 80,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "L",
+          "display": "Low"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 55,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "L",
+          "display": "Low"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:bf3767fe-a6fb-464a-8ea5-20f9e9c2f691"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ae0c8f4c-63e8-48e6-95b7-61ed66b2b7a0",
+    "identifier": [
+     {
+      "system": "urn:uuid:68eac164-c13e-498c-abe3-e87735ef5f1d",
+      "value": "urn:uuid:68eac164-c13e-498c-abe3-e87735ef5f1d"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "social-history",
+        "display": "Social History"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-smokingstatus"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "72166-2"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "effectiveDateTime": "2014-09-10T12:54:00-05:00",
+    "valueCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "266919005",
+       "display": "Never smoked tobacco"
+      }
+     ]
+    }
+   },
+   "fullUrl": "urn:uuid:ae0c8f4c-63e8-48e6-95b7-61ed66b2b7a0"
+  },
+  {
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "b833d102-bfea-4b50-897c-2f87ff3698e7",
+    "identifier": [
+     {
+      "system": "urn:uuid:64af26d5-88ef-4169-ba16-c6ef16a1824f",
+      "value": "urn:uuid:64af26d5-88ef-4169-ba16-c6ef16a1824f"
+     }
+    ],
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "6025007",
+       "display": "Laparoscopic appendectomy"
+      },
+      {
+       "system": "http://www.ama-assn.org/go/cpt",
+       "code": "44970",
+       "display": "Laparoscopic Appendectomy"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10",
+       "code": "0DTJ4ZZ",
+       "display": "Resection of Appendix, Percutaneous Endoscopic Approach"
+      },
+      {
+       "system": "urn:oid:2.16.840.1.113883.6.104",
+       "code": "47.01",
+       "display": "Laparoscopic appendectomy"
+      }
+     ],
+     "text": "Laparoscopic appendectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "performedPeriod": {
+     "start": "2014-09-10T09:22:05-05:00",
+     "end": "2014-09-10T11:15:14-05:00"
+    },
+    "bodySite": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "181255000",
+        "display": "Entire appendix"
+       }
+      ],
+      "text": "Entire appendix"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Procedure1\"><td id=\"ProcedureDesc1\">Laparoscopic appendectomy</td><td>(10 Sep 2014 09:22am- 10 Sep 2014 11:15am)</td><td>Completed</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:b833d102-bfea-4b50-897c-2f87ff3698e7"
+  },
+  {
+   "resource": {
+    "resourceType": "Location",
+    "id": "5f50f89d-3ca2-44c3-b070-f1ec1d7fe3c5",
+    "status": "active",
+    "mode": "instance",
+    "name": "Community Health and Hospitals",
+    "address": {
+     "line": [
+      "1001 Village Avenue"
+     ],
+     "city": "Portland",
+     "state": "OR",
+     "postalCode": "99123",
+     "country": "US"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.540.1.113883.19.2",
+      "value": "2.16.540.1.113883.19.2"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:5f50f89d-3ca2-44c3-b070-f1ec1d7fe3c5"
+  },
+  {
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "e4e1ac74-4835-4111-84e6-9921bf38f8e8",
+    "identifier": [
+     {
+      "value": "2.16.840.1.113883.19:9937012"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB",
+     "display": "ambulatory"
+    },
+    "period": {
+     "start": "2014-09-09T19:04:00-05:00",
+     "end": "2014-09-16T19:04:00-05:00"
+    },
+    "hospitalization": {
+     "dischargeDisposition": {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/discharge-disposition",
+        "code": "home",
+        "display": "Home"
+       }
+      ]
+     }
+    },
+    "location": [
+     {
+      "location": {
+       "reference": "urn:uuid:5f50f89d-3ca2-44c3-b070-f1ec1d7fe3c5",
+       "display": "Community Health and Hospitals"
+      },
+      "status": "completed"
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    }
+   },
+   "fullUrl": "urn:uuid:e4e1ac74-4835-4111-84e6-9921bf38f8e8"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "18581a57-1150-4b97-925c-8873cbc4c89d",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10164-2",
+       "display": "History of Present Illness"
+      }
+     ],
+     "text": "History of Present Illness"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "VGhpcyBwYXRpZW50IHdhcyBvbmx5IHJlY2VudGx5IGRpc2NoYXJnZWQgZm9yIGEgcmVjdXJyZW50IEdJIHBhaW4gLi4uLiBTaGUgcHJlc2VudGVkIHRvIHRoZSBFUiB0b2RheSBjL28gYSBkYXJrIHN0b29sIHllc3RlcmRheSBidXQgYSBub3JtYWwgYnJvd24gc3Rvb2wgdG9kYXkuIE9uIGV4YW0KICAgICAgICAgICAgICBzaGUgcmVwb3J0ZWQgbG93ZXIgcXVhZHJhbnQgYWJkb21pbmFsIHBhaW4gLi4uLiAuLi4uIC4uLi4gUGF0aWVudCBoYXMgcHJldmlvdXNseSByZXBvcnRlZCBmdW5jdGlvbmFsIGxpbWl0YXRpb25zIG9mIHRyb3VibGUgYnJlYXRoaW5nIC4uLiBMYWIgYXQgZGlzY2hhcmdlOiBHbHVjb3NlIDExMiwgQlVOIDE2LCBjcmVhdGluaW5lIDEuMSwgZWxlY3Ryb2x5dGVzIG5vcm1hbC4gSC4gcHlsb3JpIGFudGlib2R5CiAgICAgICAgICAgICAgcGVuZGluZy4gQWRtaXNzaW9uIGhlbWF0b2NyaXQgMTYlLCBkaXNjaGFyZ2UgaGVtYXRvY3JpdCAyOSUuIFdCQyA3MzAwLCBwbGF0ZWxldCBjb3VudCAyNTYsMDAwLiBVcmluYWx5c2lzCiAgICAgICAgICAgICAgbm9ybWFsLiBVcmluZSBjdWx0dXJlOiBObyBncm93dGguIElOUiAxLjEsIFBUVCA0MC4gUHJvY2VkdXJlOiBBcHBlbmRlY3RvbXkgcGVyZm9ybWVkIG9uIC4uLi4="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PHA+VGhpcyBwYXRpZW50IHdhcyBvbmx5IHJlY2VudGx5IGRpc2NoYXJnZWQgZm9yIGEgcmVjdXJyZW50IEdJIHBhaW4gLi4uLjwvcD48cD5TaGUgcHJlc2VudGVkIHRvIHRoZSBFUiB0b2RheSBjL28gYSBkYXJrIHN0b29sIHllc3RlcmRheSBidXQgYSBub3JtYWwgYnJvd24gc3Rvb2wgdG9kYXkuIE9uIGV4YW0KICAgICAgICAgICAgICBzaGUgcmVwb3J0ZWQgbG93ZXIgcXVhZHJhbnQgYWJkb21pbmFsIHBhaW4gLi4uLiAuLi4uIC4uLi48L3A+PHA+UGF0aWVudCBoYXMgcHJldmlvdXNseSByZXBvcnRlZCBmdW5jdGlvbmFsIGxpbWl0YXRpb25zIG9mIHRyb3VibGUgYnJlYXRoaW5nIC4uLjwvcD48cD5MYWIgYXQgZGlzY2hhcmdlOiBHbHVjb3NlIDExMiwgQlVOIDE2LCBjcmVhdGluaW5lIDEuMSwgZWxlY3Ryb2x5dGVzIG5vcm1hbC4gSC4gcHlsb3JpIGFudGlib2R5CiAgICAgICAgICAgICAgcGVuZGluZy4gQWRtaXNzaW9uIGhlbWF0b2NyaXQgMTYlLCBkaXNjaGFyZ2UgaGVtYXRvY3JpdCAyOSUuIFdCQyA3MzAwLCBwbGF0ZWxldCBjb3VudCAyNTYsMDAwLiBVcmluYWx5c2lzCiAgICAgICAgICAgICAgbm9ybWFsLiBVcmluZSBjdWx0dXJlOiBObyBncm93dGguIElOUiAxLjEsIFBUVCA0MC48L3A+PHA+UHJvY2VkdXJlOiBBcHBlbmRlY3RvbXkgcGVyZm9ybWVkIG9uIC4uLi48L3A+"
+      }
+     }
+    ],
+    "date": "2014-09-09T19:04:00-05:00",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:e4e1ac74-4835-4111-84e6-9921bf38f8e8"
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:af17055e-8fce-406b-bcd5-13639aaabb50",
+      "display": "Henry Seven"
+     },
+     {
+      "reference": "urn:uuid:ec08cdbf-25d6-4310-b11f-c4af25df8b0d",
+      "display": "Generic EHR Clinical System 2.0.0.0.0.0 (Generic EHR C-CDA Factory 2.0.0.0.0.0 - C-CDA Transform 2.0.0.0.0)"
+     },
+     {
+      "reference": "urn:uuid:8019dc4f-25c4-4d9f-a42a-6a77702aa363",
+      "display": "Community Health and Hospitals"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:18581a57-1150-4b97-925c-8873cbc4c89d"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "872eccd1-b00a-44f0-86e7-3fb746ba7bf5",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10187-3",
+       "display": "Review of Systems"
+      }
+     ],
+     "text": "Review of Systems"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:3d91df9e-9562-402a-8493-0515fc5ab180",
+     "display": "Isabella Jones"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "UGF0aWVudCBkZW5pZXMgcmVjZW50IGhpc3Rvcnkgb2YgZmV2ZXIgb3IgbWFsYWlzZS4gUG9zaXRpdmUgZm9yIHdlYWtuZXNzIGFuZCBzaG9ydG5lc3Mgb2YgYnJlYXRoLgogICAgICAgICAgICAgIC4uLi4="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PHA+UGF0aWVudCBkZW5pZXMgcmVjZW50IGhpc3Rvcnkgb2YgZmV2ZXIgb3IgbWFsYWlzZS4gUG9zaXRpdmUgZm9yIHdlYWtuZXNzIGFuZCBzaG9ydG5lc3Mgb2YgYnJlYXRoLgogICAgICAgICAgICAgIC4uLi48L3A+"
+      }
+     }
+    ],
+    "date": "2014-09-09T19:04:00-05:00",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:e4e1ac74-4835-4111-84e6-9921bf38f8e8"
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:af17055e-8fce-406b-bcd5-13639aaabb50",
+      "display": "Henry Seven"
+     },
+     {
+      "reference": "urn:uuid:ec08cdbf-25d6-4310-b11f-c4af25df8b0d",
+      "display": "Generic EHR Clinical System 2.0.0.0.0.0 (Generic EHR C-CDA Factory 2.0.0.0.0.0 - C-CDA Transform 2.0.0.0.0)"
+     },
+     {
+      "reference": "urn:uuid:8019dc4f-25c4-4d9f-a42a-6a77702aa363",
+      "display": "Community Health and Hospitals"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:872eccd1-b00a-44f0-86e7-3fb746ba7bf5"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "d9d13a0c-279a-4728-8abd-b136b8627932",
+    "target": [
+     {
+      "reference": "urn:uuid:ae0c8f4c-63e8-48e6-95b7-61ed66b2b7a0"
+     }
+    ],
+    "recorded": "2014-09-10T12:54:00-05:00",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:af17055e-8fce-406b-bcd5-13639aaabb50",
+       "display": "Henry Seven"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d9d13a0c-279a-4728-8abd-b136b8627932"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+  "value": "TT988"
+ }
+}

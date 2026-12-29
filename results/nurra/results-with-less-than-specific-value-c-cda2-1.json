@@ -1,0 +1,286 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "7c442add-1fd1-4479-bfcd-a02bedd210e8",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "results-with-less-than-specific-value-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:2534ae6b-bbf0-455b-9224-e08601006552",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:04859b66-5230-433a-b91d-ba6f0b63bec9",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "Relevant diagnostic tests and/or laboratory data"
+        }
+       ],
+       "text": "Relevant diagnostic tests and/or laboratory data"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Description</th><th>Value / Unit</th><th>Interpretation</th><th>Reference Range</th></tr></thead><tbody><tr><th>Natriuretic Peptide B [Mass/Volume] In Blood at 10-20-2013 9:08a</th></tr><tr><td id=\"SomeReferenceGoesHere2\">Natriuretic Peptide B [Mass/Volume] In\n\t\t\t\t\t\tBlood</td><td>&lt;= 5pg/dL</td><td>Normal</td><td>0-100 pg/dL</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:815cf2e6-1871-4d8d-8516-1836c0059225"
+       },
+       {
+        "reference": "urn:uuid:d8d0e6db-b00c-491a-aedd-3115395ee314"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:7c442add-1fd1-4479-bfcd-a02bedd210e8"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "2534ae6b-bbf0-455b-9224-e08601006552",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2534ae6b-bbf0-455b-9224-e08601006552"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "c085126c-1aa1-41c4-8622-5d84aee84718",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:c085126c-1aa1-41c4-8622-5d84aee84718"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "04859b66-5230-433a-b91d-ba6f0b63bec9",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:04859b66-5230-433a-b91d-ba6f0b63bec9"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "815cf2e6-1871-4d8d-8516-1836c0059225",
+    "identifier": [
+     {
+      "system": "urn:uuid:df0f809e-f0a9-4a30-aad0-92b5cc868b67",
+      "value": "urn:uuid:df0f809e-f0a9-4a30-aad0-92b5cc868b67"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "42637-9",
+       "display": "Natriuretic Peptide B [Mass/Volume] In Blood"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:2534ae6b-bbf0-455b-9224-e08601006552",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2013-10-20T09:08:00-05:00",
+    "result": [
+     {
+      "reference": "urn:uuid:d8d0e6db-b00c-491a-aedd-3115395ee314",
+      "display": "Natriuretic Peptide B [Mass/Volume] In Blood"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:815cf2e6-1871-4d8d-8516-1836c0059225"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d8d0e6db-b00c-491a-aedd-3115395ee314",
+    "identifier": [
+     {
+      "system": "urn:uuid:df0f809e-f0a9-4a30-aad0-92b5cc868b67",
+      "value": "urn:uuid:df0f809e-f0a9-4a30-aad0-92b5cc868b67"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "42637-9",
+       "display": "Natriuretic Peptide B [Mass/Volume] In Blood"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:2534ae6b-bbf0-455b-9224-e08601006552",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2013-10-20T09:08:00-05:00",
+    "valueRange": {
+     "low": {
+      "value": 0,
+      "unit": "pg/mL",
+      "system": "http://unitsofmeasure.org",
+      "code": "pg/mL"
+     },
+     "high": {
+      "value": 5,
+      "unit": "pg/mL",
+      "system": "http://unitsofmeasure.org",
+      "code": "pg/mL"
+     }
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 0,
+       "unit": "pg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "pg/mL"
+      },
+      "high": {
+       "value": 100,
+       "unit": "pg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "pg/mL"
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"SomeReferenceGoesHere2\">Natriuretic Peptide B [Mass/Volume] In\n\t\t\t\t\t\tBlood</td></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:d8d0e6db-b00c-491a-aedd-3115395ee314"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "results-with-less-than-specific-value-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

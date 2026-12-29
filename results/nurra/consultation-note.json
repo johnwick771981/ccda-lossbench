@@ -1,0 +1,2813 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "ab235667-7dde-4e4c-b82d-17878eddede7",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+     "value": "TT988"
+    },
+    "status": "final",
+    "attester": [
+     {
+      "mode": "legal",
+      "party": {
+       "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+       "display": "Patricia Patty Primary M.D."
+      },
+      "time": "2013-08-01T22:36:15-08:00"
+     },
+     {
+      "mode": "professional",
+      "party": {
+       "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+       "display": "Patricia Patty Primary M.D."
+      },
+      "time": "2013-08-01T10:30:00-08:00"
+     }
+    ],
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/DataEntererExtension",
+      "valueReference": {
+       "reference": "urn:uuid:2e2bacb3-016e-465d-b2bb-c21f94174dc5"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "reference": "urn:uuid:854a9480-6335-4e23-8efd-b9906c822f28"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformationRecipientExtension",
+      "valueReference": {
+       "display": "Sara Specialize"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/ParticipantExtension",
+      "valueReference": {
+       "display": "Henry Seven"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/OrderExtension",
+      "valueReference": {
+       "reference": "urn:uuid:4beabca0-d97d-4c85-9d93-dc7af184ec83"
+      }
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "11488-4",
+       "display": "Consult note"
+      }
+     ],
+     "text": "Consult note"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "date": "2013-08-01T05:00:00-08:00",
+    "author": [
+     {
+      "display": "Patricia Patty Primary"
+     }
+    ],
+    "title": "Community Health Consult Note",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:ed18480f-e54a-48f6-8d8e-137805667cec",
+     "display": "Good Health HIE"
+    },
+    "encounter": {
+     "reference": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3"
+    },
+    "section": [
+     {
+      "title": "ALLERGIES AND ADVERSE REACTIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Substance</th><th>Reaction</th></tr></thead><tbody><tr><td id=\"substance1\">Penicillin</td><td id=\"reaction1\">Nausea</td></tr><tr><td id=\"substance2\">Codeine</td><td id=\"reaction2\">Wheezing</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e3b8b7d6-c925-4231-aa96-b40f5ee80d69"
+       },
+       {
+        "reference": "urn:uuid:f2298cf2-beb5-48f6-a396-ab496f353647"
+       }
+      ]
+     },
+     {
+      "title": "ASSESSMENT",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "51848-0",
+         "display": "Evaluation note"
+        }
+       ],
+       "text": "Evaluation note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>Uncontrolled brittle Type II diabetic.</li><li>Obesity.</li></ol></div>"
+      }
+     },
+     {
+      "title": "HISTORY OF PRESENT ILLNESS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10164-2",
+         "display": "HISTORY OF PRESENT ILLNESS"
+        }
+       ],
+       "text": "HISTORY OF PRESENT ILLNESS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>This is a 38-year-old white woman with years of uncontrolled diabetes who developed a pressure\n              ulcer on her left knee that is slow to heal. Diet review from primary care provider shows a tendency for a\n              high carbohydrate diet and little to no exercise. She was recently admitted to the hospital for diabetic\n              management, wound care, and asthma management. Over the last 3 months her weight has increased by\n              20%.</p></div>"
+      }
+     },
+     {
+      "title": "FUNCTIONAL STATUS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47420-5",
+         "display": "Functional status assessment note"
+        }
+       ],
+       "text": "Functional status assessment note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Functional Category</th><th>Effective Dates</th><th>Results of Evaluation</th></tr></thead><tbody><tr id=\"FUNC1\"><td>Functional Assessment</td><td>July 31, 2013</td><td>Independent Walking</td></tr><tr><td>ADL/IADL: Bathing</td><td>July 31,2013</td><td>Independent</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "HISTORY OF MEDICATION USE"
+        }
+       ],
+       "text": "HISTORY OF MEDICATION USE"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Directions</th><th>Start Date</th><th>Status</th><th>Indications</th><th>Monitored by</th></tr></thead><tbody><tr><td>Proventil 0.09 MG/ACTUAT inhalant solution</td><td>2 puffs q6 hours PRN wheezing</td><td>Jan 3, 2013</td><td>Active</td><td>Asthma</td><td>Penny Puffer, MD</td></tr><tr><td>Atenolol 25 MG Oral Tablet</td><td>1 every 12 hours Orally</td><td>Mar 18, 2013</td><td>Active</td><td>Hypertension</td><td></td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8890d46e-b71a-4477-9dba-ae4755f0983d"
+       },
+       {
+        "reference": "urn:uuid:76ae4e32-baa8-4166-84f8-4fc17fde16a1"
+       }
+      ]
+     },
+     {
+      "title": "MENTAL STATUS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10190-7",
+         "display": "Mental status Narrative"
+        }
+       ],
+       "text": "Mental status Narrative"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Mental Status Findings</th><th>Effective Dates</th><th>Condition Status</th></tr></thead><tbody><tr><td>Mental Function</td><td>July 31, 2013</td><td>Impaired</td></tr><tr><td>Mental Status</td><td>July 31, 2013</td><td>Aggressive Behavior</td></tr><tr><td>Mental Function</td><td>July 31, 2013</td><td>Difficulty understanding own emotions</td></tr><tr><td>Mental Function</td><td>July 31, 2013</td><td>Difficulty communicating Thoughts</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "NUTRITION SECTION",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "61144-2",
+         "display": "Diet and Nutrition"
+        }
+       ],
+       "text": "Diet and Nutrition"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Nutritional Status: well nourished</p><p>Diet: Low sodium diet, excessive carbohydrate</p></div>"
+      }
+     },
+     {
+      "title": "Physical Examination",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "29545-1",
+         "display": "Physical Findings"
+        }
+       ],
+       "text": "Physical Findings"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Key Findings: 1. Obesity. 2. Slow healing Open wound on left knee. 3. Early signs of peripheral\n            neuropathy.</div>"
+      }
+     },
+     {
+      "title": "TREATMENT PLAN",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "18776-5",
+         "display": "Plan of care note"
+        }
+       ],
+       "text": "Plan of care note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Planned Care</th><th>Start Date</th><th>Patient Provider Rating</th><th>Provider Provider Rating</th><th>Provider</th><th>Patient Support/Caregiver</th></tr></thead><tbody><tr><td>Encounter for Check-up</td><td>October 15, 2013</td><td>1st, Normal Priority</td><td>3rd, Normal Priority</td><td>Dr. James Case</td><td></td></tr><tr><td>Care Goal: Weight loss from baseline weight 10%</td><td>October 15, 2013</td><td>1st, Normal Priority</td><td>3rd, Normal Priority</td><td></td><td></td></tr><tr><td>Nutrition Recommendation: Education</td><td>July 31, 2013</td><td></td><td></td><td></td><td></td></tr></tbody></table><span class=\"Bold\">Hand-off Communication:</span><span>Nurse Florence, RN to Nancy Nightingale, RN</span></div>"
+      }
+     },
+     {
+      "title": "PROBLEMS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "PROBLEM LIST"
+        }
+       ],
+       "text": "PROBLEM LIST"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Active Concerns</p><p>Resolved Concerns</p><ul><li>Problem #1<ul><li>Type II diabetes mellitus with ulcer (onset July 3, 2000)[authored Aug 14, 2013]</li></ul></li><li>Problem #2<ul><li>Mixed Asthma (onset Apr 14, 2007) [authored Apr 14, 2007]</li><li>Acute Asthma (onset Apr 17, 2007) [authored Apr 17, 2007]</li></ul></li></ul><ul><li>Problem #3<ul><li>Pneumonia - Left lower lobe (onset Mar 10, 1998; resolution Mar 16, 1998) [authored Mar 16,\n                    1998]</li></ul></li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8bd86e8c-5229-40b8-80f5-5f2df7622bdd"
+       },
+       {
+        "reference": "urn:uuid:6cc4cd67-ea84-49e2-a2f2-df90c11c7713"
+       },
+       {
+        "reference": "urn:uuid:3b994423-ff27-45de-a18a-33eda16f1178"
+       },
+       {
+        "reference": "urn:uuid:77d95f07-80c4-451c-9e4b-81044a11503e"
+       }
+      ]
+     },
+     {
+      "title": "REASON FOR REFERRAL",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42349-1",
+         "display": "Reason for Referral"
+        }
+       ],
+       "text": "Reason for Referral"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><span>Request for consultation for weight management.</span><span>Patient referral for consultation for full care. Referral Nurse: Nurse Florence,RN</span></div>"
+      }
+     },
+     {
+      "title": "RESULTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "RESULTS"
+        }
+       ],
+       "text": "RESULTS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Result Type</th><th>Result Value</th><th>Relevant Reference Range</th><th>Interpretation</th><th>Date</th></tr></thead><tbody><tr><td id=\"result1\">Hemoglobin</td><td id=\"resultvalue1\">13.2 g/dL</td><td id=\"referencerange1\">Normal range for women is 12.0 to 15.5 grams per deciliter</td><td>Normal</td><td>July 31, 2013</td></tr><tr><td id=\"result2\">Leukocytes</td><td id=\"resultvalue2\">6.7 10*9/L</td><td id=\"referencerange2\">Normal white blood cell count range 3.5-10.5 billion cells/L</td><td>Normal</td><td>July 31, 2013</td></tr><tr><td id=\"result3\">Platelets</td><td id=\"resultvalue3\">123 10*9/L</td><td id=\"referencerange3\">Normal white blood cell count range 3.5-10.5 billion cells/L</td><td>Low</td><td>July 31, 2013</td></tr><tr><td id=\"result4\">Hematocrit</td><td id=\"resultvalue4\">35.3 %</td><td id=\"referencerange4\">Normal hematocrit range for female: 34.9-44.5 percent</td><td>Normal</td><td>July 31, 2013</td></tr><tr><td id=\"result5\">Erythrocytes</td><td id=\"resultvalue5\">4.21 10*12/L</td><td id=\"referencerange5\">Normal red blood cell count range 3.90-5.03 trillion cells/L</td><td>Normal</td><td>July 31, 2013</td></tr><tr><td id=\"result6\">Urea nitrogen, Serum</td><td>Pending</td><td>Pending</td><td>Pending</td><td>July 31, 2013</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2442c654-aa6f-4b1a-858d-c7ef843a9988"
+       },
+       {
+        "reference": "urn:uuid:dc2f4048-24ad-4d65-a8d9-cea5491e25a9"
+       },
+       {
+        "reference": "urn:uuid:d0885e4f-6cfd-43b1-aba1-181748649b7f"
+       },
+       {
+        "reference": "urn:uuid:54ebbe99-d0f7-4e84-816b-3db3c54a7617"
+       },
+       {
+        "reference": "urn:uuid:32afc010-cd83-4e1a-abfc-05a8504850e3"
+       },
+       {
+        "reference": "urn:uuid:db5a4175-186d-408f-ab3c-40707524eec5"
+       },
+       {
+        "reference": "urn:uuid:618a75a3-5671-4ab1-923d-4764472d064d"
+       },
+       {
+        "reference": "urn:uuid:35774b41-08e4-4249-bd94-3afc8264bfda"
+       }
+      ]
+     },
+     {
+      "title": "VITAL SIGNS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3",
+         "display": "Vital signs"
+        }
+       ],
+       "text": "Vital signs"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Date / Time:</th><th>Sept 10, 2012</th><th>Sept 1, 2011</th></tr></thead><tbody><tr><th>Height</th><td id=\"vit1\">177 cm</td><td id=\"vit2\">177 cm</td></tr><tr><th>Weight</th><td id=\"vit3\">86 kg</td><td id=\"vit4\">88 kg</td></tr><tr><th>Blood Pressure</th><td id=\"vit5\">132/88</td><td id=\"vit6\">128/80</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:195f661f-e972-4485-88e7-d63a9b06903c"
+       },
+       {
+        "reference": "urn:uuid:16857c7d-60c9-437b-8a6b-3d71e1d28fb1"
+       },
+       {
+        "reference": "urn:uuid:d3b55eb3-84d3-48b0-ab3b-c82e1571f6c2"
+       },
+       {
+        "reference": "urn:uuid:4fc76b31-956c-46b5-af5b-b2e1c98f1490"
+       },
+       {
+        "reference": "urn:uuid:0a0161e9-72f1-42dc-9eed-667e0aaef71d"
+       },
+       {
+        "reference": "urn:uuid:defa86ae-8385-47df-aa04-e0bc2ee295d3"
+       },
+       {
+        "reference": "urn:uuid:eccb88fa-1d3d-4ad6-a0ee-18fa91349f57"
+       },
+       {
+        "reference": "urn:uuid:ab648b67-dcb2-4035-afa1-c490cfa73744"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ab235667-7dde-4e4c-b82d-17878eddede7"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "14ccacb7-489d-4e06-9425-62255a0c7ace",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-ssn",
+      "value": "444-22-2222",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "SS",
+         "display": "Social Security Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "use": "usual",
+      "text": "Eve Betterhalf",
+      "family": "Betterhalf",
+      "given": [
+       "Eve"
+      ]
+     },
+     {
+      "use": "usual",
+      "text": "Eve Everywoman",
+      "family": "Everywoman",
+      "given": [
+       "Eve"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)555-2003",
+      "use": "home"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1975-05-01",
+    "address": [
+     {
+      "use": "home",
+      "type": "physical",
+      "line": [
+       "2222 Home Street"
+      ],
+      "city": "Beaverton",
+      "state": "OR",
+      "postalCode": "97867",
+      "country": "US"
+     }
+    ],
+    "maritalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+       "code": "M",
+       "display": "Married"
+      }
+     ],
+     "text": "Married"
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "urn:oid:2.16.840.1.113883.1.11.19830",
+          "code": "POWATT",
+          "display": "Power of Attorney"
+         }
+        ],
+        "text": "Power of Attorney"
+       },
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GUARD",
+          "display": "Guardian"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "use": "nickname",
+       "text": "Boris Bo Betterhalf",
+       "family": "Betterhalf",
+       "given": [
+        "Boris",
+        "Bo"
+       ]
+      },
+      "telecom": [
+       {
+        "system": "phone",
+        "value": "+1(555)555-2008",
+        "use": "mobile"
+       }
+      ],
+      "address": {
+       "use": "home",
+       "type": "physical",
+       "line": [
+        "2222 Home Street"
+       ],
+       "city": "Beaverton",
+       "state": "OR",
+       "postalCode": "97867",
+       "country": "US"
+      }
+     }
+    ],
+    "communication": [
+     {
+      "language": {
+       "coding": [
+        {
+         "system": "urn:ietf:bcp:47",
+         "code": "eng"
+        }
+       ]
+      },
+      "preferred": true,
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-proficiency",
+        "extension": [
+         {
+          "url": "type",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityMode",
+           "code": "ESP",
+           "display": "Expressed spoken"
+          }
+         },
+         {
+          "url": "level",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityProficiency",
+           "code": "G",
+           "display": "Good"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "managingOrganization": {
+     "reference": "urn:uuid:eecb4d8a-ada6-43ae-82d6-a28fd0a0bf6c",
+     "display": "The DoctorsTogether Physician Group"
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+      "extension": [
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2106-3",
+         "display": "White"
+        }
+       },
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2076-8",
+         "display": "Native Hawaiian or Other Pacific Islander"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "White, Native Hawaiian or Other Pacific Islander"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+      "extension": [
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2186-5",
+         "display": "Not Hispanic or Latino"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "Not Hispanic or Latino"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+      "valueAddress": {
+       "type": "physical",
+       "line": [
+        "4444 Home Street"
+       ],
+       "city": "Beaverton",
+       "state": "OR",
+       "postalCode": "97867",
+       "country": "US"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-religion",
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v3-ReligiousAffiliation",
+         "code": "1013",
+         "display": "Christian (non-Catholic, non-specific)"
+        }
+       ],
+       "text": "Christian (non-Catholic, non-specific)"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "eecb4d8a-ada6-43ae-82d6-a28fd0a0bf6c",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "219BX"
+     }
+    ],
+    "name": "The DoctorsTogether Physician Group",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": " +1(555)555-5000",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1007 Health Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:eecb4d8a-ada6-43ae-82d6-a28fd0a0bf6c"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "555555555"
+     }
+    ],
+    "name": [
+     {
+      "use": "nickname",
+      "text": "Patricia Patty Primary M.D.",
+      "family": "Primary",
+      "given": [
+       "Patricia",
+       "Patty"
+      ],
+      "suffix": [
+       "M.D."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-1004",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1004 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "854a9480-6335-4e23-8efd-b9906c822f28",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "888888888"
+     }
+    ],
+    "name": [
+     {
+      "text": "Harold Hippocrates D.O.",
+      "family": "Hippocrates",
+      "given": [
+       "Harold"
+      ],
+      "suffix": [
+       "D.O."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-1003",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1007 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:854a9480-6335-4e23-8efd-b9906c822f28"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "2e2bacb3-016e-465d-b2bb-c21f94174dc5",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "333777777"
+     }
+    ],
+    "name": [
+     {
+      "text": "Ellen Enter",
+      "family": "Enter",
+      "given": [
+       "Ellen"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-1050",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1007 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2e2bacb3-016e-465d-b2bb-c21f94174dc5"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "ed18480f-e54a-48f6-8d8e-137805667cec",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "321CX"
+     }
+    ],
+    "name": "Good Health HIE",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-1009",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "use": "work",
+      "line": [
+       "1009 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:ed18480f-e54a-48f6-8d8e-137805667cec"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8bd86e8c-5229-40b8-80f5-5f2df7622bdd",
+    "identifier": [
+     {
+      "system": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66",
+      "value": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "190389009",
+       "display": "Type II diabetes mellitus with ulcer (disorder)"
+      }
+     ],
+     "text": "Type II diabetes mellitus with ulcer (disorder)"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "onsetDateTime": "2000-07-03",
+    "recordedDate": "2013-07-30"
+   },
+   "fullUrl": "urn:uuid:8bd86e8c-5229-40b8-80f5-5f2df7622bdd"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6cc4cd67-ea84-49e2-a2f2-df90c11c7713",
+    "identifier": [
+     {
+      "system": "urn:uuid:11d088a8-b957-401c-8ee0-3bd20a772fc0",
+      "value": "urn:uuid:11d088a8-b957-401c-8ee0-3bd20a772fc0"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "195977004",
+       "display": "Mixed asthma"
+      }
+     ],
+     "text": "Mixed asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "onsetDateTime": "2007-04-14",
+    "recordedDate": "2007-04-14T15:15:00-08:00"
+   },
+   "fullUrl": "urn:uuid:6cc4cd67-ea84-49e2-a2f2-df90c11c7713"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3b994423-ff27-45de-a18a-33eda16f1178",
+    "identifier": [
+     {
+      "system": "urn:uuid:4991db40-4c4f-41e8-9146-50c12d716424",
+      "value": "urn:uuid:4991db40-4c4f-41e8-9146-50c12d716424"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "304527002",
+       "display": "Acute Asthma"
+      }
+     ],
+     "text": "Acute Asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "onsetDateTime": "2007-04-17",
+    "recordedDate": "2007-04-17T15:15:00-08:00"
+   },
+   "fullUrl": "urn:uuid:3b994423-ff27-45de-a18a-33eda16f1178"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "77d95f07-80c4-451c-9e4b-81044a11503e",
+    "identifier": [
+     {
+      "system": "urn:uuid:10506b4d-c30a-4220-8bec-97bff9568fd1",
+      "value": "urn:uuid:10506b4d-c30a-4220-8bec-97bff9568fd1"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved",
+       "display": "Resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "233604007",
+       "display": "Pneumonia"
+      }
+     ],
+     "text": "Pneumonia"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "onsetPeriod": {
+     "start": "1998-03-10",
+     "end": "1998-03-16"
+    },
+    "recordedDate": "1998-03-16T10:30:00-08:00"
+   },
+   "fullUrl": "urn:uuid:77d95f07-80c4-451c-9e4b-81044a11503e"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "e3b8b7d6-c925-4231-aa96-b40f5ee80d69",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "70618",
+       "display": "Penicillin"
+      }
+     ],
+     "text": "Penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "onsetDateTime": "1998-05-01",
+    "recordedDate": "1998-05-01T11:45:00-08:00",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "422587007",
+          "display": "Nausea"
+         }
+        ],
+        "text": "Nausea"
+       }
+      ],
+      "onset": "2008-02-26T08:05:00-08:00",
+      "severity": "mild"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e3b8b7d6-c925-4231-aa96-b40f5ee80d69"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "f2298cf2-beb5-48f6-a396-ab496f353647",
+    "identifier": [
+     {
+      "system": "urn:uuid:901db0f8-9355-4794-81cd-fd951ef07917",
+      "value": "urn:uuid:901db0f8-9355-4794-81cd-fd951ef07917"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2670",
+       "display": "codeine"
+      }
+     ],
+     "text": "codeine"
+    },
+    "patient": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "recordedDate": "1998-05-01T11:45:00-08:00",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "56018004",
+          "display": "Wheezing"
+         }
+        ],
+        "text": "Wheezing"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f2298cf2-beb5-48f6-a396-ab496f353647"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8890d46e-b71a-4477-9dba-ae4755f0983d",
+    "identifier": [
+     {
+      "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "573621",
+       "display": "albuterol 0.09 MG/ACTUAT [Proventil]"
+      }
+     ],
+     "text": "albuterol 0.09 MG/ACTUAT [Proventil]"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectivePeriod": {
+     "start": "2013-01-03"
+    },
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "195967001",
+        "display": "Asthma"
+       }
+      ],
+      "text": "Asthma"
+     }
+    ],
+    "dosage": [
+     {
+      "timing": {
+       "repeat": {
+        "period": 6,
+        "periodUnit": "h"
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38216",
+         "display": "Inhalation Route of Administration"
+        }
+       ],
+       "text": "Inhalation Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 2
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:8890d46e-b71a-4477-9dba-ae4755f0983d"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "76ae4e32-baa8-4166-84f8-4fc17fde16a1",
+    "identifier": [
+     {
+      "system": "urn:uuid:6c844c75-aa34-411c-b7bd-5e4a9f206e29",
+      "value": "urn:uuid:6c844c75-aa34-411c-b7bd-5e4a9f206e29"
+     }
+    ],
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "197380",
+       "display": "atenolol 25 MG Oral Tablet"
+      }
+     ],
+     "text": "atenolol 25 MG Oral Tablet"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectivePeriod": {
+     "start": "2012-03-18"
+    },
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "38341003",
+        "display": "Hypertensive disorder, systemic arterial"
+       }
+      ],
+      "text": "Hypertensive disorder, systemic arterial"
+     }
+    ],
+    "dosage": [
+     {
+      "timing": {
+       "repeat": {
+        "period": 12,
+        "periodUnit": "h"
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38288",
+         "display": "Oral Route of Administration"
+        }
+       ],
+       "text": "Oral Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:76ae4e32-baa8-4166-84f8-4fc17fde16a1"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "195f661f-e972-4485-88e7-d63a9b06903c",
+    "identifier": [
+     {
+      "system": "urn:uuid:31b73bd0-cffc-4599-902e-dbe54bc56cb4",
+      "value": "urn:uuid:31b73bd0-cffc-4599-902e-dbe54bc56cb4"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85353-1",
+       "display": "Vital signs, weight, height, head circumference, oxygen saturation and BMI panel"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "hasMember": [
+     {
+      "reference": "urn:uuid:16857c7d-60c9-437b-8a6b-3d71e1d28fb1"
+     },
+     {
+      "reference": "urn:uuid:d3b55eb3-84d3-48b0-ab3b-c82e1571f6c2"
+     },
+     {
+      "reference": "urn:uuid:4fc76b31-956c-46b5-af5b-b2e1c98f1490"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:195f661f-e972-4485-88e7-d63a9b06903c"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "16857c7d-60c9-437b-8a6b-3d71e1d28fb1",
+    "identifier": [
+     {
+      "system": "urn:uuid:ed9589fd-fda0-41f7-a3d0-dc537554f5c2",
+      "value": "urn:uuid:ed9589fd-fda0-41f7-a3d0-dc537554f5c2"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8302-2",
+       "display": "Body height"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "valueQuantity": {
+     "value": 177,
+     "unit": "cm",
+     "system": "http://unitsofmeasure.org",
+     "code": "cm"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:16857c7d-60c9-437b-8a6b-3d71e1d28fb1"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d3b55eb3-84d3-48b0-ab3b-c82e1571f6c2",
+    "identifier": [
+     {
+      "system": "urn:uuid:f4e729e2-a97f-4a7e-8e23-c92f9b6b55cf",
+      "value": "urn:uuid:f4e729e2-a97f-4a7e-8e23-c92f9b6b55cf"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3141-9",
+       "display": "Patient Body Weight - Measured"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "valueQuantity": {
+     "value": 86,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d3b55eb3-84d3-48b0-ab3b-c82e1571f6c2"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4fc76b31-956c-46b5-af5b-b2e1c98f1490",
+    "status": "final",
+    "identifier": [
+     {
+      "system": "urn:uuid:a0e39c70-9674-4b2a-9837-cdf74200d8d5",
+      "value": "urn:uuid:a0e39c70-9674-4b2a-9837-cdf74200d8d5"
+     }
+    ],
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 88,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:4fc76b31-956c-46b5-af5b-b2e1c98f1490"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0a0161e9-72f1-42dc-9eed-667e0aaef71d",
+    "identifier": [
+     {
+      "system": "urn:uuid:24f6ad18-c512-40fc-82bd-1e131aa9e52b",
+      "value": "urn:uuid:24f6ad18-c512-40fc-82bd-1e131aa9e52b"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85353-1",
+       "display": "Vital signs, weight, height, head circumference, oxygen saturation and BMI panel"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2011-09-01",
+    "hasMember": [
+     {
+      "reference": "urn:uuid:defa86ae-8385-47df-aa04-e0bc2ee295d3"
+     },
+     {
+      "reference": "urn:uuid:eccb88fa-1d3d-4ad6-a0ee-18fa91349f57"
+     },
+     {
+      "reference": "urn:uuid:ab648b67-dcb2-4035-afa1-c490cfa73744"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:0a0161e9-72f1-42dc-9eed-667e0aaef71d"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "defa86ae-8385-47df-aa04-e0bc2ee295d3",
+    "identifier": [
+     {
+      "system": "urn:uuid:05c047cd-28c3-41cd-be6c-56f8cc0c3f2f",
+      "value": "urn:uuid:05c047cd-28c3-41cd-be6c-56f8cc0c3f2f"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8302-2",
+       "display": "Body height"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2011-09-01",
+    "valueQuantity": {
+     "value": 177,
+     "unit": "cm",
+     "system": "http://unitsofmeasure.org",
+     "code": "cm"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:defa86ae-8385-47df-aa04-e0bc2ee295d3"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "eccb88fa-1d3d-4ad6-a0ee-18fa91349f57",
+    "identifier": [
+     {
+      "system": "urn:uuid:21b0f3d5-7d07-4f4f-ad7e-c33dc2ca3835",
+      "value": "urn:uuid:21b0f3d5-7d07-4f4f-ad7e-c33dc2ca3835"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3141-9",
+       "display": "Patient Body Weight - Measured"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2011-09-01",
+    "valueQuantity": {
+     "value": 88,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:eccb88fa-1d3d-4ad6-a0ee-18fa91349f57"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ab648b67-dcb2-4035-afa1-c490cfa73744",
+    "status": "final",
+    "identifier": [
+     {
+      "system": "urn:uuid:b046c35a-59c7-4215-ae09-9a8409a30b21",
+      "value": "urn:uuid:b046c35a-59c7-4215-ae09-9a8409a30b21"
+     }
+    ],
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2011-09-01",
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 128,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 80,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ab648b67-dcb2-4035-afa1-c490cfa73744"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "2442c654-aa6f-4b1a-858d-c7ef843a9988",
+    "identifier": [
+     {
+      "system": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "57021-8",
+       "display": "CBC W Auto Differential panel in Blood"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "result": [
+     {
+      "reference": "urn:uuid:dc2f4048-24ad-4d65-a8d9-cea5491e25a9",
+      "display": "Hemoglobin"
+     },
+     {
+      "reference": "urn:uuid:d0885e4f-6cfd-43b1-aba1-181748649b7f",
+      "display": "Leukocytes"
+     },
+     {
+      "reference": "urn:uuid:54ebbe99-d0f7-4e84-816b-3db3c54a7617",
+      "display": "Platelets"
+     },
+     {
+      "reference": "urn:uuid:32afc010-cd83-4e1a-abfc-05a8504850e3",
+      "display": "Hematocrit"
+     },
+     {
+      "reference": "urn:uuid:db5a4175-186d-408f-ab3c-40707524eec5",
+      "display": "Erythrocytes"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2442c654-aa6f-4b1a-858d-c7ef843a9988"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dc2f4048-24ad-4d65-a8d9-cea5491e25a9",
+    "identifier": [
+     {
+      "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7",
+       "display": "Hemoglobin"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 13.2,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 12.0,
+       "unit": "g/dL",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/dL"
+      },
+      "high": {
+       "value": 15.5,
+       "unit": "g/dL",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/dL"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:dc2f4048-24ad-4d65-a8d9-cea5491e25a9"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d0885e4f-6cfd-43b1-aba1-181748649b7f",
+    "identifier": [
+     {
+      "system": "urn:uuid:a69b3d60-2ffd-4440-958b-72b3335ff35f",
+      "value": "urn:uuid:a69b3d60-2ffd-4440-958b-72b3335ff35f"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "6690-2",
+       "display": "Leukocytes"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 6.7,
+     "unit": "10*9/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*9/L"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 4.3,
+       "unit": "10*9/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*9/L"
+      },
+      "high": {
+       "value": 10.8,
+       "unit": "10*9/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*9/L"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d0885e4f-6cfd-43b1-aba1-181748649b7f"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "54ebbe99-d0f7-4e84-816b-3db3c54a7617",
+    "identifier": [
+     {
+      "system": "urn:uuid:ef5c1c58-4665-4556-a8e8-6e720d82f572",
+      "value": "urn:uuid:ef5c1c58-4665-4556-a8e8-6e720d82f572"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "777-3",
+       "display": "Platelets"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 123,
+     "unit": "10*9/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*9/L"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "A",
+        "display": "Abnormal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 150,
+       "unit": "10*9/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*9/L"
+      },
+      "high": {
+       "value": 350,
+       "unit": "10*9/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*9/L"
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"result3\">Platelets</td></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:54ebbe99-d0f7-4e84-816b-3db3c54a7617"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "32afc010-cd83-4e1a-abfc-05a8504850e3",
+    "identifier": [
+     {
+      "system": "urn:uuid:7c0704bb-9c40-41b5-9c7d-26b2d59e234f",
+      "value": "urn:uuid:7c0704bb-9c40-41b5-9c7d-26b2d59e234f"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "4544-3",
+       "display": "Hematocrit"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 35.3,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "A",
+        "display": "Abnormal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 34.9,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "high": {
+       "value": 44.5,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"result4\">Hematocrit</td></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:32afc010-cd83-4e1a-abfc-05a8504850e3"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "db5a4175-186d-408f-ab3c-40707524eec5",
+    "identifier": [
+     {
+      "system": "urn:uuid:bccd6fc9-0c7f-455e-8616-923ed0d04d09",
+      "value": "urn:uuid:bccd6fc9-0c7f-455e-8616-923ed0d04d09"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "789-8",
+       "display": "Erythrocytes"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 4.21,
+     "unit": "10*12/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*12/L"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 3.9,
+       "unit": "10*12/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*12/L"
+      },
+      "high": {
+       "value": 5.03,
+       "unit": "10*12/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*12/L"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:db5a4175-186d-408f-ab3c-40707524eec5"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "618a75a3-5671-4ab1-923d-4764472d064d",
+    "identifier": [
+     {
+      "system": "urn:uuid:122ed3ae-6d9e-43d0-bfa2-434ea34b1426",
+      "value": "urn:uuid:122ed3ae-6d9e-43d0-bfa2-434ea34b1426"
+     }
+    ],
+    "status": "registered",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "166312007",
+       "display": "Blood chemistry"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2008-03-20T09:30:00-08:00",
+    "result": [
+     {
+      "reference": "urn:uuid:35774b41-08e4-4249-bd94-3afc8264bfda",
+      "display": "Urea nitrogen, Serum"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:618a75a3-5671-4ab1-923d-4764472d064d"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "35774b41-08e4-4249-bd94-3afc8264bfda",
+    "identifier": [
+     {
+      "system": "urn:uuid:aed821af-3330-4138-97f0-e84dfe5f3c35",
+      "value": "urn:uuid:aed821af-3330-4138-97f0-e84dfe5f3c35"
+     }
+    ],
+    "status": "registered",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3094-0",
+       "display": "Urea nitrogen, Serum"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "effectiveDateTime": "2008-03-20T09:30:00-08:00",
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "unknown"
+      }
+     ]
+    }
+   },
+   "fullUrl": "urn:uuid:35774b41-08e4-4249-bd94-3afc8264bfda"
+  },
+  {
+   "resource": {
+    "resourceType": "Goal",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-goal"
+     ]
+    },
+    "id": "fd799279-d81d-4964-a121-c851217c73be",
+    "identifier": [
+     {
+      "system": "urn:uuid:9b56c25d-9104-45ee-9fa4-e0f3afaa01c1",
+      "value": "urn:uuid:9b56c25d-9104-45ee-9fa4-e0f3afaa01c1"
+     }
+    ],
+    "lifecycleStatus": "active",
+    "description": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "45735-8",
+       "display": "Weight loss"
+      }
+     ],
+     "text": "Weight loss"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "expressedBy": {
+     "reference": "urn:uuid:19e2932d-b8c0-4d8f-b24b-a5ef32a9f179"
+    },
+    "priority": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "394848005",
+       "display": "Normal priority"
+      }
+     ],
+     "text": "Normal priority"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Care Goal: Weight loss from baseline weight 10%</p></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:fd799279-d81d-4964-a121-c851217c73be"
+  },
+  {
+   "resource": {
+    "resourceType": "ServiceRequest",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-servicerequest"
+     ]
+    },
+    "id": "ff65035d-6db9-4e17-bf2c-f50c5b0db09d",
+    "identifier": [
+     {
+      "system": "urn:uuid:70bdd7db-e02d-4eff-9829-35e3b7d9e154",
+      "value": "urn:uuid:70bdd7db-e02d-4eff-9829-35e3b7d9e154"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "3457005",
+        "display": "Patient referral"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44383000",
+       "display": "Patient referral for consultation"
+      }
+     ],
+     "text": "Patient referral for consultation"
+    },
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "occurrenceDateTime": "2013-09-30",
+    "authoredOn": "2013-07-30",
+    "requester": {
+     "reference": "urn:uuid:19e2932d-b8c0-4d8f-b24b-a5ef32a9f179",
+     "display": "Nurse Florence RN"
+    },
+    "priority": "asap"
+   },
+   "fullUrl": "urn:uuid:ff65035d-6db9-4e17-bf2c-f50c5b0db09d"
+  },
+  {
+   "resource": {
+    "resourceType": "Location",
+    "id": "25e63f63-26d3-4597-bb23-ad3ea7b771f7",
+    "status": "active",
+    "mode": "instance",
+    "name": "The DoctorsTogether Physician Group",
+    "address": {
+     "line": [
+      "1007 Health Drive"
+     ],
+     "city": "Portland",
+     "state": "OR",
+     "postalCode": "99123",
+     "country": "US"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.540.1.113883.19.2",
+      "value": "2.16.540.1.113883.19.2"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:25e63f63-26d3-4597-bb23-ad3ea7b771f7"
+  },
+  {
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "d9b16070-2add-4090-8155-1d91ae9700c3",
+    "identifier": [
+     {
+      "value": "2.16.840.1.113883.19:9937012"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB",
+     "display": "ambulatory"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "code": "99213",
+        "system": "http://www.ama-assn.org/go/cpt",
+        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+       }
+      ],
+      "text": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+     }
+    ],
+    "period": {
+     "start": "2013-07-31",
+     "end": "2013-07-31"
+    },
+    "location": [
+     {
+      "location": {
+       "reference": "urn:uuid:25e63f63-26d3-4597-bb23-ad3ea7b771f7",
+       "display": "The DoctorsTogether Physician Group"
+      },
+      "status": "completed"
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    }
+   },
+   "fullUrl": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "f613a87a-abc5-4a9d-9922-50c9710c0791",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "51848-0",
+       "display": "Assessment"
+      }
+     ],
+     "text": "Assessment"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "VW5jb250cm9sbGVkIGJyaXR0bGUgVHlwZSBJSSBkaWFiZXRpYy4KT2Jlc2l0eS4="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PG9sPjxsaT5VbmNvbnRyb2xsZWQgYnJpdHRsZSBUeXBlIElJIGRpYWJldGljLjwvbGk+PGxpPk9iZXNpdHkuPC9saT48L29sPg=="
+      }
+     }
+    ],
+    "date": "2013-07-31T00:00:00Z",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+      "display": "Patricia Patty Primary M.D."
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f613a87a-abc5-4a9d-9922-50c9710c0791"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "24006189-3fa2-425e-a2a6-eade8c4896bc",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10164-2",
+       "display": "History of Present Illness"
+      }
+     ],
+     "text": "History of Present Illness"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "VGhpcyBpcyBhIDM4LXllYXItb2xkIHdoaXRlIHdvbWFuIHdpdGggeWVhcnMgb2YgdW5jb250cm9sbGVkIGRpYWJldGVzIHdobyBkZXZlbG9wZWQgYSBwcmVzc3VyZQogICAgICAgICAgICAgIHVsY2VyIG9uIGhlciBsZWZ0IGtuZWUgdGhhdCBpcyBzbG93IHRvIGhlYWwuIERpZXQgcmV2aWV3IGZyb20gcHJpbWFyeSBjYXJlIHByb3ZpZGVyIHNob3dzIGEgdGVuZGVuY3kgZm9yIGEKICAgICAgICAgICAgICBoaWdoIGNhcmJvaHlkcmF0ZSBkaWV0IGFuZCBsaXR0bGUgdG8gbm8gZXhlcmNpc2UuIFNoZSB3YXMgcmVjZW50bHkgYWRtaXR0ZWQgdG8gdGhlIGhvc3BpdGFsIGZvciBkaWFiZXRpYwogICAgICAgICAgICAgIG1hbmFnZW1lbnQsIHdvdW5kIGNhcmUsIGFuZCBhc3RobWEgbWFuYWdlbWVudC4gT3ZlciB0aGUgbGFzdCAzIG1vbnRocyBoZXIgd2VpZ2h0IGhhcyBpbmNyZWFzZWQgYnkKICAgICAgICAgICAgICAyMCUu"
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PHA+VGhpcyBpcyBhIDM4LXllYXItb2xkIHdoaXRlIHdvbWFuIHdpdGggeWVhcnMgb2YgdW5jb250cm9sbGVkIGRpYWJldGVzIHdobyBkZXZlbG9wZWQgYSBwcmVzc3VyZQogICAgICAgICAgICAgIHVsY2VyIG9uIGhlciBsZWZ0IGtuZWUgdGhhdCBpcyBzbG93IHRvIGhlYWwuIERpZXQgcmV2aWV3IGZyb20gcHJpbWFyeSBjYXJlIHByb3ZpZGVyIHNob3dzIGEgdGVuZGVuY3kgZm9yIGEKICAgICAgICAgICAgICBoaWdoIGNhcmJvaHlkcmF0ZSBkaWV0IGFuZCBsaXR0bGUgdG8gbm8gZXhlcmNpc2UuIFNoZSB3YXMgcmVjZW50bHkgYWRtaXR0ZWQgdG8gdGhlIGhvc3BpdGFsIGZvciBkaWFiZXRpYwogICAgICAgICAgICAgIG1hbmFnZW1lbnQsIHdvdW5kIGNhcmUsIGFuZCBhc3RobWEgbWFuYWdlbWVudC4gT3ZlciB0aGUgbGFzdCAzIG1vbnRocyBoZXIgd2VpZ2h0IGhhcyBpbmNyZWFzZWQgYnkKICAgICAgICAgICAgICAyMCUuPC9wPg=="
+      }
+     }
+    ],
+    "date": "2013-07-31T00:00:00Z",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+      "display": "Patricia Patty Primary M.D."
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:24006189-3fa2-425e-a2a6-eade8c4896bc"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "afd871a3-d061-4297-a9fd-227e08caae21",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29545-1",
+       "display": "Physical Examination"
+      }
+     ],
+     "text": "Physical Examination"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:14ccacb7-489d-4e06-9425-62255a0c7ace",
+     "display": "Eve Betterhalf"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "S2V5IEZpbmRpbmdzOiAxLiBPYmVzaXR5LiAyLiBTbG93IGhlYWxpbmcgT3BlbiB3b3VuZCBvbiBsZWZ0IGtuZWUuIDMuIEVhcmx5IHNpZ25zIG9mIHBlcmlwaGVyYWwKICAgICAgICAgICAgbmV1cm9wYXRoeS4="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "S2V5IEZpbmRpbmdzOiAxLiBPYmVzaXR5LiAyLiBTbG93IGhlYWxpbmcgT3BlbiB3b3VuZCBvbiBsZWZ0IGtuZWUuIDMuIEVhcmx5IHNpZ25zIG9mIHBlcmlwaGVyYWwKICAgICAgICAgICAgbmV1cm9wYXRoeS4="
+      }
+     }
+    ],
+    "date": "2013-07-31T00:00:00Z",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:d9b16070-2add-4090-8155-1d91ae9700c3",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:66b8bebf-f645-4e75-a8d5-6b67a0631a27",
+      "display": "Patricia Patty Primary M.D."
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:afd871a3-d061-4297-a9fd-227e08caae21"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+  "value": "TT988"
+ }
+}

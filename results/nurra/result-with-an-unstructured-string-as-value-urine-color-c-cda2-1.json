@@ -1,0 +1,257 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "14c96e5c-4e9d-4fd7-a215-7bd16babc9e9",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "result-with-an-unstructured-string-as-value-urine-color-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:57845334-f110-4deb-8ba7-6edc5333a4dc",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:701af1fc-6989-4a85-b1ab-8173387a2832",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "Relevant diagnostic tests and/or laboratory data"
+        }
+       ],
+       "text": "Relevant diagnostic tests and/or laboratory data"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Description</th><th>Value / Unit</th><th>Interpretation</th><th>Reference Range</th></tr></thead><tbody><tr><th>Lab Results For HL7 Example Task Force</th></tr><tr><th>Urine Color at 10-23-2013 9:10a</th></tr><tr id=\"Result1\"><td>Urine Color</td><td>Amber</td><td>Normal</td><td>None provided</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c54001da-5dba-4020-add4-be00716f9591"
+       },
+       {
+        "reference": "urn:uuid:a429cadf-ee04-479f-acd6-a00755d55ec4"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:14c96e5c-4e9d-4fd7-a215-7bd16babc9e9"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "57845334-f110-4deb-8ba7-6edc5333a4dc",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:57845334-f110-4deb-8ba7-6edc5333a4dc"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "504e7ccf-627c-4cf0-b16a-cf08d4ab7a03",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:504e7ccf-627c-4cf0-b16a-cf08d4ab7a03"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "701af1fc-6989-4a85-b1ab-8173387a2832",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:701af1fc-6989-4a85-b1ab-8173387a2832"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "c54001da-5dba-4020-add4-be00716f9591",
+    "identifier": [
+     {
+      "system": "urn:uuid:f1aa44dd-6f39-4f5c-b267-897c3824b563",
+      "value": "urn:uuid:f1aa44dd-6f39-4f5c-b267-897c3824b563"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "24356-8",
+       "display": "Urinalysis complete pnl Ur"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:57845334-f110-4deb-8ba7-6edc5333a4dc",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2013-10-23T09:10:00-05:00",
+    "result": [
+     {
+      "reference": "urn:uuid:a429cadf-ee04-479f-acd6-a00755d55ec4",
+      "display": "Color of Urine"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:c54001da-5dba-4020-add4-be00716f9591"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a429cadf-ee04-479f-acd6-a00755d55ec4",
+    "identifier": [
+     {
+      "system": "urn:uuid:f1aa44dd-6f39-4f5c-b267-897c3824b563",
+      "value": "urn:uuid:f1aa44dd-6f39-4f5c-b267-897c3824b563"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5778-6",
+       "display": "Color of Urine"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:57845334-f110-4deb-8ba7-6edc5333a4dc",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2013-10-23T09:08:23-05:00",
+    "valueString": "Amber",
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Result1\"><td>Urine Color</td><td>Amber</td><td>Normal</td><td>None provided</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:a429cadf-ee04-479f-acd6-a00755d55ec4"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "result-with-an-unstructured-string-as-value-urine-color-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

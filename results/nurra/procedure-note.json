@@ -1,0 +1,1222 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "783a08d3-d400-4b98-8817-a3361463f631",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+     "value": "TT988"
+    },
+    "status": "final",
+    "attester": [
+     {
+      "mode": "legal",
+      "party": {
+       "reference": "urn:uuid:6c77933e-9706-48b0-bb98-d01db2ebbfcd",
+       "display": "Henry Seven"
+      },
+      "time": "2009-02-27T13:00:00-05:00"
+     },
+     {
+      "mode": "professional",
+      "party": {
+       "reference": "urn:uuid:6c77933e-9706-48b0-bb98-d01db2ebbfcd",
+       "display": "Henry Seven"
+      },
+      "time": "2009-02-27T13:00:00-05:00"
+     }
+    ],
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/DataEntererExtension",
+      "valueReference": {
+       "reference": "urn:uuid:fd8e8e92-0247-4080-8a6d-06cb2e557d4e"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "reference": "urn:uuid:6278d5e1-3f05-4eca-a09f-7f271dd9dae2"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "display": "Frank Jones (SPOUSE)"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformationRecipientExtension",
+      "valueReference": {
+       "display": "Henry Seven"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/ParticipantExtension",
+      "valueReference": {
+       "display": "Henry Seven"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
+      "valueReference": {
+       "reference": "urn:uuid:b739532f-a960-4a16-b5af-11e8da21feed"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
+      "valueReference": {
+       "reference": "urn:uuid:f68e9bcb-11a5-4be9-9203-39e5a0bedae8"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/AuthorizationExtension",
+      "valueReference": {
+       "reference": "urn:uuid:37930869-3913-40ef-acda-343b7d46c124"
+      }
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "28570-0",
+       "display": "Procedure note"
+      }
+     ],
+     "text": "Procedure note"
+    },
+    "subject": {
+     "reference": "urn:uuid:9d055c5c-0243-467a-ac9a-06df3e10ec1d",
+     "display": "Isabella Jones"
+    },
+    "date": "2012-09-16T19:11:00-04:00",
+    "author": [
+     {
+      "display": "Henry Seven"
+     }
+    ],
+    "title": "Community Health and Hospitals: Procedure Note",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:9e4786ca-fe31-4f25-aab1-56a723751e91",
+     "display": "Community Health and Hospitals"
+    },
+    "encounter": {
+     "reference": "urn:uuid:80d7f1d5-80ef-4cef-92f2-28fe85a3d6b7"
+    },
+    "section": [
+     {
+      "title": "Assessment",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "51848-0",
+         "display": "Evaluation note"
+        }
+       ],
+       "text": "Evaluation note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>Recurrent GI bleed of unknown etiology; hypotension perhaps secondary to this but as likely secondary to polypharmacy.</li><li>Acute on chronic anemia secondary to #1.</li><li>Azotemia, acute renal failure with volume loss secondary to #1.</li><li>Hyperkalemia secondary to #3 and on ACE and K+ supplement.</li><li>Other chronic diagnoses as noted above, currently stable.</li></ol></div>"
+      }
+     },
+     {
+      "title": "Plan of Treatment",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "18776-5",
+         "display": "Plan of care note"
+        }
+       ],
+       "text": "Plan of care note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Planned Activity</th><th>Planned Date</th></tr></thead><tbody><tr><td>Colonoscopy</td><td>20120512</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:18f0a08d-4cd0-4270-b754-5b15144d4108"
+       }
+      ]
+     },
+     {
+      "title": "Procedure Indications",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59768-2",
+         "display": "PROCEDURE INDICATIONS"
+        }
+       ],
+       "text": "PROCEDURE INDICATIONS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">The procedure is performed for screening in a low risk individual.</div>"
+      }
+     },
+     {
+      "title": "Planned Procedure",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59772-4",
+         "display": "Planned Procedure"
+        }
+       ],
+       "text": "Planned Procedure"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Colonoscopy</div>"
+      }
+     },
+     {
+      "title": "PROCEDURE DESCRIPTION",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "29554-3",
+         "display": "PROCEDURE DESCRIPTION"
+        }
+       ],
+       "text": "PROCEDURE DESCRIPTION"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">The patient was brought to the operating room, placed in the supine position, and general anesthesia was induced. A detailed technical\n            narrative of a laparoscopic appendectomy from initial incision to placement of any dressings follows.</div>"
+      }
+     },
+     {
+      "title": "Preoperative Diagnosis",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10219-4",
+         "display": "SURGICAL OPERATION NOTE PREOPERATIVE DX"
+        }
+       ],
+       "text": "SURGICAL OPERATION NOTE PREOPERATIVE DX"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Appendicitis</div>"
+      }
+     },
+     {
+      "title": "Anesthesia",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59774-0",
+         "display": "PROCEDURE ANESTHESIA"
+        }
+       ],
+       "text": "PROCEDURE ANESTHESIA"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><span id=\"Med4\">Conscious sedation with propofol 200 mg IV</span></div>"
+      }
+     },
+     {
+      "title": "Surgical Drains",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11537-8",
+         "display": "SURGICAL DRAINS"
+        }
+       ],
+       "text": "SURGICAL DRAINS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Penrose drain placed</div>"
+      }
+     },
+     {
+      "title": "Procedure Findings",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59776-5",
+         "display": "PROCEDURE FINDINGS"
+        }
+       ],
+       "text": "PROCEDURE FINDINGS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><span id=\"finding1\">6 mm sessile polyp</span>was found in the ascending colon and removed by snare, no cautery. Bleeding was\n            controlled.<span id=\"finding2\">Moderate diverticulosis</span>and<span id=\"finding3\">hemorrhoids</span>were incidentally\n            noted.A</div>"
+      }
+     },
+     {
+      "title": "Estimated Blood Loss",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59770-8",
+         "display": "PROCEDURE ESTIMATED BLOOD LOSS"
+        }
+       ],
+       "text": "PROCEDURE ESTIMATED BLOOD LOSS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Minimal</div>"
+      }
+     },
+     {
+      "title": "Procedure Implants",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59771-6",
+         "display": "PROCEDURE IMPLANTS"
+        }
+       ],
+       "text": "PROCEDURE IMPLANTS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No implants were placed.</div>"
+      }
+     },
+     {
+      "title": "Specimens Taken",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59773-2",
+         "display": "PROCEDURE SPECIMENS TAKEN"
+        }
+       ],
+       "text": "PROCEDURE SPECIMENS TAKEN"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Ascending colon polyp</div>"
+      }
+     },
+     {
+      "title": "Complications",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "55109-3",
+         "display": "Complications Document"
+        }
+       ],
+       "text": "Complications Document"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Asthmatic symptoms while under general anesthesia.</div>"
+      }
+     },
+     {
+      "title": "Postoperative Diagnosis",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10218-6",
+         "display": "POSTOPERATIVE DIAGNOSIS"
+        }
+       ],
+       "text": "POSTOPERATIVE DIAGNOSIS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Appendicitis with periappendiceal abscess</div>"
+      }
+     },
+     {
+      "title": "Postprocedure Diagnosis",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59769-0",
+         "display": "POSTPROCEDURE DIAGNOSIS"
+        }
+       ],
+       "text": "POSTPROCEDURE DIAGNOSIS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li id=\"ppdx1\">Sigmoid diverticulosis, moderate</li><li id=\"ppdx2\">Internal hemorrhoids</li><li id=\"ppdx3\">Colon polyp, 6mm, ascending colon</li></ol></div>"
+      }
+     },
+     {
+      "title": "Procedure Disposition",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "59775-7",
+         "display": "PROCEDURE DISPOSITION"
+        }
+       ],
+       "text": "PROCEDURE DISPOSITION"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">The patient was taken to the Endoscopy Recovery Unit in stable condition.</div>"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:783a08d3-d400-4b98-8817-a3361463f631"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "9d055c5c-0243-467a-ac9a-06df3e10ec1d",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5.99999.2",
+      "value": "998991",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     },
+     {
+      "system": "http://hl7.org/fhir/sid/us-ssn",
+      "value": "111-00-2330",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "SS",
+         "display": "Social Security Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "use": "usual",
+      "text": "Isabella Jones",
+      "family": "Jones",
+      "given": [
+       "Isabella"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(816)276-6909",
+      "use": "home"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2005-05-01",
+    "address": [
+     {
+      "use": "home",
+      "type": "physical",
+      "line": [
+       "1357 Amber Drive"
+      ],
+      "city": "Beaverton",
+      "state": "OR",
+      "postalCode": "97867",
+      "country": "US"
+     }
+    ],
+    "maritalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+       "code": "M",
+       "display": "Married"
+      }
+     ],
+     "text": "Married"
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GRPRN",
+          "display": "grandparent"
+         }
+        ],
+        "text": "grandparent"
+       },
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GUARD",
+          "display": "Guardian"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Ralph Jones",
+       "family": "Jones",
+       "given": [
+        "Ralph"
+       ]
+      },
+      "telecom": [
+       {
+        "system": "phone",
+        "value": "(816)276-6909",
+        "use": "home"
+       }
+      ],
+      "address": {
+       "use": "home",
+       "type": "physical",
+       "line": [
+        "1357 Amber Drive"
+       ],
+       "city": "Beaverton",
+       "state": "OR",
+       "postalCode": "97867",
+       "country": "US"
+      }
+     }
+    ],
+    "communication": [
+     {
+      "language": {
+       "coding": [
+        {
+         "system": "urn:ietf:bcp:47",
+         "code": "en"
+        }
+       ]
+      },
+      "preferred": true,
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-proficiency",
+        "extension": [
+         {
+          "url": "type",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityMode",
+           "code": "ESP",
+           "display": "Expressed spoken"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "managingOrganization": {
+     "reference": "urn:uuid:8b110901-f820-44ae-ad20-277cb0364cc3",
+     "display": "Community Health and Hospitals"
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+      "extension": [
+       {
+        "url": "detailed",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "1966-1",
+         "display": "Aleut"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "Aleut"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+      "extension": [
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2186-5",
+         "display": "Not Hispanic or Latino"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "Not Hispanic or Latino"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+      "valueAddress": {
+       "type": "physical",
+       "city": "Beaverton",
+       "state": "OR",
+       "postalCode": "97867",
+       "country": "US"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-religion",
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v3-ReligiousAffiliation",
+         "code": "1013",
+         "display": "Christian (non-Catholic, non-specific)"
+        }
+       ],
+       "text": "Christian (non-Catholic, non-specific)"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9d055c5c-0243-467a-ac9a-06df3e10ec1d"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "8b110901-f820-44ae-ad20-277cb0364cc3",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "111122223333"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": " 555-555-5000",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:8b110901-f820-44ae-ad20-277cb0364cc3"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "e71260ac-b4f2-4bdc-8be2-38d2c7fa666d",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e71260ac-b4f2-4bdc-8be2-38d2c7fa666d"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "6278d5e1-3f05-4eca-a09f-7f271dd9dae2",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "KP00017"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6278d5e1-3f05-4eca-a09f-7f271dd9dae2"
+  },
+  {
+   "resource": {
+    "resourceType": "RelatedPerson",
+    "id": "86e5994e-2b41-45eb-989d-1dc027e03766",
+    "patient": {
+     "reference": "urn:uuid:9d055c5c-0243-467a-ac9a-06df3e10ec1d",
+     "display": "Isabella Jones"
+    },
+    "relationship": [
+     {
+      "coding": [
+       {
+        "system": "urn:oid:2.16.840.1.113883.1.11.19563",
+        "code": "SPS",
+        "display": "SPOUSE"
+       }
+      ],
+      "text": "SPOUSE"
+     }
+    ],
+    "name": [
+     {
+      "text": "Frank Jones",
+      "family": "Jones",
+      "given": [
+       "Frank"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:86e5994e-2b41-45eb-989d-1dc027e03766"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "6c77933e-9706-48b0-bb98-d01db2ebbfcd",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "999999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6c77933e-9706-48b0-bb98-d01db2ebbfcd"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "fd8e8e92-0247-4080-8a6d-06cb2e557d4e",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "999999943252"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:fd8e8e92-0247-4080-8a6d-06cb2e557d4e"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "9e4786ca-fe31-4f25-aab1-56a723751e91",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": " 555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "use": "work",
+      "line": [
+       "1002 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:9e4786ca-fe31-4f25-aab1-56a723751e91"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "b739532f-a960-4a16-b5af-11e8da21feed",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "PseudoMD-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr. Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ],
+      "prefix": [
+       "Dr."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1-555-555-5000",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b739532f-a960-4a16-b5af-11e8da21feed"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "f68e9bcb-11a5-4be9-9203-39e5a0bedae8",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "PseudoMD-3"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr. Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ],
+      "prefix": [
+       "Dr."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1-555-555-5000",
+      "use": "home"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f68e9bcb-11a5-4be9-9203-39e5a0bedae8"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "590d5025-f9c6-47aa-82a0-c924b740f4a6",
+    "identifier": [
+     {
+      "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "153475",
+       "display": "Propofol 20 MG/ML Injectable Suspension"
+      }
+     ],
+     "text": "Propofol 20 MG/ML Injectable Suspension"
+    },
+    "subject": {
+     "reference": "urn:uuid:9d055c5c-0243-467a-ac9a-06df3e10ec1d",
+     "display": "Isabella Jones"
+    },
+    "effectivePeriod": {
+     "start": "2012-05-12",
+     "end": "2012-05-12"
+    },
+    "dateAsserted": "2005-03-29T22:44:11-05:00",
+    "dosage": [
+     {
+      "timing": {
+       "repeat": {
+        "period": 1,
+        "periodUnit": "h"
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38276",
+         "display": "Intravenous Route of Administration"
+        }
+       ],
+       "text": "Intravenous Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 20,
+         "unit": "mg/mL",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg/mL"
+        },
+        "rateQuantity": {
+         "value": 2,
+         "unit": "ml/min",
+         "system": "http://unitsofmeasure.org",
+         "code": "ml/min"
+        }
+       }
+      ],
+      "maxDosePerPeriod": {
+       "numerator": {
+        "value": 1
+       },
+       "denominator": {
+        "value": 1
+       }
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><span id=\"Med4\">Conscious sedation with propofol 200 mg IV</span></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:590d5025-f9c6-47aa-82a0-c924b740f4a6"
+  },
+  {
+   "resource": {
+    "resourceType": "ServiceRequest",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-servicerequest"
+     ]
+    },
+    "id": "18f0a08d-4cd0-4270-b754-5b15144d4108",
+    "identifier": [
+     {
+      "system": "urn:uuid:9a6d1bac-17d3-4195-89c4-1121bc809b5a",
+      "value": "urn:uuid:9a6d1bac-17d3-4195-89c4-1121bc809b5a"
+     }
+    ],
+    "status": "draft",
+    "intent": "order",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "103693007",
+        "display": "Diagnostic procedure"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "73761001",
+       "display": "Colonoscopy"
+      }
+     ],
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:9d055c5c-0243-467a-ac9a-06df3e10ec1d",
+     "display": "Isabella Jones"
+    },
+    "authoredOn": "2005-03-29T22:44:11-05:00"
+   },
+   "fullUrl": "urn:uuid:18f0a08d-4cd0-4270-b754-5b15144d4108"
+  },
+  {
+   "resource": {
+    "resourceType": "Location",
+    "id": "43423679-cfd1-4ccd-b787-90ca747027f8",
+    "status": "active",
+    "mode": "instance",
+    "name": "Community Health and Hospitals",
+    "address": {
+     "line": [
+      "1001 Village Avenue"
+     ],
+     "city": "Portland",
+     "state": "OR",
+     "postalCode": "99123",
+     "country": "US"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.540.1.113883.19.2",
+      "value": "2.16.540.1.113883.19.2"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:43423679-cfd1-4ccd-b787-90ca747027f8"
+  },
+  {
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "80d7f1d5-80ef-4cef-92f2-28fe85a3d6b7",
+    "identifier": [
+     {
+      "value": "2.16.840.1.113883.19:9937012"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB",
+     "display": "ambulatory"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "code": "99213",
+        "system": "http://www.ama-assn.org/go/cpt",
+        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+       }
+      ],
+      "text": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+     }
+    ],
+    "period": {
+     "start": "2009-02-27T13:00:00-05:00",
+     "end": "2009-02-27T13:00:00-05:00"
+    },
+    "location": [
+     {
+      "location": {
+       "reference": "urn:uuid:43423679-cfd1-4ccd-b787-90ca747027f8",
+       "display": "Community Health and Hospitals"
+      },
+      "status": "completed"
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:9d055c5c-0243-467a-ac9a-06df3e10ec1d",
+     "display": "Isabella Jones"
+    }
+   },
+   "fullUrl": "urn:uuid:80d7f1d5-80ef-4cef-92f2-28fe85a3d6b7"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "2bbe0a74-8419-409e-a852-e4535483a197",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "51848-0",
+       "display": "Assessment"
+      }
+     ],
+     "text": "Assessment"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:9d055c5c-0243-467a-ac9a-06df3e10ec1d",
+     "display": "Isabella Jones"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "UmVjdXJyZW50IEdJIGJsZWVkIG9mIHVua25vd24gZXRpb2xvZ3k7IGh5cG90ZW5zaW9uIHBlcmhhcHMgc2Vjb25kYXJ5IHRvIHRoaXMgYnV0IGFzIGxpa2VseSBzZWNvbmRhcnkgdG8gcG9seXBoYXJtYWN5LgpBY3V0ZSBvbiBjaHJvbmljIGFuZW1pYSBzZWNvbmRhcnkgdG8gIzEuCkF6b3RlbWlhLCBhY3V0ZSByZW5hbCBmYWlsdXJlIHdpdGggdm9sdW1lIGxvc3Mgc2Vjb25kYXJ5IHRvICMxLgpIeXBlcmthbGVtaWEgc2Vjb25kYXJ5IHRvICMzIGFuZCBvbiBBQ0UgYW5kIEsrIHN1cHBsZW1lbnQuCk90aGVyIGNocm9uaWMgZGlhZ25vc2VzIGFzIG5vdGVkIGFib3ZlLCBjdXJyZW50bHkgc3RhYmxlLg=="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PG9sPjxsaT5SZWN1cnJlbnQgR0kgYmxlZWQgb2YgdW5rbm93biBldGlvbG9neTsgaHlwb3RlbnNpb24gcGVyaGFwcyBzZWNvbmRhcnkgdG8gdGhpcyBidXQgYXMgbGlrZWx5IHNlY29uZGFyeSB0byBwb2x5cGhhcm1hY3kuPC9saT48bGk+QWN1dGUgb24gY2hyb25pYyBhbmVtaWEgc2Vjb25kYXJ5IHRvICMxLjwvbGk+PGxpPkF6b3RlbWlhLCBhY3V0ZSByZW5hbCBmYWlsdXJlIHdpdGggdm9sdW1lIGxvc3Mgc2Vjb25kYXJ5IHRvICMxLjwvbGk+PGxpPkh5cGVya2FsZW1pYSBzZWNvbmRhcnkgdG8gIzMgYW5kIG9uIEFDRSBhbmQgSysgc3VwcGxlbWVudC48L2xpPjxsaT5PdGhlciBjaHJvbmljIGRpYWdub3NlcyBhcyBub3RlZCBhYm92ZSwgY3VycmVudGx5IHN0YWJsZS48L2xpPjwvb2w+"
+      }
+     }
+    ],
+    "date": "2009-02-27T13:00:00-05:00",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:80d7f1d5-80ef-4cef-92f2-28fe85a3d6b7",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:e71260ac-b4f2-4bdc-8be2-38d2c7fa666d",
+      "display": "Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2bbe0a74-8419-409e-a852-e4535483a197"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+  "value": "TT988"
+ }
+}

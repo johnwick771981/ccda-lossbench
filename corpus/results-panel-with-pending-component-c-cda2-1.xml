@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wrapper written by ccda-lossbench. The clinical content below is HL7's example, unchanged:
+     Results/Results panel with pending component/Results panel with pending component(C-CDA2.1).xml -->
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdtc="urn:hl7-org:sdtc" xmlns:voc="urn:hl7-org:v3/voc">
+<realmCode code="US"/><typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+<templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2015-08-01"/><templateId root="2.16.840.1.113883.10.20.22.1.2" extension="2015-08-01"/>
+<id root="2.16.840.1.113883.19.5" extension="results-panel-with-pending-component-c-cda2-1"/><code code="34133-9" codeSystem="2.16.840.1.113883.6.1" displayName="Summarization of Episode Note"/>
+<title>Example</title><effectiveTime value="20240101120000+0000"/><confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25"/><languageCode code="en-US"/>
+<recordTarget><patientRole><id root="2.16.840.1.113883.19.5" extension="patient-1"/><addr nullFlavor="UNK"/><telecom nullFlavor="UNK"/>
+<patient><name><given>Example</given><family>Patient</family></name><administrativeGenderCode code="F" codeSystem="2.16.840.1.113883.5.1"/><birthTime value="19700101"/></patient></patientRole></recordTarget>
+<author><time value="20240101120000+0000"/><assignedAuthor><id root="2.16.840.1.113883.19.5" extension="author-1"/><addr nullFlavor="UNK"/><telecom nullFlavor="UNK"/>
+<assignedPerson><name><given>Example</given><family>Author</family></name></assignedPerson></assignedAuthor></author>
+<custodian><assignedCustodian><representedCustodianOrganization><id root="2.16.840.1.113883.19.5"/><name>Example Clinic</name><telecom nullFlavor="UNK"/><addr nullFlavor="UNK"/></representedCustodianOrganization></assignedCustodian></custodian>
+<component><structuredBody>
+<component>
+<section>
+	<templateId root="2.16.840.1.113883.10.20.22.2.3.1"/>
+	<templateId root="2.16.840.1.113883.10.20.22.2.3.1" extension="2015-08-01"/>
+	<code code="30954-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"
+		displayName="RESULTS"/>
+	<title>RESULTS</title>
+	<text>
+		<table border="1" width="100%">
+			<thead>
+				<tr>
+					<th>Name</th>
+					<th>Actual Result</th>
+					<th>Date</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>CBC with Ordered Manual Differential panel - Blood</td>
+					<td/>
+					<td>8/6/2012</td>
+				</tr>
+				<tr>
+					<td>
+						<content ID="result5">Leukocytes [#/​volume] in Blood by Manual count
+							[LOINC: 804-5]</content>
+					</td>
+					<!-- Representation of the pending test in the narrative section -->
+					<td>Pending</td>
+					<td>8/6/2012</td>
+				</tr>
+			</tbody>
+		</table>
+	</text>
+	<entry typeCode="DRIV">
+		<organizer classCode="BATTERY" moodCode="EVN">
+			<templateId root="2.16.840.1.113883.10.20.22.4.1"/>
+			<templateId root="2.16.840.1.113883.10.20.22.4.1" extension="2015-08-01"/>
+			<id root="7d5a02b0-67a4-11db-bd13-0800200c9a66"/>
+			<code xsi:type="CE" code="57782-5"
+				displayName="CBC with Ordered Manual Differential panel - Blood"
+				codeSystemName="LOINC" codeSystem="2.16.840.1.113883.6.1"/>
+			<!-- Status is active since all components are not complete -->
+			<statusCode code="active"/>
+			<component>
+				<observation classCode="OBS" moodCode="EVN">
+					<templateId root="2.16.840.1.113883.10.20.22.4.2"/>
+					<templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2015-08-01"/>
+					<id root="68762391-bfa5-4dfa-9f6f-d37109a97d19"/>
+					<code xsi:type="CE" code="804-5"
+						displayName="Leukocytes [#/​volume] in Blood by Manual count"
+						codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+					<text>
+						<reference value="#result5"/>
+					</text>
+					<!-- Status of this test is active -->
+					<statusCode code="active"/>
+					<effectiveTime value="20120806"/>
+					<!-- This should represent what the EHR or other system received from the lab -->
+					<!-- The more common scenario is the result is not present -->
+					<!-- The task force created this example becasue it came up during certification testing-->
+					<!-- We do not believe this is a common scenario -->
+                    <value xsi:type="PQ" nullFlavor="NA"/>									
+                </observation>
+			</component>
+		</organizer>
+	</entry>
+</section>
+
+</component>
+</structuredBody></component></ClinicalDocument>

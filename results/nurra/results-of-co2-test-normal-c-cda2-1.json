@@ -1,0 +1,278 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "e6cb6f05-6b86-4245-bcbd-e004adbe1ef7",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "results-of-co2-test-normal-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:628878d1-c8ee-43d0-a7f2-329795f07d41",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:7107dcc6-c67a-4ebf-98cb-e2fcfa2121e7",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Results CO2 Example",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "Relevant diagnostic tests and/or laboratory data"
+        }
+       ],
+       "text": "Relevant diagnostic tests and/or laboratory data"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Result</th><th>Value</th><th>Units</th><th>Range</th><th>Date</th><th>Interpretation</th></tr></thead><tbody><tr id=\"ResultComp1\"><td id=\"ResultComp1Name\">CO2</td><td>27</td><td>mmol/L</td><td>23-29 mmol/L</td><td>8/15/2012</td><td>Normal</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3662fcd8-e804-4178-aa83-0fa0ebc0502f"
+       },
+       {
+        "reference": "urn:uuid:adb3bf67-8892-4607-9766-941c3bf85e26"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e6cb6f05-6b86-4245-bcbd-e004adbe1ef7"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "628878d1-c8ee-43d0-a7f2-329795f07d41",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:628878d1-c8ee-43d0-a7f2-329795f07d41"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "74b958fc-137e-4b61-95d7-40f299aa7cf2",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:74b958fc-137e-4b61-95d7-40f299aa7cf2"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "7107dcc6-c67a-4ebf-98cb-e2fcfa2121e7",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:7107dcc6-c67a-4ebf-98cb-e2fcfa2121e7"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "3662fcd8-e804-4178-aa83-0fa0ebc0502f",
+    "identifier": [
+     {
+      "system": "urn:uuid:8DFF4B72-E8FE-11E4-B48A-460231621F93",
+      "value": "urn:uuid:8DFF4B72-E8FE-11E4-B48A-460231621F93"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2028-9",
+       "display": "Carbon dioxide"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:628878d1-c8ee-43d0-a7f2-329795f07d41",
+     "display": "Example Patient"
+    },
+    "result": [
+     {
+      "reference": "urn:uuid:adb3bf67-8892-4607-9766-941c3bf85e26",
+      "display": "Carbon dioxide"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:3662fcd8-e804-4178-aa83-0fa0ebc0502f"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "adb3bf67-8892-4607-9766-941c3bf85e26",
+    "identifier": [
+     {
+      "system": "urn:uuid:503B5578-E8FF-11E4-B48A-460231621F93",
+      "value": "urn:uuid:503B5578-E8FF-11E4-B48A-460231621F93"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2028-9",
+       "display": "Carbon dioxide"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:628878d1-c8ee-43d0-a7f2-329795f07d41",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2012-08-15T10:05:00-08:00",
+    "valueQuantity": {
+     "value": 27,
+     "unit": "mmol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/L"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 23,
+       "unit": "mmol/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "mmol/L"
+      },
+      "high": {
+       "value": 29,
+       "unit": "mmol/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "mmol/L"
+      },
+      "text": "23-29 mmol/L"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"ResultComp1\"><td id=\"ResultComp1Name\">CO2</td><td>27</td><td>mmol/L</td><td>23-29 mmol/L</td><td>8/15/2012</td><td>Normal</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:adb3bf67-8892-4607-9766-941c3bf85e26"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "results-of-co2-test-normal-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

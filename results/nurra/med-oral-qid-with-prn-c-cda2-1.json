@@ -1,0 +1,296 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "8d8db31c-ac5f-45c2-ab5e-3ec08a791411",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "med-oral-qid-with-prn-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:9d9db239-4f80-4c03-9a74-b0efefd67425",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:1e009cfc-c7d5-48de-b789-524ba71481bf",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "History of Medication Use"
+        }
+       ],
+       "text": "History of Medication Use"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Instructions</th><th>Dosage</th><th>Effective Dates (start - stop)</th><th>Status</th></tr></thead><tbody><tr id=\"Medication_0\"><td><span id=\"MedicationName_0\">Ibuprofen 600mg Oral Tablet</span></td><td><span>take 1 tablet QID PRN</span></td><td><span>600 MG</span></td><td>Dec-18-2013 -</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d45889a2-4132-4f21-9937-5c8966500e23"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:8d8db31c-ac5f-45c2-ab5e-3ec08a791411"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "9d9db239-4f80-4c03-9a74-b0efefd67425",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9d9db239-4f80-4c03-9a74-b0efefd67425"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "7ed5d1f2-f311-4aea-987c-accadc7b97a5",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:7ed5d1f2-f311-4aea-987c-accadc7b97a5"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "1e009cfc-c7d5-48de-b789-524ba71481bf",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:1e009cfc-c7d5-48de-b789-524ba71481bf"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "d45889a2-4132-4f21-9937-5c8966500e23",
+    "identifier": [
+     {
+      "system": "urn:uuid:47d3e719-f688-459d-bcdc-47c6de0767a9",
+      "value": "urn:uuid:47d3e719-f688-459d-bcdc-47c6de0767a9"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "197806",
+       "display": "ibuprofen 600 MG Oral Tablet"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/ndc",
+       "code": "00603402221",
+       "display": "Ibuprofen 600mg Oral Tablet"
+      }
+     ],
+     "text": "ibuprofen 600 MG Oral Tablet"
+    },
+    "subject": {
+     "reference": "urn:uuid:9d9db239-4f80-4c03-9a74-b0efefd67425",
+     "display": "Example Patient"
+    },
+    "authoredOn": "2013-12-18",
+    "requester": {
+     "reference": "urn:uuid:aca9b71e-ed51-4d41-bae3-ceca9d1eb1e2",
+     "display": "Heartly Sixer MD"
+    },
+    "dosageInstruction": [
+     {
+      "timing": {
+       "repeat": {
+        "boundsPeriod": {
+         "start": "2013-12-18"
+        },
+        "period": 6,
+        "periodUnit": "h"
+       }
+      },
+      "asNeededBoolean": true,
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38288",
+         "display": "Oral Route of Administration"
+        }
+       ],
+       "text": "Oral Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1
+        }
+       }
+      ]
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_0\"><td><span id=\"MedicationName_0\">Ibuprofen 600mg Oral Tablet</span></td><td><span>take 1 tablet QID PRN</span></td><td><span>600 MG</span></td><td>Dec-18-2013 -</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:d45889a2-4132-4f21-9937-5c8966500e23"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "aca9b71e-ed51-4d41-bae3-ceca9d1eb1e2",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "66666"
+     }
+    ],
+    "name": [
+     {
+      "text": "Heartly Sixer MD",
+      "family": "Sixer",
+      "given": [
+       "Heartly"
+      ],
+      "suffix": [
+       "MD"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(301)666-6666",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "6666 StreetName St."
+      ],
+      "city": "Silver Spring",
+      "state": "MD",
+      "postalCode": "20901",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:aca9b71e-ed51-4d41-bae3-ceca9d1eb1e2"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "d422efc9-7177-452e-b7bc-a82a09697279",
+    "target": [
+     {
+      "reference": "urn:uuid:d45889a2-4132-4f21-9937-5c8966500e23"
+     }
+    ],
+    "recorded": "2013-12-18",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:aca9b71e-ed51-4d41-bae3-ceca9d1eb1e2",
+       "display": "Heartly Sixer MD"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d422efc9-7177-452e-b7bc-a82a09697279"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "med-oral-qid-with-prn-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

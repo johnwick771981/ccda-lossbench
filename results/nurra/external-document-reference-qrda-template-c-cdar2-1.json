@@ -1,0 +1,287 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "9accf600-b769-41f1-9862-7d986751c656",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "external-document-reference-qrda-template-c-cdar2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:b92c1334-bd18-4885-b007-d360c2cedff2",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:fae50579-0a38-4d12-8a7b-3aefe041dea7",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "Problem List"
+        }
+       ],
+       "text": "Problem List"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Name</th><th>Dates</th><th>Status</th><th>Author</th><th>Author Time</th></tr></thead><tbody><tr id=\"Problem1\"><td id=\"Problem1Value\">Community Acquired Pneumonia</td><td>Onset: February 27 2014</td><td>Active</td><td>Heartly Sixer, MD (NPI: 66666)</td><td>Mar 2, 2014</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c420c5c9-b40c-41d4-9f00-5e7f2691cfbb"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9accf600-b769-41f1-9862-7d986751c656"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "b92c1334-bd18-4885-b007-d360c2cedff2",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b92c1334-bd18-4885-b007-d360c2cedff2"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "7829d6ad-be6d-413f-9ecb-2aee79b34e84",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:7829d6ad-be6d-413f-9ecb-2aee79b34e84"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "fae50579-0a38-4d12-8a7b-3aefe041dea7",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:fae50579-0a38-4d12-8a7b-3aefe041dea7"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c420c5c9-b40c-41d4-9f00-5e7f2691cfbb",
+    "identifier": [
+     {
+      "system": "urn:uuid:35e97377-b63b-4e6a-a53e-9cfb016bea0b",
+      "value": "urn:uuid:35e97377-b63b-4e6a-a53e-9cfb016bea0b"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "385093006",
+       "display": "Community acquired pneumonia"
+      }
+     ],
+     "text": "Community acquired pneumonia"
+    },
+    "subject": {
+     "reference": "urn:uuid:b92c1334-bd18-4885-b007-d360c2cedff2",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "2014-02-27",
+    "recordedDate": "2014-03-02",
+    "recorder": {
+     "reference": "urn:uuid:1127ba1c-a4a7-4e5c-a5ad-273e748c6c5e",
+     "display": "Heartly Sixer MD"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Problem1\"><td id=\"Problem1Value\">Community Acquired Pneumonia</td><td>Onset: February 27 2014</td><td>Active</td><td>Heartly Sixer, MD (NPI: 66666)</td><td>Mar 2, 2014</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:c420c5c9-b40c-41d4-9f00-5e7f2691cfbb"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "1127ba1c-a4a7-4e5c-a5ad-273e748c6c5e",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "66666"
+     }
+    ],
+    "name": [
+     {
+      "text": "Heartly Sixer MD",
+      "family": "Sixer",
+      "given": [
+       "Heartly"
+      ],
+      "suffix": [
+       "MD"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(301)666-6666",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "6666 StreetName St."
+      ],
+      "city": "Silver Spring",
+      "state": "MD",
+      "postalCode": "20901",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:1127ba1c-a4a7-4e5c-a5ad-273e748c6c5e"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "815c1e28-a62e-4000-b8c9-3a1e48bcd5bb",
+    "target": [
+     {
+      "reference": "urn:uuid:c420c5c9-b40c-41d4-9f00-5e7f2691cfbb"
+     }
+    ],
+    "recorded": "2014-03-02",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:1127ba1c-a4a7-4e5c-a5ad-273e748c6c5e",
+       "display": "Heartly Sixer MD"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:815c1e28-a62e-4000-b8c9-3a1e48bcd5bb"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "external-document-reference-qrda-template-c-cdar2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

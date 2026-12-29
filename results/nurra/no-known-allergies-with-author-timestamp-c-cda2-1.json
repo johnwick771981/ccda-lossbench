@@ -1,0 +1,260 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "1061946f-c6e2-4d96-a89e-dcba752b2665",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "no-known-allergies-with-author-timestamp-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:21814eb8-6a95-4d7e-8e9b-43fa9127fa91",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:14e0967b-8a04-4a1b-9f39-e01455381b50",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "ALLERGIES AND ADVERSE REACTIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Known Allergies</div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5e6eeb6a-ff94-40fc-a5e4-c4fec0d025ed"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:1061946f-c6e2-4d96-a89e-dcba752b2665"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "21814eb8-6a95-4d7e-8e9b-43fa9127fa91",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:21814eb8-6a95-4d7e-8e9b-43fa9127fa91"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "6c79a98b-fb8b-47c7-807a-ffdd617aa676",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6c79a98b-fb8b-47c7-807a-ffdd617aa676"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "14e0967b-8a04-4a1b-9f39-e01455381b50",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:14e0967b-8a04-4a1b-9f39-e01455381b50"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "5e6eeb6a-ff94-40fc-a5e4-c4fec0d025ed",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "716186003",
+       "display": "No known allergy"
+      }
+     ]
+    },
+    "patient": {
+     "reference": "urn:uuid:21814eb8-6a95-4d7e-8e9b-43fa9127fa91",
+     "display": "Example Patient"
+    },
+    "recordedDate": "2010-01-03",
+    "recorder": {
+     "reference": "urn:uuid:3b889466-5cf6-4648-9dcb-dfbf3e6fee0b",
+     "display": "Henry Seven"
+    }
+   },
+   "fullUrl": "urn:uuid:5e6eeb6a-ff94-40fc-a5e4-c4fec0d025ed"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "3b889466-5cf6-4648-9dcb-dfbf3e6fee0b",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:3b889466-5cf6-4648-9dcb-dfbf3e6fee0b"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "8ad51026-18f7-4952-b815-c1c2d9974da4",
+    "target": [
+     {
+      "reference": "urn:uuid:5e6eeb6a-ff94-40fc-a5e4-c4fec0d025ed"
+     }
+    ],
+    "recorded": "2010-01-03",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:3b889466-5cf6-4648-9dcb-dfbf3e6fee0b",
+       "display": "Henry Seven"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:8ad51026-18f7-4952-b815-c1c2d9974da4"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "no-known-allergies-with-author-timestamp-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

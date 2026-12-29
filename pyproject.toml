@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccda-lossbench"
+version = "0.1.0"
+description = "Find the clinical facts that go missing when C-CDA is converted to FHIR"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anirudh Singh Chouhan" }]
+
+[project.scripts]
+lossbench = "lossbench.cli:main"
+
+[tool.setuptools]
+packages = ["lossbench"]

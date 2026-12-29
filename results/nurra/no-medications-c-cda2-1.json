@@ -1,0 +1,267 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "8f7c4bb8-338e-402d-b709-615d5ef2aaf2",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "no-medications-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:6b5b220f-46d0-459d-8e2a-0062b301411c",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:20963264-3b0f-4d1d-9121-5a00e0258eb5",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "HISTORY OF MEDICATION USE"
+        }
+       ],
+       "text": "HISTORY OF MEDICATION USE"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Medications</div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a1ac2da4-9139-4cb0-97cc-f91cb1139737"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:8f7c4bb8-338e-402d-b709-615d5ef2aaf2"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "6b5b220f-46d0-459d-8e2a-0062b301411c",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6b5b220f-46d0-459d-8e2a-0062b301411c"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "784afa69-0a22-41d8-8cc1-7394ccf834ac",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:784afa69-0a22-41d8-8cc1-7394ccf834ac"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "20963264-3b0f-4d1d-9121-5a00e0258eb5",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:20963264-3b0f-4d1d-9121-5a00e0258eb5"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "a1ac2da4-9139-4cb0-97cc-f91cb1139737",
+    "identifier": [
+     {
+      "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "doNotPerform": true,
+    "medicationCodeableConcept": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ],
+     "text": "Medication information not provided"
+    },
+    "subject": {
+     "reference": "urn:uuid:6b5b220f-46d0-459d-8e2a-0062b301411c",
+     "display": "Example Patient"
+    },
+    "authoredOn": "2013-06-07T16:05:06-05:00",
+    "requester": {
+     "reference": "urn:uuid:e48684d6-a366-4462-a718-721cc76a108b",
+     "display": "Heartly Sixer MD"
+    },
+    "dosageInstruction": [
+     {
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:a1ac2da4-9139-4cb0-97cc-f91cb1139737"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "e48684d6-a366-4462-a718-721cc76a108b",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "66666"
+     }
+    ],
+    "name": [
+     {
+      "text": "Heartly Sixer MD",
+      "family": "Sixer",
+      "given": [
+       "Heartly"
+      ],
+      "suffix": [
+       "MD"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(301)666-6666",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "6666 StreetName St."
+      ],
+      "city": "Silver Spring",
+      "state": "MD",
+      "postalCode": "20901",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e48684d6-a366-4462-a718-721cc76a108b"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "bd92d742-7e40-4376-98fc-edb5690faefe",
+    "target": [
+     {
+      "reference": "urn:uuid:a1ac2da4-9139-4cb0-97cc-f91cb1139737"
+     }
+    ],
+    "recorded": "2013-06-07T16:05:06-05:00",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:e48684d6-a366-4462-a718-721cc76a108b",
+       "display": "Heartly Sixer MD"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:bd92d742-7e40-4376-98fc-edb5690faefe"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "no-medications-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

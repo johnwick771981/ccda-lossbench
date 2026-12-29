@@ -1,0 +1,3023 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "eafdcd82-8534-4705-a518-eddb5e577bbc",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+     "value": "TT988"
+    },
+    "status": "final",
+    "attester": [
+     {
+      "mode": "legal",
+      "party": {
+       "reference": "urn:uuid:831183a4-dae0-4bca-97d1-33d1bdee5b2b",
+       "display": "Henry Seven"
+      },
+      "time": "2009-02-27T13:00:00-05:00"
+     },
+     {
+      "mode": "professional",
+      "party": {
+       "reference": "urn:uuid:831183a4-dae0-4bca-97d1-33d1bdee5b2b",
+       "display": "Henry Seven"
+      },
+      "time": "2009-02-27T13:00:00-05:00"
+     }
+    ],
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/DataEntererExtension",
+      "valueReference": {
+       "reference": "urn:uuid:850991e8-7d26-48b6-b5d9-542e60637ab2"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "reference": "urn:uuid:ae7360ec-8b3d-427c-888b-573820cc18b3"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "display": "Frank Jones (SPOUSE)"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformationRecipientExtension",
+      "valueReference": {
+       "display": "Henry Seven"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/ParticipantExtension",
+      "valueReference": {
+       "display": "Martha Jones"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/OrderExtension",
+      "valueReference": {
+       "reference": "urn:uuid:9bd03c72-6c45-4b4f-bebd-3e62bfe6873e"
+      }
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34117-2",
+       "display": "History and physical note"
+      }
+     ],
+     "text": "History and physical note"
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "date": "2012-09-16T19:05:00-04:00",
+    "author": [
+     {
+      "display": "Henry Seven"
+     }
+    ],
+    "title": "Community Health and Hospitals: History & Physical",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:07e7c2ca-7339-4853-8ac4-1bfea37af1ad",
+     "display": "Community Health and Hospitals"
+    },
+    "encounter": {
+     "reference": "urn:uuid:934f1e88-2bc8-4b02-a3a3-d8e4fdbce1ec"
+    },
+    "section": [
+     {
+      "title": "ALLERGIES, ADVERSE REACTIONS, ALERTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Substance</th><th>Reaction</th><th>Severity</th><th>Status</th></tr></thead><tbody><tr><td>ALLERGENIC EXTRACT, PENICILLIN</td><td><span id=\"reaction1\">Nausea</span></td><td><span id=\"severity1\">Moderate to severe</span></td><td>Inactive</td></tr><tr><td>Codeine</td><td><span id=\"reaction2\">Wheezing</span></td><td><span id=\"severity2\">Moderate</span></td><td>Active</td></tr><tr><td>Aspirin</td><td><span id=\"reaction3\">Hives</span></td><td><span id=\"severity3\">Mild to moderate</span></td><td>Active</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "ASSESSMENT",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "51848-0",
+         "display": "Evaluation note"
+        }
+       ],
+       "text": "Evaluation note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>Recurrent GI bleed of unknown etiology; hypotension perhaps secondary to\n                        this but as likely secondary to polypharmacy.</li><li>Acute on chronic anemia secondary to #1.</li><li>Azotemia, acute renal failure with volume loss secondary to #1.</li><li>Hyperkalemia secondary to #3 and on ACE and K+ supplement.</li><li>Other chronic diagnoses as noted above, currently stable.</li></ol></div>"
+      }
+     },
+     {
+      "title": "REASON FOR VISIT/CHIEF COMPLAINT",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46239-0",
+         "display": "REASON FOR VISIT + CHIEF COMPLAINT"
+        }
+       ],
+       "text": "REASON FOR VISIT + CHIEF COMPLAINT"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Dark stools.</p></div>"
+      }
+     },
+     {
+      "title": "FAMILY HISTORY",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Father (deceased)</p><table><thead><tr><th>Diagnosis</th><th>Age At Onset</th></tr></thead><tbody><tr><td>Myocardial Infarction (cause of death)</td><td>57</td></tr><tr><td>Diabetes</td><td>40</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "GENERAL STATUS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10210-3",
+         "display": "Physical findings of General status Narrative"
+        }
+       ],
+       "text": "Physical findings of General status Narrative"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Alert and in good spirits, no acute distress.</p></div>"
+      }
+     },
+     {
+      "title": "PAST MEDICAL HISTORY",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11348-0",
+         "display": "HISTORY OF PAST ILLNESS"
+        }
+       ],
+       "text": "HISTORY OF PAST ILLNESS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>See History of Present Illness.</p></div>"
+      }
+     },
+     {
+      "title": "HISTORY OF PRESENT ILLNESS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10164-2",
+         "display": "HISTORY OF PRESENT ILLNESS"
+        }
+       ],
+       "text": "HISTORY OF PRESENT ILLNESS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>This patient was only recently discharged for a recurrent GI bleed as\n                     described below.</p><p>He presented to the ER today c/o a dark stool yesterday but a normal\n                     brown stool today. On exam he was hypotensive in the 80?s resolved after ....\n                     .... ....</p><p>Lab at discharge: Glucose 112, BUN 16, creatinine 1.1, electrolytes\n                     normal. H. pylori antibody pending. Admission hematocrit 16%, discharge\n                     hematocrit 29%. WBC 7300, platelet count 256,000. Urinalysis normal. Urine\n                     culture: No growth. INR 1.1, PTT 40.</p><p>He was transfused with 6 units of packed red blood cells with .... ....\n                     ....</p><p>GI evaluation 12 September: Colonoscopy showed single red clot in ....\n                     .... ....</p></div>"
+      }
+     },
+     {
+      "title": "IMMUNIZATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6",
+         "display": "History of immunizations"
+        }
+       ],
+       "text": "History of immunizations"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Vaccine</th><th>Date</th><th>Status</th></tr></thead><tbody><tr><td><span id=\"immun1\"></span>Influenza virus vaccine, IM</td><td>Nov 1999</td><td>Completed</td></tr><tr><td><span id=\"immun2\"></span>Influenza virus vaccine, IM</td><td>Dec 1998</td><td>Completed</td></tr><tr><td><span id=\"immun3\"></span>Pneumococcal polysaccharide vaccine, IM</td><td>Dec 1998</td><td>Completed</td></tr><tr><td><span id=\"immun4\"></span>Tetanus and diphtheria toxoids, IM</td><td>1997</td><td>Refused</td></tr></tbody></table><span id=\"immunSect\"></span></div>"
+      }
+     },
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "HISTORY OF MEDICATION USE"
+        }
+       ],
+       "text": "HISTORY OF MEDICATION USE"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Directions</th><th>Start Date</th><th>Status</th><th>Indications</th><th>Fill Instructions</th></tr></thead><tbody><tr><td><span id=\"MedSec_1\">Proventil 0.09 MG/ACTUAT inhalant\n                                 solution</span></td><td>0.09 MG/ACTUAT inhalant solution, 2 puffs QID PRN wheezing</td><td>20070103</td><td>Active</td><td>Pneumonia (233604007 SNOMED CT)</td><td>Generic Substitition Allowed</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:55fc5a0f-a920-484d-b5a2-b47bba8d6499"
+       }
+      ]
+     },
+     {
+      "title": "PHYSICAL EXAMINATION",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "29545-1",
+         "display": "PHYSICAL FINDINGS"
+        }
+       ],
+       "text": "PHYSICAL FINDINGS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>HEENT: All normal to examination.</li><li>Heart: RRR, no murmur.</li><li>THORAX &amp; LUNGS: Clear without rhonchi or wheeze.</li><li>ABDOMEN: No distension, tenderness, or guarding, obese, pos bowel\n                        sounds.</li><li>BACK: Normal to inspection and palpation, without tenderness; no\n                        presacral edema.</li><li>EXTREMITIES: Doughy edema bilaterally, chronic stasis changes, no\n                        asymmetrical swelling.</li></ol></div>"
+      }
+     },
+     {
+      "title": "PLAN OF CARE",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "18776-5",
+         "display": "Plan of care note"
+        }
+       ],
+       "text": "Plan of care note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Planned Activity</th><th>Planned Date</th></tr></thead><tbody><tr><td>Colonoscopy</td><td>20120512</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5bd66c64-10b1-4250-8864-cbf924a81888"
+       },
+       {
+        "reference": "urn:uuid:cf1db145-3975-456a-b98c-126d7feb62cb"
+       }
+      ]
+     },
+     {
+      "title": "PROBLEMS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "PROBLEM LIST"
+        }
+       ],
+       "text": "PROBLEM LIST"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li><span id=\"problem1\">Pneumonia : Status - Resolved</span></li><li><span id=\"problem2\">Asthma : Status - Active</span></li></ol><span id=\"problems\"></span></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:13047866-1e04-4b02-9adf-8ccd6fae6760"
+       },
+       {
+        "reference": "urn:uuid:4fe92bd5-89c9-4d35-9104-ba8bc27360c6"
+       }
+      ]
+     },
+     {
+      "title": "PROCEDURES",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4",
+         "display": "HISTORY OF PROCEDURES"
+        }
+       ],
+       "text": "HISTORY OF PROCEDURES"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Procedure</th><th>Date</th></tr></thead><tbody><tr><td><span id=\"Proc1\">Colonic polypectomy</span></td><td>1998</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "RESULTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "RESULTS"
+        }
+       ],
+       "text": "RESULTS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tbody><tr><td>LABORATORY INFORMATION</td></tr><tr><td>Chemistries and drug levels</td></tr><tr><td><span id=\"result1\">HGB (M 13-18 g/dl; F 12-16 g/dl)</span></td><td>13.2</td></tr><tr><td><span id=\"result2\">WBC (4.3-10.8 10+3/ul)</span></td><td>6.7</td></tr><tr><td><span id=\"result3\">PLT (135-145 meq/l)</span></td><td>123 (L)</td></tr><tr><td>Liver Functions and Other Laboratory Values</td></tr><tr><td>ALT (SGPT)</td><td>31.0</td></tr><tr><td>AST (SGOT)</td><td>18.0</td></tr><tr><td>GGT</td><td>28.0 Alk</td></tr><tr><td>Phos</td><td>86.0</td></tr><tr><td>Total Bili</td><td>0.1</td></tr><tr><td>Albumin</td><td>3.2</td></tr><tr><td>Blood Count</td></tr><tr><td>White Count</td><td>7.7</td></tr><tr><td>Platelets</td><td>187.0</td></tr><tr><td>Hematocrit</td><td>23.7</td></tr><tr><td>Hemoglobin</td><td>8.1</td></tr><tr><td>ELECTROCARDIOGRAM (EKG) INFORMATION</td></tr><tr><td>EKG</td><td>Sinus rhythm without acute changes</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c7b7997f-e4b3-4f0b-b416-c4e33f48daed"
+       },
+       {
+        "reference": "urn:uuid:0cd24834-0496-493e-9230-44b0d573d14d"
+       },
+       {
+        "reference": "urn:uuid:c191c965-6b7e-47a0-a8ac-12372235903c"
+       },
+       {
+        "reference": "urn:uuid:fca8a98a-7c3a-4544-9f37-c4e0f3e2a03f"
+       }
+      ]
+     },
+     {
+      "title": "REVIEW OF SYSTEMS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10187-3",
+         "display": "REVIEW OF SYSTEMS"
+        }
+       ],
+       "text": "REVIEW OF SYSTEMS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Patient denies recent history of fever or malaise. Positive for\n                     weakness and shortness of breath. One episode of melena. No recent headaches.\n                     Positive for osteoarthritis in hips, knees and hands.</p></div>"
+      }
+     },
+     {
+      "title": "SOCIAL HISTORY",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "29762-2",
+         "display": "Social History"
+        }
+       ],
+       "text": "Social History"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Social History Element</th><th>Description</th><th>Effective Dates</th></tr></thead><tbody><tr><td><span id=\"soc1\"></span>Tobacco smoking status</td><td>Former smoke</td><td>20050501 to 200902271300-0500</td></tr><tr><td><span id=\"soc2\"></span>History of industrial exposure</td><td>5 years of working with asbestos</td><td>20050501-20100431</td></tr><tr><td><span id=\"soc3\"></span>Alcoholic drinks per day</td><td>0</td><td>20050501 -</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:73c07329-1553-4989-be87-5470ef05d609"
+       },
+       {
+        "reference": "urn:uuid:76261514-017c-4a14-b511-c1f0062cea10"
+       },
+       {
+        "reference": "urn:uuid:23c4e485-9fed-4cbe-9e5e-e9c118003465"
+       }
+      ]
+     },
+     {
+      "title": "VITAL SIGNS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3",
+         "display": "Vital signs"
+        }
+       ],
+       "text": "Vital signs"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Date / Time:</th><th>Nov 14, 1999</th><th>April 7, 2000</th></tr></thead><tbody><tr><th>Height</th><td><span id=\"vit1\">177 cm</span></td><td><span id=\"vit2\">177 cm</span></td></tr><tr><th>Weight</th><td><span id=\"vit3\">86 kg</span></td><td><span id=\"vit4\">88 kg</span></td></tr><tr><th>Blood Pressure</th><td><span id=\"vit5\">132/86 mmHg</span></td><td><span id=\"vit6\">145/88 mmHg</span></td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2f3e3856-2666-497d-a796-063227e32d0e"
+       },
+       {
+        "reference": "urn:uuid:4a3691e5-fd4d-4bad-9fec-3104287e4a41"
+       },
+       {
+        "reference": "urn:uuid:d9618fe7-c5ab-427b-a46f-902aa537d566"
+       },
+       {
+        "reference": "urn:uuid:e9b3238f-233f-49d7-a4bb-558162439db7"
+       },
+       {
+        "reference": "urn:uuid:aa897f64-f498-4c50-a0cb-b4802a6ebf75"
+       },
+       {
+        "reference": "urn:uuid:5b216714-1bc7-429e-8b5a-9cb6ac1df506"
+       },
+       {
+        "reference": "urn:uuid:3b96c6af-502c-487c-8496-fb8371e30efe"
+       },
+       {
+        "reference": "urn:uuid:6bb78863-f167-4a3e-8f6e-99c319a8e133"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:eafdcd82-8534-4705-a518-eddb5e577bbc"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5.99999.2",
+      "value": "998991",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     },
+     {
+      "system": "http://hl7.org/fhir/sid/us-ssn",
+      "value": "111-00-2330",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "SS",
+         "display": "Social Security Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "use": "usual",
+      "text": "Isabella Isa Jones",
+      "family": "Jones",
+      "given": [
+       "Isabella",
+       "Isa"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(816)276-6909",
+      "use": "home"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2005-05-01",
+    "address": [
+     {
+      "use": "home",
+      "type": "physical",
+      "line": [
+       "1357 Amber Drive"
+      ],
+      "city": "Beaverton",
+      "state": "OR",
+      "postalCode": "97867",
+      "country": "US"
+     }
+    ],
+    "maritalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+       "code": "M",
+       "display": "Married"
+      }
+     ],
+     "text": "Married"
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GRPRN",
+          "display": "grandparent"
+         }
+        ],
+        "text": "grandparent"
+       },
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GUARD",
+          "display": "Guardian"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Ralph Jones",
+       "family": "Jones",
+       "given": [
+        "Ralph"
+       ]
+      },
+      "telecom": [
+       {
+        "system": "phone",
+        "value": "(816)276-6909",
+        "use": "home"
+       }
+      ],
+      "address": {
+       "use": "home",
+       "type": "physical",
+       "line": [
+        "1357 Amber Drive"
+       ],
+       "city": "Beaverton",
+       "state": "OR",
+       "postalCode": "97867",
+       "country": "US"
+      }
+     }
+    ],
+    "communication": [
+     {
+      "language": {
+       "coding": [
+        {
+         "system": "urn:ietf:bcp:47",
+         "code": "en"
+        }
+       ]
+      },
+      "preferred": true,
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-proficiency",
+        "extension": [
+         {
+          "url": "type",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityMode",
+           "code": "ESP",
+           "display": "Expressed spoken"
+          }
+         },
+         {
+          "url": "level",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityProficiency",
+           "code": "G",
+           "display": "Good"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "managingOrganization": {
+     "reference": "urn:uuid:42adbab1-99bf-4e58-a3cc-d72acca1c8ad",
+     "display": "Community Health and Hospitals"
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+      "extension": [
+       {
+        "url": "detailed",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "1966-1",
+         "display": "Aleut"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "Aleut"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+      "extension": [
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2186-5",
+         "display": "Not Hispanic or Latino"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "Not Hispanic or Latino"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+      "valueAddress": {
+       "type": "physical",
+       "city": "Beaverton",
+       "state": "OR",
+       "postalCode": "97867",
+       "country": "US"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-religion",
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v3-ReligiousAffiliation",
+         "code": "1013",
+         "display": "Christian (non-Catholic, non-specific)"
+        }
+       ],
+       "text": "Christian (non-Catholic, non-specific)"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "42adbab1-99bf-4e58-a3cc-d72acca1c8ad",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5.9999.1393",
+      "value": "2.16.840.1.113883.19.5.9999.1393"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": " 555-555-5000",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:42adbab1-99bf-4e58-a3cc-d72acca1c8ad"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "06204805-6856-4d51-b00c-85f124560e2e",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:06204805-6856-4d51-b00c-85f124560e2e"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "ae7360ec-8b3d-427c-888b-573820cc18b3",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "KP00017"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ae7360ec-8b3d-427c-888b-573820cc18b3"
+  },
+  {
+   "resource": {
+    "resourceType": "RelatedPerson",
+    "id": "fa39e2bf-b139-4ba2-a4f5-779279932ad0",
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "relationship": [
+     {
+      "coding": [
+       {
+        "system": "urn:oid:2.16.840.1.113883.1.11.19563",
+        "code": "SPS",
+        "display": "SPOUSE"
+       }
+      ],
+      "text": "SPOUSE"
+     }
+    ],
+    "name": [
+     {
+      "text": "Frank Jones",
+      "family": "Jones",
+      "given": [
+       "Frank"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:fa39e2bf-b139-4ba2-a4f5-779279932ad0"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "831183a4-dae0-4bca-97d1-33d1bdee5b2b",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "999999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:831183a4-dae0-4bca-97d1-33d1bdee5b2b"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "850991e8-7d26-48b6-b5d9-542e60637ab2",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "999999943252"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1001 Village Avenue"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:850991e8-7d26-48b6-b5d9-542e60637ab2"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "07e7c2ca-7339-4853-8ac4-1bfea37af1ad",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": " 555-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "use": "work",
+      "line": [
+       "1002 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:07e7c2ca-7339-4853-8ac4-1bfea37af1ad"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "13047866-1e04-4b02-9adf-8ccd6fae6760",
+    "identifier": [
+     {
+      "system": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66",
+      "value": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive",
+       "display": "Inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "233604007",
+       "display": "Pneumonia"
+      }
+     ],
+     "text": "Pneumonia"
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "onsetAge": {
+     "value": 57,
+     "unit": "year",
+     "system": "http://unitsofmeasure.org",
+     "code": "a"
+    }
+   },
+   "fullUrl": "urn:uuid:13047866-1e04-4b02-9adf-8ccd6fae6760"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4fe92bd5-89c9-4d35-9104-ba8bc27360c6",
+    "identifier": [
+     {
+      "system": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66",
+      "value": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive",
+       "display": "Inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "195967001",
+       "display": "Asthma"
+      }
+     ],
+     "text": "Asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "onsetAge": {
+     "value": 57,
+     "unit": "year",
+     "system": "http://unitsofmeasure.org",
+     "code": "a"
+    }
+   },
+   "fullUrl": "urn:uuid:4fe92bd5-89c9-4d35-9104-ba8bc27360c6"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "0500b6d3-beb4-4d55-ba89-b9cab7dfa10b",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "medication"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "314422",
+       "display": "ALLERGENIC EXTRACT, PENICILLIN"
+      }
+     ],
+     "text": "ALLERGENIC EXTRACT, PENICILLIN"
+    },
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "onsetDateTime": "2007-05-01",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "73879007",
+          "display": "Nausea"
+         }
+        ],
+        "text": "Nausea"
+       }
+      ],
+      "onset": "2007-05-01"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:0500b6d3-beb4-4d55-ba89-b9cab7dfa10b"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "acd051e7-a4d1-4823-9b79-383b8c9117dc",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "medication"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2670",
+       "display": "codeine"
+      }
+     ],
+     "text": "codeine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "onsetDateTime": "2006-05-01",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "56018004",
+          "display": "Wheezing"
+         }
+        ],
+        "text": "Wheezing"
+       }
+      ],
+      "onset": "2006-05-01",
+      "severity": "moderate"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:acd051e7-a4d1-4823-9b79-383b8c9117dc"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "6686c59e-2c20-4388-9cf1-1fc5029f2da1",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "medication"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1191",
+       "display": "aspirin"
+      }
+     ],
+     "text": "aspirin"
+    },
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "onsetDateTime": "2008-05-01",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "247472004",
+          "display": "Wheal"
+         }
+        ],
+        "text": "Wheal"
+       }
+      ],
+      "onset": "2008-05-01"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6686c59e-2c20-4388-9cf1-1fc5029f2da1"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "55fc5a0f-a920-484d-b5a2-b47bba8d6499",
+    "identifier": [
+     {
+      "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "573621",
+       "display": "albuterol 0.09 MG/ACTUAT [Proventil]"
+      },
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "573621",
+       "display": "albuterol 0.09 MG/ACTUAT [Proventil]"
+      }
+     ],
+     "text": "albuterol 0.09 MG/ACTUAT [Proventil]"
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectivePeriod": {
+     "start": "2007-01-03",
+     "end": "2012-05-15"
+    },
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "233604007",
+        "display": "Pneumonia"
+       }
+      ],
+      "text": "Pneumonia"
+     }
+    ],
+    "dosage": [
+     {
+      "timing": {
+       "repeat": {
+        "period": 6,
+        "periodUnit": "h"
+       }
+      },
+      "asNeededCodeableConcept": {
+       "coding": [
+        {
+         "system": "http://snomed.info/sct",
+         "code": "56018004",
+         "display": "Wheezing"
+        }
+       ],
+       "text": "Wheezing"
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38216",
+         "display": "Inhalation Route of Administration"
+        }
+       ],
+       "text": "Inhalation Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1,
+         "unit": "mg/actuat",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg/actuat"
+        },
+        "rateQuantity": {
+         "value": 90,
+         "unit": "ml/min",
+         "system": "http://unitsofmeasure.org",
+         "code": "ml/min"
+        }
+       }
+      ],
+      "maxDosePerPeriod": {
+       "numerator": {
+        "value": 1
+       },
+       "denominator": {
+        "value": 1
+       }
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:55fc5a0f-a920-484d-b5a2-b47bba8d6499"
+  },
+  {
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "eb44544a-4de3-4ae0-9fea-f6422a6ef918",
+    "identifier": [
+     {
+      "system": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92",
+      "value": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92"
+     }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88",
+       "display": "influenza virus vaccine, unspecified formulation"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "111",
+       "display": "influenza virus vaccine, live, attenuated, for intranasal use"
+      }
+     ],
+     "text": "Influenza virus vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "occurrenceString": "unknown",
+    "doseQuantity": {
+     "value": 50,
+     "unit": "mcg"
+    },
+    "lotNumber": "1",
+    "manufacturer": {
+     "display": "Health LS - Immuno Inc."
+    },
+    "route": {
+     "coding": [
+      {
+       "system": "http://ncimeta.nci.nih.gov",
+       "code": "C28161",
+       "display": "Intramuscular Route of Administration"
+      }
+     ],
+     "text": "Intramuscular Route of Administration"
+    }
+   },
+   "fullUrl": "urn:uuid:eb44544a-4de3-4ae0-9fea-f6422a6ef918"
+  },
+  {
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2b858034-2408-4e3b-b233-9a269957772e",
+    "identifier": [
+     {
+      "system": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92",
+      "value": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92"
+     }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88",
+       "display": "influenza virus vaccine, unspecified formulation"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "111",
+       "display": "influenza virus vaccine, live, attenuated, for intranasal use"
+      }
+     ],
+     "text": "Influenza virus vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "occurrenceString": "unknown",
+    "doseQuantity": {
+     "value": 50,
+     "unit": "mcg"
+    },
+    "lotNumber": "134",
+    "manufacturer": {
+     "display": "Health LS - Immuno Inc."
+    },
+    "route": {
+     "coding": [
+      {
+       "system": "http://ncimeta.nci.nih.gov",
+       "code": "C28161",
+       "display": "Intramuscular Route of Administration"
+      }
+     ],
+     "text": "Intramuscular Route of Administration"
+    }
+   },
+   "fullUrl": "urn:uuid:2b858034-2408-4e3b-b233-9a269957772e"
+  },
+  {
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "55a977de-7922-452e-ad30-b094d7e869de",
+    "identifier": [
+     {
+      "system": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92",
+      "value": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92"
+     }
+    ],
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "33",
+       "display": "pneumococcal polysaccharide vaccine, 23 valent"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "109",
+       "display": "pneumococcal vaccine, unspecified formulation"
+      }
+     ],
+     "text": "Influenza virus vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "occurrenceString": "unknown",
+    "doseQuantity": {
+     "value": 50,
+     "unit": "mcg"
+    },
+    "lotNumber": "136",
+    "manufacturer": {
+     "display": "Health LS - Immuno Inc."
+    },
+    "route": {
+     "coding": [
+      {
+       "system": "http://ncimeta.nci.nih.gov",
+       "code": "C28161",
+       "display": "Intramuscular Route of Administration"
+      }
+     ],
+     "text": "Intramuscular Route of Administration"
+    }
+   },
+   "fullUrl": "urn:uuid:55a977de-7922-452e-ad30-b094d7e869de"
+  },
+  {
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "bd0f208b-f434-417f-92f2-136a381b1164",
+    "identifier": [
+     {
+      "system": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92",
+      "value": "urn:uuid:e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92"
+     }
+    ],
+    "status": "not-done",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "103",
+       "display": "meningococcal C conjugate vaccine"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "09",
+       "display": "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use"
+      }
+     ],
+     "text": "Tetanus and diphtheria toxoids - preservative\n                                    free"
+    },
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "occurrenceString": "unknown",
+    "doseQuantity": {
+     "value": 50,
+     "unit": "mcg"
+    },
+    "lotNumber": "137",
+    "manufacturer": {
+     "display": "Health LS - Immuno Inc."
+    },
+    "route": {
+     "coding": [
+      {
+       "system": "http://ncimeta.nci.nih.gov",
+       "code": "C28161",
+       "display": "Intramuscular Route of Administration"
+      }
+     ],
+     "text": "Intramuscular Route of Administration"
+    },
+    "statusReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "PATOBJ",
+       "display": "patient objection"
+      }
+     ],
+     "text": "patient objection"
+    }
+   },
+   "fullUrl": "urn:uuid:bd0f208b-f434-417f-92f2-136a381b1164"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2f3e3856-2666-497d-a796-063227e32d0e",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88320-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88320-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85353-1",
+       "display": "Vital signs, weight, height, head circumference, oxygen saturation and BMI panel"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "1999-11-14",
+    "hasMember": [
+     {
+      "reference": "urn:uuid:4a3691e5-fd4d-4bad-9fec-3104287e4a41"
+     },
+     {
+      "reference": "urn:uuid:d9618fe7-c5ab-427b-a46f-902aa537d566"
+     },
+     {
+      "reference": "urn:uuid:e9b3238f-233f-49d7-a4bb-558162439db7"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2f3e3856-2666-497d-a796-063227e32d0e"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4a3691e5-fd4d-4bad-9fec-3104287e4a41",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8302-2",
+       "display": "Body height"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "1999-11-14",
+    "valueQuantity": {
+     "value": 177,
+     "unit": "cm",
+     "system": "http://unitsofmeasure.org",
+     "code": "cm"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:4a3691e5-fd4d-4bad-9fec-3104287e4a41"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d9618fe7-c5ab-427b-a46f-902aa537d566",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3141-9",
+       "display": "Patient Body Weight - Measured"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "1999-11-14",
+    "valueQuantity": {
+     "value": 86,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d9618fe7-c5ab-427b-a46f-902aa537d566"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e9b3238f-233f-49d7-a4bb-558162439db7",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8480-6",
+       "display": "Systolic blood pressure"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "1999-11-14",
+    "valueQuantity": {
+     "value": 132,
+     "unit": "mm[Hg]",
+     "system": "http://unitsofmeasure.org",
+     "code": "mm[Hg]"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e9b3238f-233f-49d7-a4bb-558162439db7"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "aa897f64-f498-4c50-a0cb-b4802a6ebf75",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88320-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88320-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85353-1",
+       "display": "Vital signs, weight, height, head circumference, oxygen saturation and BMI panel"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2000-04-07",
+    "hasMember": [
+     {
+      "reference": "urn:uuid:5b216714-1bc7-429e-8b5a-9cb6ac1df506"
+     },
+     {
+      "reference": "urn:uuid:3b96c6af-502c-487c-8496-fb8371e30efe"
+     },
+     {
+      "reference": "urn:uuid:6bb78863-f167-4a3e-8f6e-99c319a8e133"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:aa897f64-f498-4c50-a0cb-b4802a6ebf75"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5b216714-1bc7-429e-8b5a-9cb6ac1df506",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8302-2",
+       "display": "Body height"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2000-04-07",
+    "valueQuantity": {
+     "value": 177,
+     "unit": "cm",
+     "system": "http://unitsofmeasure.org",
+     "code": "cm"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:5b216714-1bc7-429e-8b5a-9cb6ac1df506"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3b96c6af-502c-487c-8496-fb8371e30efe",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3141-9",
+       "display": "Patient Body Weight - Measured"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2000-04-07",
+    "valueQuantity": {
+     "value": 88,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:3b96c6af-502c-487c-8496-fb8371e30efe"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6bb78863-f167-4a3e-8f6e-99c319a8e133",
+    "identifier": [
+     {
+      "system": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:c6f88321-67ad-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8480-6",
+       "display": "Systolic blood pressure"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2000-04-07",
+    "valueQuantity": {
+     "value": 145,
+     "unit": "mm[Hg]",
+     "system": "http://unitsofmeasure.org",
+     "code": "mm[Hg]"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6bb78863-f167-4a3e-8f6e-99c319a8e133"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "c7b7997f-e4b3-4f0b-b416-c4e33f48daed",
+    "identifier": [
+     {
+      "system": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "43789009",
+       "display": "Complete blood count without differential"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "result": [
+     {
+      "reference": "urn:uuid:0cd24834-0496-493e-9230-44b0d573d14d",
+      "display": "HGB"
+     },
+     {
+      "reference": "urn:uuid:c191c965-6b7e-47a0-a8ac-12372235903c",
+      "display": "WBC"
+     },
+     {
+      "reference": "urn:uuid:fca8a98a-7c3a-4544-9f37-c4e0f3e2a03f",
+      "display": "PLT"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:c7b7997f-e4b3-4f0b-b416-c4e33f48daed"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0cd24834-0496-493e-9230-44b0d573d14d",
+    "identifier": [
+     {
+      "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "30313-1",
+       "display": "HGB"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2000-03-23",
+    "valueQuantity": {
+     "value": 13.2,
+     "unit": "g/dl",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dl"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 12.0,
+       "unit": "g/dl",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/dl"
+      },
+      "high": {
+       "value": 15.5,
+       "unit": "g/dl",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/dl"
+      },
+      "text": "M 13-18 g/dl; F 12-16 g/dl"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:0cd24834-0496-493e-9230-44b0d573d14d"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c191c965-6b7e-47a0-a8ac-12372235903c",
+    "identifier": [
+     {
+      "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "33765-9",
+       "display": "WBC"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2000-03-23",
+    "valueQuantity": {
+     "value": 6.7,
+     "unit": "10+3/ul",
+     "system": "http://unitsofmeasure.org",
+     "code": "10+3/ul"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 4.3,
+       "unit": "10+3/ul",
+       "system": "http://unitsofmeasure.org",
+       "code": "10+3/ul"
+      },
+      "high": {
+       "value": 10.8,
+       "unit": "10+3/ul",
+       "system": "http://unitsofmeasure.org",
+       "code": "10+3/ul"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:c191c965-6b7e-47a0-a8ac-12372235903c"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "fca8a98a-7c3a-4544-9f37-c4e0f3e2a03f",
+    "identifier": [
+     {
+      "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26515-7",
+       "display": "PLT"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2000-03-23",
+    "valueQuantity": {
+     "value": 123,
+     "unit": "10+3/ul",
+     "system": "http://unitsofmeasure.org",
+     "code": "10+3/ul"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "L",
+        "display": "Low"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 150,
+       "unit": "10+3/ul",
+       "system": "http://unitsofmeasure.org",
+       "code": "10+3/ul"
+      },
+      "high": {
+       "value": 350,
+       "unit": "10+3/ul",
+       "system": "http://unitsofmeasure.org",
+       "code": "10+3/ul"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:fca8a98a-7c3a-4544-9f37-c4e0f3e2a03f"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "73c07329-1553-4989-be87-5470ef05d609",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19",
+      "value": "123456789"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "social-history",
+        "display": "Social History"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-smokingstatus"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "72166-2",
+       "display": "Tobacco smoking status NHIS"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "valueCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "8517006",
+       "display": "Ex-smoker"
+      }
+     ]
+    }
+   },
+   "fullUrl": "urn:uuid:73c07329-1553-4989-be87-5470ef05d609"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "76261514-017c-4a14-b511-c1f0062cea10",
+    "identifier": [
+     {
+      "system": "urn:uuid:9b56c25d-9104-45ee-9fa4-e0f3afaa01c1",
+      "value": "urn:uuid:9b56c25d-9104-45ee-9fa4-e0f3afaa01c1"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "social-history",
+        "display": "Social History"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-sdoh-assessment"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10159-2",
+       "display": "History of industrial exposure"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectivePeriod": {
+     "start": "2005-05-01"
+    },
+    "valueString": "5 years of working with asbestos"
+   },
+   "fullUrl": "urn:uuid:76261514-017c-4a14-b511-c1f0062cea10"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "23c4e485-9fed-4cbe-9e5e-e9c118003465",
+    "identifier": [
+     {
+      "system": "urn:uuid:37f76c51-6411-4e1d-8a37-957fd49d2cef",
+      "value": "urn:uuid:37f76c51-6411-4e1d-8a37-957fd49d2cef"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "social-history",
+        "display": "Social History"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-sdoh-assessment"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "74013-4",
+       "display": "Alcoholic drinks per day"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "effectiveDateTime": "2005-05-01",
+    "valueQuantity": {
+     "value": 0
+    }
+   },
+   "fullUrl": "urn:uuid:23c4e485-9fed-4cbe-9e5e-e9c118003465"
+  },
+  {
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "331b255d-7218-42a1-92ff-48fd9c1b9347",
+    "identifier": [
+     {
+      "system": "urn:uuid:d68b7e32-7810-4f5b-9cc2-acd54b0fd85d",
+      "value": "urn:uuid:d68b7e32-7810-4f5b-9cc2-acd54b0fd85d"
+     }
+    ],
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "73761001",
+       "display": "Colonoscopy"
+      }
+     ],
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "performedDateTime": "2012-05-12",
+    "performer": [
+     {
+      "actor": {
+       "reference": "urn:uuid:42adbab1-99bf-4e58-a3cc-d72acca1c8ad",
+       "display": "Community Health and Hospitals"
+      }
+     }
+    ],
+    "focalDevice": [
+     {
+      "manipulated": {
+       "reference": "urn:uuid:87ad7283-3c0e-43d1-a57a-69632fd99303"
+      },
+      "action": {
+       "coding": [
+        {
+         "system": "http://snomed.info/sct",
+         "code": "129337003",
+         "display": "Implantation"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:331b255d-7218-42a1-92ff-48fd9c1b9347"
+  },
+  {
+   "resource": {
+    "resourceType": "ServiceRequest",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-servicerequest"
+     ]
+    },
+    "id": "5bd66c64-10b1-4250-8864-cbf924a81888",
+    "identifier": [
+     {
+      "system": "urn:uuid:9a6d1bac-17d3-4195-89c4-1121bc809b5a",
+      "value": "urn:uuid:9a6d1bac-17d3-4195-89c4-1121bc809b5a"
+     }
+    ],
+    "status": "draft",
+    "intent": "order",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "103693007",
+        "display": "Diagnostic procedure"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "73761001",
+       "display": "Colonoscopy"
+      }
+     ],
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    }
+   },
+   "fullUrl": "urn:uuid:5bd66c64-10b1-4250-8864-cbf924a81888"
+  },
+  {
+   "resource": {
+    "resourceType": "ServiceRequest",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-servicerequest"
+     ]
+    },
+    "id": "cf1db145-3975-456a-b98c-126d7feb62cb",
+    "identifier": [
+     {
+      "system": "urn:uuid:9a6d1bac-17d3-4195-89a4-1121bc809a5c",
+      "value": "urn:uuid:9a6d1bac-17d3-4195-89a4-1121bc809a5c"
+     }
+    ],
+    "status": "active",
+    "intent": "order",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "103693007",
+        "display": "Diagnostic procedure"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "73761001",
+       "display": "Colonoscopy"
+      }
+     ],
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    }
+   },
+   "fullUrl": "urn:uuid:cf1db145-3975-456a-b98c-126d7feb62cb"
+  },
+  {
+   "resource": {
+    "resourceType": "Location",
+    "id": "306902d0-ada7-408b-a33c-9d6a69343244",
+    "status": "active",
+    "mode": "instance",
+    "name": "Community Health and Hospitals",
+    "address": {
+     "line": [
+      "1001 Village Avenue"
+     ],
+     "city": "Portland",
+     "state": "OR",
+     "postalCode": "99123",
+     "country": "US"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.540.1.113883.19.2",
+      "value": "2.16.540.1.113883.19.2"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:306902d0-ada7-408b-a33c-9d6a69343244"
+  },
+  {
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "934f1e88-2bc8-4b02-a3a3-d8e4fdbce1ec",
+    "identifier": [
+     {
+      "value": "2.16.840.1.113883.19:9937012"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB",
+     "display": "ambulatory"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "code": "99213",
+        "system": "http://www.ama-assn.org/go/cpt",
+        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+       }
+      ],
+      "text": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+     }
+    ],
+    "period": {
+     "start": "2009-02-27T13:00:00-05:00",
+     "end": "2009-02-27T13:00:00-05:00"
+    },
+    "location": [
+     {
+      "location": {
+       "reference": "urn:uuid:306902d0-ada7-408b-a33c-9d6a69343244",
+       "display": "Community Health and Hospitals"
+      },
+      "status": "completed"
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    }
+   },
+   "fullUrl": "urn:uuid:934f1e88-2bc8-4b02-a3a3-d8e4fdbce1ec"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "f8f25c60-9b1a-49f6-b47d-21b0819ce8ac",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "51848-0",
+       "display": "Assessment"
+      }
+     ],
+     "text": "Assessment"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "UmVjdXJyZW50IEdJIGJsZWVkIG9mIHVua25vd24gZXRpb2xvZ3k7IGh5cG90ZW5zaW9uIHBlcmhhcHMgc2Vjb25kYXJ5IHRvCiAgICAgICAgICAgICAgICAgICAgICAgIHRoaXMgYnV0IGFzIGxpa2VseSBzZWNvbmRhcnkgdG8gcG9seXBoYXJtYWN5LgpBY3V0ZSBvbiBjaHJvbmljIGFuZW1pYSBzZWNvbmRhcnkgdG8gIzEuCkF6b3RlbWlhLCBhY3V0ZSByZW5hbCBmYWlsdXJlIHdpdGggdm9sdW1lIGxvc3Mgc2Vjb25kYXJ5IHRvICMxLgpIeXBlcmthbGVtaWEgc2Vjb25kYXJ5IHRvICMzIGFuZCBvbiBBQ0UgYW5kIEsrIHN1cHBsZW1lbnQuCk90aGVyIGNocm9uaWMgZGlhZ25vc2VzIGFzIG5vdGVkIGFib3ZlLCBjdXJyZW50bHkgc3RhYmxlLg=="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PG9sPjxsaT5SZWN1cnJlbnQgR0kgYmxlZWQgb2YgdW5rbm93biBldGlvbG9neTsgaHlwb3RlbnNpb24gcGVyaGFwcyBzZWNvbmRhcnkgdG8KICAgICAgICAgICAgICAgICAgICAgICAgdGhpcyBidXQgYXMgbGlrZWx5IHNlY29uZGFyeSB0byBwb2x5cGhhcm1hY3kuPC9saT48bGk+QWN1dGUgb24gY2hyb25pYyBhbmVtaWEgc2Vjb25kYXJ5IHRvICMxLjwvbGk+PGxpPkF6b3RlbWlhLCBhY3V0ZSByZW5hbCBmYWlsdXJlIHdpdGggdm9sdW1lIGxvc3Mgc2Vjb25kYXJ5IHRvICMxLjwvbGk+PGxpPkh5cGVya2FsZW1pYSBzZWNvbmRhcnkgdG8gIzMgYW5kIG9uIEFDRSBhbmQgSysgc3VwcGxlbWVudC48L2xpPjxsaT5PdGhlciBjaHJvbmljIGRpYWdub3NlcyBhcyBub3RlZCBhYm92ZSwgY3VycmVudGx5IHN0YWJsZS48L2xpPjwvb2w+"
+      }
+     }
+    ],
+    "date": "2009-02-27T13:00:00-05:00",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:934f1e88-2bc8-4b02-a3a3-d8e4fdbce1ec",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:06204805-6856-4d51-b00c-85f124560e2e",
+      "display": "Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f8f25c60-9b1a-49f6-b47d-21b0819ce8ac"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "136dfc7b-325b-4b69-8b88-1e445f2abcc8",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10164-2",
+       "display": "History of Present Illness"
+      }
+     ],
+     "text": "History of Present Illness"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "VGhpcyBwYXRpZW50IHdhcyBvbmx5IHJlY2VudGx5IGRpc2NoYXJnZWQgZm9yIGEgcmVjdXJyZW50IEdJIGJsZWVkIGFzCiAgICAgICAgICAgICAgICAgICAgIGRlc2NyaWJlZCBiZWxvdy4gSGUgcHJlc2VudGVkIHRvIHRoZSBFUiB0b2RheSBjL28gYSBkYXJrIHN0b29sIHllc3RlcmRheSBidXQgYSBub3JtYWwKICAgICAgICAgICAgICAgICAgICAgYnJvd24gc3Rvb2wgdG9kYXkuIE9uIGV4YW0gaGUgd2FzIGh5cG90ZW5zaXZlIGluIHRoZSA4MD9zIHJlc29sdmVkIGFmdGVyIC4uLi4KICAgICAgICAgICAgICAgICAgICAgLi4uLiAuLi4uIExhYiBhdCBkaXNjaGFyZ2U6IEdsdWNvc2UgMTEyLCBCVU4gMTYsIGNyZWF0aW5pbmUgMS4xLCBlbGVjdHJvbHl0ZXMKICAgICAgICAgICAgICAgICAgICAgbm9ybWFsLiBILiBweWxvcmkgYW50aWJvZHkgcGVuZGluZy4gQWRtaXNzaW9uIGhlbWF0b2NyaXQgMTYlLCBkaXNjaGFyZ2UKICAgICAgICAgICAgICAgICAgICAgaGVtYXRvY3JpdCAyOSUuIFdCQyA3MzAwLCBwbGF0ZWxldCBjb3VudCAyNTYsMDAwLiBVcmluYWx5c2lzIG5vcm1hbC4gVXJpbmUKICAgICAgICAgICAgICAgICAgICAgY3VsdHVyZTogTm8gZ3Jvd3RoLiBJTlIgMS4xLCBQVFQgNDAuIEhlIHdhcyB0cmFuc2Z1c2VkIHdpdGggNiB1bml0cyBvZiBwYWNrZWQgcmVkIGJsb29kIGNlbGxzIHdpdGggLi4uLiAuLi4uCiAgICAgICAgICAgICAgICAgICAgIC4uLi4gR0kgZXZhbHVhdGlvbiAxMiBTZXB0ZW1iZXI6IENvbG9ub3Njb3B5IHNob3dlZCBzaW5nbGUgcmVkIGNsb3QgaW4gLi4uLgogICAgICAgICAgICAgICAgICAgICAuLi4uIC4uLi4="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PHA+VGhpcyBwYXRpZW50IHdhcyBvbmx5IHJlY2VudGx5IGRpc2NoYXJnZWQgZm9yIGEgcmVjdXJyZW50IEdJIGJsZWVkIGFzCiAgICAgICAgICAgICAgICAgICAgIGRlc2NyaWJlZCBiZWxvdy48L3A+PHA+SGUgcHJlc2VudGVkIHRvIHRoZSBFUiB0b2RheSBjL28gYSBkYXJrIHN0b29sIHllc3RlcmRheSBidXQgYSBub3JtYWwKICAgICAgICAgICAgICAgICAgICAgYnJvd24gc3Rvb2wgdG9kYXkuIE9uIGV4YW0gaGUgd2FzIGh5cG90ZW5zaXZlIGluIHRoZSA4MD9zIHJlc29sdmVkIGFmdGVyIC4uLi4KICAgICAgICAgICAgICAgICAgICAgLi4uLiAuLi4uPC9wPjxwPkxhYiBhdCBkaXNjaGFyZ2U6IEdsdWNvc2UgMTEyLCBCVU4gMTYsIGNyZWF0aW5pbmUgMS4xLCBlbGVjdHJvbHl0ZXMKICAgICAgICAgICAgICAgICAgICAgbm9ybWFsLiBILiBweWxvcmkgYW50aWJvZHkgcGVuZGluZy4gQWRtaXNzaW9uIGhlbWF0b2NyaXQgMTYlLCBkaXNjaGFyZ2UKICAgICAgICAgICAgICAgICAgICAgaGVtYXRvY3JpdCAyOSUuIFdCQyA3MzAwLCBwbGF0ZWxldCBjb3VudCAyNTYsMDAwLiBVcmluYWx5c2lzIG5vcm1hbC4gVXJpbmUKICAgICAgICAgICAgICAgICAgICAgY3VsdHVyZTogTm8gZ3Jvd3RoLiBJTlIgMS4xLCBQVFQgNDAuPC9wPjxwPkhlIHdhcyB0cmFuc2Z1c2VkIHdpdGggNiB1bml0cyBvZiBwYWNrZWQgcmVkIGJsb29kIGNlbGxzIHdpdGggLi4uLiAuLi4uCiAgICAgICAgICAgICAgICAgICAgIC4uLi48L3A+PHA+R0kgZXZhbHVhdGlvbiAxMiBTZXB0ZW1iZXI6IENvbG9ub3Njb3B5IHNob3dlZCBzaW5nbGUgcmVkIGNsb3QgaW4gLi4uLgogICAgICAgICAgICAgICAgICAgICAuLi4uIC4uLi48L3A+"
+      }
+     }
+    ],
+    "date": "2009-02-27T13:00:00-05:00",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:934f1e88-2bc8-4b02-a3a3-d8e4fdbce1ec",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:06204805-6856-4d51-b00c-85f124560e2e",
+      "display": "Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:136dfc7b-325b-4b69-8b88-1e445f2abcc8"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "f6e635e4-b168-4b27-8b61-ce2f0959509a",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29545-1",
+       "display": "Physical Examination"
+      }
+     ],
+     "text": "Physical Examination"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "SEVFTlQ6IEFsbCBub3JtYWwgdG8gZXhhbWluYXRpb24uCkhlYXJ0OiBSUlIsIG5vIG11cm11ci4KVEhPUkFYICYgTFVOR1M6IENsZWFyIHdpdGhvdXQgcmhvbmNoaSBvciB3aGVlemUuCkFCRE9NRU46IE5vIGRpc3RlbnNpb24sIHRlbmRlcm5lc3MsIG9yIGd1YXJkaW5nLCBvYmVzZSwgcG9zIGJvd2VsCiAgICAgICAgICAgICAgICAgICAgICAgIHNvdW5kcy4KQkFDSzogTm9ybWFsIHRvIGluc3BlY3Rpb24gYW5kIHBhbHBhdGlvbiwgd2l0aG91dCB0ZW5kZXJuZXNzOyBubwogICAgICAgICAgICAgICAgICAgICAgICBwcmVzYWNyYWwgZWRlbWEuCkVYVFJFTUlUSUVTOiBEb3VnaHkgZWRlbWEgYmlsYXRlcmFsbHksIGNocm9uaWMgc3Rhc2lzIGNoYW5nZXMsIG5vCiAgICAgICAgICAgICAgICAgICAgICAgIGFzeW1tZXRyaWNhbCBzd2VsbGluZy4="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PG9sPjxsaT5IRUVOVDogQWxsIG5vcm1hbCB0byBleGFtaW5hdGlvbi48L2xpPjxsaT5IZWFydDogUlJSLCBubyBtdXJtdXIuPC9saT48bGk+VEhPUkFYICZhbXA7IExVTkdTOiBDbGVhciB3aXRob3V0IHJob25jaGkgb3Igd2hlZXplLjwvbGk+PGxpPkFCRE9NRU46IE5vIGRpc3RlbnNpb24sIHRlbmRlcm5lc3MsIG9yIGd1YXJkaW5nLCBvYmVzZSwgcG9zIGJvd2VsCiAgICAgICAgICAgICAgICAgICAgICAgIHNvdW5kcy48L2xpPjxsaT5CQUNLOiBOb3JtYWwgdG8gaW5zcGVjdGlvbiBhbmQgcGFscGF0aW9uLCB3aXRob3V0IHRlbmRlcm5lc3M7IG5vCiAgICAgICAgICAgICAgICAgICAgICAgIHByZXNhY3JhbCBlZGVtYS48L2xpPjxsaT5FWFRSRU1JVElFUzogRG91Z2h5IGVkZW1hIGJpbGF0ZXJhbGx5LCBjaHJvbmljIHN0YXNpcyBjaGFuZ2VzLCBubwogICAgICAgICAgICAgICAgICAgICAgICBhc3ltbWV0cmljYWwgc3dlbGxpbmcuPC9saT48L29sPg=="
+      }
+     }
+    ],
+    "date": "2009-02-27T13:00:00-05:00",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:934f1e88-2bc8-4b02-a3a3-d8e4fdbce1ec",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:06204805-6856-4d51-b00c-85f124560e2e",
+      "display": "Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f6e635e4-b168-4b27-8b61-ce2f0959509a"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "9e98abd3-93ba-4e35-bd85-bae7d996bec5",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10187-3",
+       "display": "Review of Systems"
+      }
+     ],
+     "text": "Review of Systems"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "UGF0aWVudCBkZW5pZXMgcmVjZW50IGhpc3Rvcnkgb2YgZmV2ZXIgb3IgbWFsYWlzZS4gUG9zaXRpdmUgZm9yCiAgICAgICAgICAgICAgICAgICAgIHdlYWtuZXNzIGFuZCBzaG9ydG5lc3Mgb2YgYnJlYXRoLiBPbmUgZXBpc29kZSBvZiBtZWxlbmEuIE5vIHJlY2VudCBoZWFkYWNoZXMuCiAgICAgICAgICAgICAgICAgICAgIFBvc2l0aXZlIGZvciBvc3Rlb2FydGhyaXRpcyBpbiBoaXBzLCBrbmVlcyBhbmQgaGFuZHMu"
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PHA+UGF0aWVudCBkZW5pZXMgcmVjZW50IGhpc3Rvcnkgb2YgZmV2ZXIgb3IgbWFsYWlzZS4gUG9zaXRpdmUgZm9yCiAgICAgICAgICAgICAgICAgICAgIHdlYWtuZXNzIGFuZCBzaG9ydG5lc3Mgb2YgYnJlYXRoLiBPbmUgZXBpc29kZSBvZiBtZWxlbmEuIE5vIHJlY2VudCBoZWFkYWNoZXMuCiAgICAgICAgICAgICAgICAgICAgIFBvc2l0aXZlIGZvciBvc3Rlb2FydGhyaXRpcyBpbiBoaXBzLCBrbmVlcyBhbmQgaGFuZHMuPC9wPg=="
+      }
+     }
+    ],
+    "date": "2009-02-27T13:00:00-05:00",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:934f1e88-2bc8-4b02-a3a3-d8e4fdbce1ec",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:06204805-6856-4d51-b00c-85f124560e2e",
+      "display": "Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9e98abd3-93ba-4e35-bd85-bae7d996bec5"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "7bc969ad-7818-4564-a741-c9be68189f12",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:7bc969ad-7818-4564-a741-c9be68189f12"
+  },
+  {
+   "resource": {
+    "resourceType": "Device",
+    "id": "87ad7283-3c0e-43d1-a57a-69632fd99303",
+    "identifier": [
+     {
+      "system": "urn:uuid:742aee30-21c5-11e1-bfc2-0800200c9a66",
+      "value": "urn:uuid:742aee30-21c5-11e1-bfc2-0800200c9a66"
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "90412006",
+       "display": "Colonoscope"
+      }
+     ],
+     "text": "Colonoscope"
+    },
+    "deviceName": [
+     {
+      "name": "Colonoscope",
+      "type": "user-friendly-name"
+     }
+    ],
+    "patient": {
+     "reference": "urn:uuid:bd2d5f78-7ab4-4ad4-a2ea-be5d705e5b6d",
+     "display": "Isabella Isa Jones"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-implantable-device"
+     ]
+    },
+    "status": "active"
+   },
+   "fullUrl": "urn:uuid:87ad7283-3c0e-43d1-a57a-69632fd99303"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+  "value": "TT988"
+ }
+}

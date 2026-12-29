@@ -1,0 +1,290 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "6511bbf0-2ef8-4451-85c0-676dc78fa987",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "withdrawn-patient-reported-oral-medication-no-brand-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:a893904b-58f4-462b-8dd6-e28891d6b7ce",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:f348becf-64dd-415d-a15d-017ba43ba07c",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "History of Medication Use"
+        }
+       ],
+       "text": "History of Medication Use"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Instructions</th><th>Dosage</th><th>Effective Dates (start - stop)</th><th>Status</th></tr></thead><tbody><tr id=\"Medication_8\"><td><span id=\"MedicationName_8\">ECHINACEA ANGUSTIFOLIA Extract</span></td><td><span>Patient reports taking once daily</span></td><td><span>unknown</span></td><td>Apr-09-2014 -</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ddf4c236-512d-434d-8c6f-0486fd2152be"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6511bbf0-2ef8-4451-85c0-676dc78fa987"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "a893904b-58f4-462b-8dd6-e28891d6b7ce",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:a893904b-58f4-462b-8dd6-e28891d6b7ce"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "b0c09668-8bf2-4384-ad33-db6a3a20a1a5",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b0c09668-8bf2-4384-ad33-db6a3a20a1a5"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "f348becf-64dd-415d-a15d-017ba43ba07c",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:f348becf-64dd-415d-a15d-017ba43ba07c"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ddf4c236-512d-434d-8c6f-0486fd2152be",
+    "identifier": [
+     {
+      "system": "urn:uuid:2d359e3f-f2cb-437d-b004-9324d077be4e",
+      "value": "urn:uuid:2d359e3f-f2cb-437d-b004-9324d077be4e"
+     }
+    ],
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "236121",
+       "display": "Echinacea angustifolia extract"
+      }
+     ],
+     "text": "Echinacea angustifolia extract"
+    },
+    "subject": {
+     "reference": "urn:uuid:a893904b-58f4-462b-8dd6-e28891d6b7ce",
+     "display": "Example Patient"
+    },
+    "effectivePeriod": {
+     "start": "2014-04-09",
+     "end": "2014-05-10T23:59:59-05:00"
+    },
+    "dateAsserted": "2014-04-09",
+    "informationSource": {
+     "reference": "urn:uuid:74b8d7db-b106-424d-b36e-2bb9cadf3094",
+     "display": "Heartly Sixer MD"
+    },
+    "dosage": [
+     {
+      "timing": {
+       "repeat": {
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38288",
+         "display": "Oral Route of Administration"
+        }
+       ],
+       "text": "Oral Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1
+        }
+       }
+      ]
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_8\"><td><span id=\"MedicationName_8\">ECHINACEA ANGUSTIFOLIA Extract</span></td><td><span>Patient reports taking once daily</span></td><td><span>unknown</span></td><td>Apr-09-2014 -</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:ddf4c236-512d-434d-8c6f-0486fd2152be"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "74b8d7db-b106-424d-b36e-2bb9cadf3094",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "66666"
+     }
+    ],
+    "name": [
+     {
+      "text": "Heartly Sixer MD",
+      "family": "Sixer",
+      "given": [
+       "Heartly"
+      ],
+      "suffix": [
+       "MD"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(301)666-6666",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "6666 StreetName St."
+      ],
+      "city": "Silver Spring",
+      "state": "MD",
+      "postalCode": "20901",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:74b8d7db-b106-424d-b36e-2bb9cadf3094"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "51c60d5a-fb65-4d80-a998-53af86900bfa",
+    "target": [
+     {
+      "reference": "urn:uuid:ddf4c236-512d-434d-8c6f-0486fd2152be"
+     }
+    ],
+    "recorded": "2014-04-09",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:74b8d7db-b106-424d-b36e-2bb9cadf3094",
+       "display": "Heartly Sixer MD"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:51c60d5a-fb65-4d80-a998-53af86900bfa"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "withdrawn-patient-reported-oral-medication-no-brand-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

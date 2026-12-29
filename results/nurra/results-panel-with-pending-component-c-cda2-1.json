@@ -1,0 +1,248 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f539d3c1-93ff-4ce4-b19a-fe030b5c286c",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "results-panel-with-pending-component-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:b69f43e6-fc36-43d5-b97b-84b41c5a905c",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:ae79b395-0651-456a-8b28-ffc478edf65b",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "RESULTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "RESULTS"
+        }
+       ],
+       "text": "RESULTS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Name</th><th>Actual Result</th><th>Date</th></tr></thead><tbody><tr><td>CBC with Ordered Manual Differential panel - Blood</td><td></td><td>8/6/2012</td></tr><tr><td><span id=\"result5\">Leukocytes [#/\u200bvolume] in Blood by Manual count\n\t\t\t\t\t\t\t[LOINC: 804-5]</span></td><td>Pending</td><td>8/6/2012</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3c6e6d45-21e8-49e2-8c51-06926ef9fed2"
+       },
+       {
+        "reference": "urn:uuid:36c26e4b-bda4-4b50-bb53-fa6a3e487717"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f539d3c1-93ff-4ce4-b19a-fe030b5c286c"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "b69f43e6-fc36-43d5-b97b-84b41c5a905c",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b69f43e6-fc36-43d5-b97b-84b41c5a905c"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "d43a2712-331c-4c86-bf1d-3d041dd20a73",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d43a2712-331c-4c86-bf1d-3d041dd20a73"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "ae79b395-0651-456a-8b28-ffc478edf65b",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:ae79b395-0651-456a-8b28-ffc478edf65b"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "3c6e6d45-21e8-49e2-8c51-06926ef9fed2",
+    "identifier": [
+     {
+      "system": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "registered",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "57782-5",
+       "display": "CBC with Ordered Manual Differential panel - Blood"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:b69f43e6-fc36-43d5-b97b-84b41c5a905c",
+     "display": "Example Patient"
+    },
+    "result": [
+     {
+      "reference": "urn:uuid:36c26e4b-bda4-4b50-bb53-fa6a3e487717",
+      "display": "Leukocytes [#/\u200bvolume] in Blood by Manual count"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:3c6e6d45-21e8-49e2-8c51-06926ef9fed2"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "36c26e4b-bda4-4b50-bb53-fa6a3e487717",
+    "identifier": [
+     {
+      "system": "urn:uuid:68762391-bfa5-4dfa-9f6f-d37109a97d19",
+      "value": "urn:uuid:68762391-bfa5-4dfa-9f6f-d37109a97d19"
+     }
+    ],
+    "status": "registered",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "804-5",
+       "display": "Leukocytes [#/\u200bvolume] in Blood by Manual count"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:b69f43e6-fc36-43d5-b97b-84b41c5a905c",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2012-08-06",
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "not-applicable"
+      }
+     ]
+    }
+   },
+   "fullUrl": "urn:uuid:36c26e4b-bda4-4b50-bb53-fa6a3e487717"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "results-panel-with-pending-component-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

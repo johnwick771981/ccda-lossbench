@@ -1,0 +1,1556 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "e3367de9-7dd3-4b7c-8ba6-c3a84933216e",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+     "value": "TT662"
+    },
+    "status": "final",
+    "attester": [
+     {
+      "mode": "legal",
+      "party": {
+       "reference": "urn:uuid:ab6b0db7-b17c-487d-8aaa-75fc214fa6ee",
+       "display": "Dr Henry Seven"
+      },
+      "time": "2015-07-22"
+     },
+     {
+      "mode": "professional",
+      "party": {
+       "reference": "urn:uuid:ab6b0db7-b17c-487d-8aaa-75fc214fa6ee",
+       "display": "Dr Henry Seven"
+      },
+      "time": "2015-07-22"
+     }
+    ],
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/DataEntererExtension",
+      "valueReference": {
+       "reference": "urn:uuid:add160a0-6f06-41ec-8339-86600d218c04"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "reference": "urn:uuid:a3fc0078-fe9b-4679-ad84-8f77590fc0c1"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "display": "Caroline Maur (SPOUSE)"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformationRecipientExtension",
+      "valueReference": {
+       "display": "Henry Seven"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/ParticipantExtension",
+      "valueReference": {
+       "display": "Issac Maur"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/ParticipantExtension",
+      "valueReference": {
+       "display": "Caroline Maur"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
+      "valueReference": {
+       "reference": "urn:uuid:258e5614-0ee5-4ec5-b71f-6215dc4467cc"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
+      "valueReference": {
+       "reference": "urn:uuid:37da7f71-2519-4770-819c-c4d248f3e1a7"
+      }
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summary of episode note"
+      }
+     ],
+     "text": "Summary of episode note"
+    },
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "date": "2015-07-22T18:00:00-05:00",
+    "author": [
+     {
+      "display": "Henry Seven"
+     }
+    ],
+    "title": "170.315_b1_toc_gold_sample2 test data",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:baaa74fd-7230-4073-9c6f-abab9158aff5",
+     "display": "Community Health and Hospitals"
+    },
+    "encounter": {
+     "reference": "urn:uuid:b3e8a872-93f7-4b59-bdcb-3710edf30a43"
+    },
+    "section": [
+     {
+      "title": "ALLERGIES AND ADVERSE REACTIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Known Drug Allergies</div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:09a448ac-cfd6-45c3-83bb-131d40d3422c"
+       }
+      ]
+     },
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "HISTORY OF MEDICATION USE"
+        }
+       ],
+       "text": "HISTORY OF MEDICATION USE"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No known Medications</div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2e62f965-20c9-456a-8ea7-b8817313514d"
+       },
+       {
+        "reference": "urn:uuid:399bd151-85d6-4f6c-9ac9-f521c3bba815"
+       }
+      ]
+     },
+     {
+      "title": "Admission Medications",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42346-7",
+         "display": "MEDICATIONS ON ADMISSION"
+        }
+       ],
+       "text": "MEDICATIONS ON ADMISSION"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Medications Administered</div>"
+      }
+     },
+     {
+      "title": "Discharge Medications",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10183-2",
+         "display": "Hospital Discharge Medications"
+        }
+       ],
+       "text": "Hospital Discharge Medications"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Information</div>"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "Problem List"
+        }
+       ],
+       "text": "Problem List"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Name</th><th>Dates</th><th>Location/Qualifier</th><th>Status</th></tr></thead><tbody><tr id=\"Problem14\"><td id=\"ProblemDescription14\">Below Knee Amputation</td><td><span>Onset: Apr 2 2014</span></td><td>Left</td><td>Active</td></tr><tr id=\"Problem1\"><td id=\"Problem1Value\">Community Acquired Pneumonia</td><td>Onset: February 27 2014</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ad60bf38-24ee-4698-9b03-3bc0e155c34f"
+       },
+       {
+        "reference": "urn:uuid:7871db24-92d6-4519-a9fd-f5b1bfc4506c"
+       }
+      ]
+     },
+     {
+      "title": "ENCOUNTERS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8",
+         "display": "History of encounters"
+        }
+       ],
+       "text": "History of encounters"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Encounters</div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b3e8a872-93f7-4b59-bdcb-3710edf30a43"
+       }
+      ]
+     },
+     {
+      "title": "Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4",
+         "display": "PROCEDURES"
+        }
+       ],
+       "text": "PROCEDURES"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Information</div>"
+      }
+     },
+     {
+      "title": "MEDICAL EQUIPMENT",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p id=\"Proc2\">Patient has no history of implantable devices</p></div>"
+      }
+     },
+     {
+      "title": "IMMUNIZATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6",
+         "display": "History of immunizations"
+        }
+       ],
+       "text": "History of immunizations"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No immunization history</div>"
+      }
+     },
+     {
+      "title": "VITAL SIGNS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3",
+         "display": "Vital signs"
+        }
+       ],
+       "text": "Vital signs"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Recorded Vital Signs</div>"
+      }
+     },
+     {
+      "title": "SOCIAL HISTORY",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "29762-2",
+         "display": "Social History"
+        }
+       ],
+       "text": "Social History"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Social History Observation</th><th>Description</th><th>Dates Observed</th></tr></thead><tbody><tr><td>Current Smoking Status</td><td>Current every day</td><td>July 22, 2015</td></tr><tr><td id=\"BirthSexInfo\">Birth Sex</td><td>Male</td><td>July 22, 2015</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:51757560-7ce5-4fbe-a0d3-ad6434280d48"
+       }
+      ]
+     },
+     {
+      "title": "RESULTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "RESULTS"
+        }
+       ],
+       "text": "RESULTS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Laboratory Test: None needed. Laboratory Values/Results: No Lab Result data</div>"
+      }
+     },
+     {
+      "title": "ASSESSMENTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "51848-0",
+         "display": "Evaluation note"
+        }
+       ],
+       "text": "Evaluation note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No assessment information</div>"
+      }
+     },
+     {
+      "title": "TREATMENT PLAN",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "18776-5",
+         "display": "Plan of care note"
+        }
+       ],
+       "text": "Plan of care note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Plan of treatment</div>"
+      }
+     },
+     {
+      "title": "Goals Section",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "61146-7",
+         "display": "Goals"
+        }
+       ],
+       "text": "Goals"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No goal information</div>"
+      }
+     },
+     {
+      "title": "Health Concerns",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "75310-3",
+         "display": "Health Concerns Document"
+        }
+       ],
+       "text": "Health Concerns Document"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No Known Health Concerns on 07/22/2015</div>"
+      }
+     },
+     {
+      "title": "HOSPITAL DISCHARGE INSTRUCTIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8653-8",
+         "display": "Hospital Discharge instructions"
+        }
+       ],
+       "text": "Hospital Discharge instructions"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>Appointments: Schedule an appointment with Dr Seven after 1 week. Follow up with Outpatient facility.</li><li>In case of fever, take Tylenol as advised in plan of treatment.</li></ol></div>"
+      }
+     },
+     {
+      "title": "MENTAL STATUS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10190-7",
+         "display": "Mental status Narrative"
+        }
+       ],
+       "text": "Mental status Narrative"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No information</div>"
+      }
+     },
+     {
+      "title": "FUNCTIONAL STATUS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47420-5",
+         "display": "Functional status assessment note"
+        }
+       ],
+       "text": "Functional status assessment note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No information</div>"
+      }
+     },
+     {
+      "title": "Interventions Section",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "62387-6",
+         "display": "Interventions Provided"
+        }
+       ],
+       "text": "Interventions Provided"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No intervention information</div>"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e3367de9-7dd3-4b7c-8ba6-c3a84933216e"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7016ede4-7302-4f0b-86de-d1df1357c17e",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-ssn",
+      "value": "414122222",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "SS",
+         "display": "Social Security Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "use": "usual",
+      "text": "Richard Maur jr",
+      "family": "Maur",
+      "given": [
+       "Richard"
+      ],
+      "suffix": [
+       "jr"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-777-1234",
+      "use": "mobile"
+     },
+     {
+      "system": "phone",
+      "value": "+1(555)-723-1544",
+      "use": "home"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1980-08-01",
+    "address": [
+     {
+      "use": "home",
+      "type": "physical",
+      "line": [
+       "1357 Amber Dr"
+      ],
+      "city": "Beaverton",
+      "state": "OR",
+      "postalCode": "97006",
+      "country": "US"
+     }
+    ],
+    "communication": [
+     {
+      "language": {
+       "coding": [
+        {
+         "system": "urn:ietf:bcp:47",
+         "code": "en"
+        }
+       ]
+      },
+      "preferred": true,
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-proficiency",
+        "extension": [
+         {
+          "url": "type",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityMode",
+           "code": "ESP",
+           "display": "Expressed spoken"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "managingOrganization": {
+     "reference": "urn:uuid:60ade6cd-7d33-4af7-b276-ee6816b2babf",
+     "display": "Community Health and Hospitals"
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+      "extension": [
+       {
+        "url": "text",
+        "valueString": "Unknown"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-religion",
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v3-ReligiousAffiliation",
+         "code": "1013",
+         "display": "Christian (non-Catholic, non-specific)"
+        }
+       ],
+       "text": "Christian (non-Catholic, non-specific)"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex",
+      "valueCode": "M"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "60ade6cd-7d33-4af7-b276-ee6816b2babf",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-555-5000",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Dr"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97266",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:60ade6cd-7d33-4af7-b276-ee6816b2babf"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "6f53ff90-0bd6-4ced-9827-58ce950ed2e5",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "111111"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ],
+      "prefix": [
+       "Dr"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Dr"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97266",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6f53ff90-0bd6-4ced-9827-58ce950ed2e5"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "a3fc0078-fe9b-4679-ad84-8f77590fc0c1",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "KP00017"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Dr"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97266",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:a3fc0078-fe9b-4679-ad84-8f77590fc0c1"
+  },
+  {
+   "resource": {
+    "resourceType": "RelatedPerson",
+    "id": "f5711d78-db0b-490d-a53f-6c6a71604688",
+    "patient": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "relationship": [
+     {
+      "coding": [
+       {
+        "system": "urn:oid:2.16.840.1.113883.1.11.19563",
+        "code": "SPS",
+        "display": "SPOUSE"
+       }
+      ],
+      "text": "SPOUSE"
+     }
+    ],
+    "name": [
+     {
+      "text": "Caroline Maur",
+      "family": "Maur",
+      "given": [
+       "Caroline"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f5711d78-db0b-490d-a53f-6c6a71604688"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "ab6b0db7-b17c-487d-8aaa-75fc214fa6ee",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "999998899"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ],
+      "prefix": [
+       "Dr"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Dr"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97266",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ab6b0db7-b17c-487d-8aaa-75fc214fa6ee"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "add160a0-6f06-41ec-8339-86600d218c04",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "999999943252"
+     }
+    ],
+    "name": [
+     {
+      "text": "Mary McDonald",
+      "family": "McDonald",
+      "given": [
+       "Mary"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Dr"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97266",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:add160a0-6f06-41ec-8339-86600d218c04"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "baaa74fd-7230-4073-9c6f-abab9158aff5",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99998899"
+     }
+    ],
+    "name": "Community Health and Hospitals",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-555-5000",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Dr"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97266",
+      "country": "US"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:baaa74fd-7230-4073-9c6f-abab9158aff5"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "258e5614-0ee5-4ec5-b71f-6215dc4467cc",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "5555555555"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ],
+      "prefix": [
+       "Dr"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Dr"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97266",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:258e5614-0ee5-4ec5-b71f-6215dc4467cc"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "37da7f71-2519-4770-819c-c4d248f3e1a7",
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.22812.4.99930.4",
+      "value": "91138"
+     }
+    ],
+    "name": [
+     {
+      "text": "Mary McDonald",
+      "family": "McDonald",
+      "given": [
+       "Mary"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-555-1002",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1002 Healthcare Dr"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97266",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:37da7f71-2519-4770-819c-c4d248f3e1a7"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ad60bf38-24ee-4698-9b03-3bc0e155c34f",
+    "identifier": [
+     {
+      "system": "urn:uuid:ac416033-3cc1-4485-ab31-36ce7669f55c",
+      "value": "urn:uuid:ac416033-3cc1-4485-ab31-36ce7669f55c"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "code=None code_system=None code_system_name=None code_system_version=None display_name=None original_text=ED(media_type=None, language=None, charset=None, compression=None, representation=None, value=None, reference=TEL(value='#ProblemDescription14', use=None, use_period=None, null_flavor=None)) translation=[CD(code='V49.75', code_system='2.16.840.1.113883.6.103', code_system_name='ICD-9', code_system_version=None, display_name='Below Knee Amputation Status', original_text=None, translation=None, qualifier=None, null_flavor=None)] qualifier=None null_flavor='OTH'"
+    },
+    "bodySite": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "30021000",
+        "display": "Structure of lower extremity from knee to ankle"
+       }
+      ],
+      "text": "Structure of lower extremity from knee to ankle"
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "onsetDateTime": "2014-04-02",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Problem14\"><td id=\"ProblemDescription14\">Below Knee Amputation</td><td><span>Onset: Apr 2 2014</span></td><td>Left</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:ad60bf38-24ee-4698-9b03-3bc0e155c34f"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7871db24-92d6-4519-a9fd-f5b1bfc4506c",
+    "identifier": [
+     {
+      "system": "urn:uuid:35e97377-b63b-4e6a-a53e-9cfb016bea0b",
+      "value": "urn:uuid:35e97377-b63b-4e6a-a53e-9cfb016bea0b"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "385093006",
+       "display": "Community acquired pneumonia"
+      }
+     ],
+     "text": "Community acquired pneumonia"
+    },
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "onsetDateTime": "2014-02-27",
+    "recordedDate": "2014-03-02",
+    "recorder": {
+     "reference": "urn:uuid:d9f90cdd-66e0-4df4-b646-667b37366ee8",
+     "display": "Heartly Sixer MD"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Problem1\"><td id=\"Problem1Value\">Community Acquired Pneumonia</td><td>Onset: February 27 2014</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:7871db24-92d6-4519-a9fd-f5b1bfc4506c"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "09a448ac-cfd6-45c3-83bb-131d40d3422c",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b16-11db-9fe1-0832200c9a66",
+      "value": "urn:uuid:4adc1020-7b16-11db-9fe1-0832200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "medication"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "409137002",
+       "display": "No known drug allergy"
+      }
+     ]
+    },
+    "patient": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    }
+   },
+   "fullUrl": "urn:uuid:09a448ac-cfd6-45c3-83bb-131d40d3422c"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "2e62f965-20c9-456a-8ea7-b8817313514d",
+    "identifier": [
+     {
+      "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0833200c9a66",
+      "value": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0833200c9a66"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "doNotPerform": true,
+    "medicationCodeableConcept": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ],
+     "text": "Medication information not provided"
+    },
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "dosageInstruction": [
+     {
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2e62f965-20c9-456a-8ea7-b8817313514d"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "399bd151-85d6-4f6c-9ac9-f521c3bba815",
+    "identifier": [
+     {
+      "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0834200c9a66",
+      "value": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0834200c9a66"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "doNotPerform": true,
+    "medicationCodeableConcept": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ],
+     "text": "Medication information not provided"
+    },
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "dosageInstruction": [
+     {
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:399bd151-85d6-4f6c-9ac9-f521c3bba815"
+  },
+  {
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "8ff3a26a-202a-4a60-98d1-17a3b6399605",
+    "identifier": [
+     {
+      "system": "urn:uuid:de10790f-1496-4729-8fe6-f1b87b6219f7",
+      "value": "urn:uuid:de10790f-1496-4729-8fe6-f1b87b6219f7"
+     }
+    ],
+    "status": "not-done",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "71181003",
+       "display": "vaccine"
+      }
+     ],
+     "text": "Vaccination"
+    },
+    "patient": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "occurrenceString": "unknown"
+   },
+   "fullUrl": "urn:uuid:8ff3a26a-202a-4a60-98d1-17a3b6399605"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "51757560-7ce5-4fbe-a0d3-ad6434280d48",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19",
+      "value": "123456789"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "social-history",
+        "display": "Social History"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-smokingstatus"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "72166-2",
+       "display": "Tobacco smoking status NHIS"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "effectiveDateTime": "2015-07-22",
+    "valueCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "449868002",
+       "display": "Smokes tobacco daily"
+      }
+     ]
+    }
+   },
+   "fullUrl": "urn:uuid:51757560-7ce5-4fbe-a0d3-ad6434280d48"
+  },
+  {
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "8c5b1245-3ab8-40e2-a880-1192531ea826",
+    "identifier": [
+     {
+      "system": "urn:uuid:d5b614bd-01ce-410d-8728-e1fd01dcc72a",
+      "value": "urn:uuid:d5b614bd-01ce-410d-8728-e1fd01dcc72a"
+     }
+    ],
+    "status": "not-done",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "71388002",
+       "display": "Procedure"
+      }
+     ],
+     "text": "Procedure"
+    },
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "focalDevice": [
+     {
+      "manipulated": {
+       "reference": "urn:uuid:5db948b1-ffe5-422c-8c88-b897ab4f9684"
+      },
+      "action": {
+       "coding": [
+        {
+         "system": "http://snomed.info/sct",
+         "code": "129337003",
+         "display": "Implantation"
+        }
+       ]
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p id=\"Proc2\">Patient has no history of implantable devices</p></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:8c5b1245-3ab8-40e2-a880-1192531ea826"
+  },
+  {
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "b3e8a872-93f7-4b59-bdcb-3710edf30a43",
+    "identifier": [
+     {
+      "value": "2.16.840.1.113883.19:9937012"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB",
+     "display": "ambulatory"
+    },
+    "period": {
+     "start": "2015-07-22T18:00:00-05:00",
+     "end": "2015-07-22"
+    },
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    }
+   },
+   "fullUrl": "urn:uuid:b3e8a872-93f7-4b59-bdcb-3710edf30a43"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "421a1b59-f9f6-4bc5-895c-c18e08f75e54",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "51848-0",
+       "display": "Assessment"
+      }
+     ],
+     "text": "Assessment"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "Tm8gYXNzZXNzbWVudCBpbmZvcm1hdGlvbg=="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "Tm8gYXNzZXNzbWVudCBpbmZvcm1hdGlvbg=="
+      }
+     }
+    ],
+    "date": "2015-07-22T18:00:00-05:00",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:b3e8a872-93f7-4b59-bdcb-3710edf30a43"
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:6f53ff90-0bd6-4ced-9827-58ce950ed2e5",
+      "display": "Dr Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:421a1b59-f9f6-4bc5-895c-c18e08f75e54"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "d9f90cdd-66e0-4df4-b646-667b37366ee8",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "66666"
+     }
+    ],
+    "name": [
+     {
+      "text": "Heartly Sixer MD",
+      "family": "Sixer",
+      "given": [
+       "Heartly"
+      ],
+      "suffix": [
+       "MD"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(301)666-6666",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "6666 StreetName St."
+      ],
+      "city": "Silver Spring",
+      "state": "MD",
+      "postalCode": "20901",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d9f90cdd-66e0-4df4-b646-667b37366ee8"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "5a5513c5-d8d1-45a2-a47a-54e0ebb91d73",
+    "target": [
+     {
+      "reference": "urn:uuid:7871db24-92d6-4519-a9fd-f5b1bfc4506c"
+     }
+    ],
+    "recorded": "2014-03-02",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:d9f90cdd-66e0-4df4-b646-667b37366ee8",
+       "display": "Heartly Sixer MD"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:5a5513c5-d8d1-45a2-a47a-54e0ebb91d73"
+  },
+  {
+   "resource": {
+    "resourceType": "Device",
+    "id": "5db948b1-ffe5-422c-8c88-b897ab4f9684",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.3.3719",
+      "value": "2.16.840.1.113883.3.3719"
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40388003",
+       "display": "Implant"
+      }
+     ],
+     "text": "Implant"
+    },
+    "deviceName": [
+     {
+      "name": "Implant",
+      "type": "user-friendly-name"
+     }
+    ],
+    "patient": {
+     "reference": "urn:uuid:7016ede4-7302-4f0b-86de-d1df1357c17e",
+     "display": "Richard Maur jr"
+    },
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-implantable-device"
+     ]
+    },
+    "status": "active"
+   },
+   "fullUrl": "urn:uuid:5db948b1-ffe5-422c-8c88-b897ab4f9684"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5.99999.1",
+  "value": "TT662"
+ }
+}

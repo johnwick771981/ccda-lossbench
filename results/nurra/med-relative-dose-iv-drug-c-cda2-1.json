@@ -1,0 +1,249 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "489d02f2-969c-4216-8219-a7880422fdf1",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "med-relative-dose-iv-drug-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01c4cf-efb8-4009-9b8a-40d8434a3c45",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:cc21537e-5db5-4eec-8f0f-08d1f126ade3",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "History of Medication Use"
+        }
+       ],
+       "text": "History of Medication Use"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Instructions</th><th>Dosage</th><th>Effective Date(s)</th><th>Status</th></tr></thead><tbody><tr id=\"Medication_1\"><td><span id=\"MedicationName_1\">4 ML bevacizumab 25 MG/ML Injection</span></td><td></td><td><span>5 mg/kg</span></td><td>2018-02-15</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f605cc7f-0ce6-41f8-8f6c-b969f708a8ba"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:489d02f2-969c-4216-8219-a7880422fdf1"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "ee01c4cf-efb8-4009-9b8a-40d8434a3c45",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ee01c4cf-efb8-4009-9b8a-40d8434a3c45"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "3dc63a7f-bfb2-44d9-b0a6-8f11de85a256",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:3dc63a7f-bfb2-44d9-b0a6-8f11de85a256"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "cc21537e-5db5-4eec-8f0f-08d1f126ade3",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:cc21537e-5db5-4eec-8f0f-08d1f126ade3"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "f605cc7f-0ce6-41f8-8f6c-b969f708a8ba",
+    "identifier": [
+     {
+      "system": "urn:uuid:6c844c75-aa34-411c-b7bd-5e4a9f206e29",
+      "value": "urn:uuid:6c844c75-aa34-411c-b7bd-5e4a9f206e29"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "medicationReference": {
+     "reference": "urn:uuid:58645e62-0b2c-492a-963e-36a944fadaac",
+     "display": "4 ML bevacizumab 25 MG/ML Injection"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01c4cf-efb8-4009-9b8a-40d8434a3c45",
+     "display": "Example Patient"
+    },
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "363406005",
+        "display": "Malignant neoplasm of colon"
+       }
+      ],
+      "text": "Malignant neoplasm of colon"
+     }
+    ],
+    "dosageInstruction": [
+     {
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38276",
+         "display": "Intravenous Route of Administration"
+        }
+       ],
+       "text": "Intravenous Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 5,
+         "unit": "mg/kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg/kg"
+        }
+       }
+      ]
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_1\"><td><span id=\"MedicationName_1\">4 ML bevacizumab 25 MG/ML Injection</span></td><td></td><td><span>5 mg/kg</span></td><td>2018-02-15</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:f605cc7f-0ce6-41f8-8f6c-b969f708a8ba"
+  },
+  {
+   "resource": {
+    "resourceType": "Medication",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-medication"
+     ]
+    },
+    "id": "58645e62-0b2c-492a-963e-36a944fadaac",
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1657066",
+       "display": "4 ML bevacizumab 25 MG/ML Injection"
+      }
+     ],
+     "text": "4 ML bevacizumab 25 MG/ML Injection"
+    },
+    "ingredient": [
+     {
+      "itemCodeableConcept": {
+       "coding": [
+        {
+         "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+         "code": "1807639",
+         "display": "1000 ML sodium chloride 9 MG/ML Injection"
+        }
+       ],
+       "text": "1000 ML sodium chloride 9 MG/ML Injection"
+      },
+      "isActive": false
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:58645e62-0b2c-492a-963e-36a944fadaac"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "med-relative-dose-iv-drug-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

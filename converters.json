@@ -1,0 +1,8 @@
+{
+ "nurra": {
+  "name": "NurraHealth ccda-to-fhir",
+  "version": "0.3",
+  "url": "https://github.com/NurraHealth/ccda-to-fhir",
+  "command": [".tools/nurra/bin/python", "adapters/nurra.py"]
+ }
+}

@@ -1,0 +1,335 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "dc986de2-f541-4fa3-b8c8-7ee51ddd8cbf",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "not-allergic-to-peanuts-c-cdar2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:5985a143-c228-4a49-a04d-d7e76bf0efaf",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b89abf00-c039-464c-8a2e-3a2cd2aeead0",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Allergies, Adverse Reactions and Alerts",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><span id=\"allergyobs1\">Not Allergic to Peanuts</span></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bcc1fcbe-ec6a-49ec-bac0-3b9697ab94ee"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:dc986de2-f541-4fa3-b8c8-7ee51ddd8cbf"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "5985a143-c228-4a49-a04d-d7e76bf0efaf",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:5985a143-c228-4a49-a04d-d7e76bf0efaf"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "21f8a40b-ee3c-4331-9725-f5b6f67a4b24",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:21f8a40b-ee3c-4331-9725-f5b6f67a4b24"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b89abf00-c039-464c-8a2e-3a2cd2aeead0",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:b89abf00-c039-464c-8a2e-3a2cd2aeead0"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "bcc1fcbe-ec6a-49ec-bac0-3b9697ab94ee",
+    "identifier": [
+     {
+      "system": "urn:uuid:55ac1612-2d3f-4084-b687-0997446cabad",
+      "value": "urn:uuid:55ac1612-2d3f-4084-b687-0997446cabad"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "food"
+    ],
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk",
+      "extension": [
+       {
+        "url": "substance",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://snomed.info/sct",
+           "code": "762952008",
+           "display": "Peanut"
+          }
+         ],
+         "text": "Peanut"
+        }
+       },
+       {
+        "url": "exposureRisk",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/allerg-intol-substance-exp-risk",
+           "code": "no-known-reaction-risk",
+           "display": "No Known Reaction Risk"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "patient": {
+     "reference": "urn:uuid:5985a143-c228-4a49-a04d-d7e76bf0efaf",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "2006",
+    "recordedDate": "2014-01-04",
+    "recorder": {
+     "reference": "urn:uuid:32a0830b-aa1e-4cf6-92cb-510a6714a659",
+     "display": "Henry Seven"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><span id=\"allergyobs1\">Not Allergic to Peanuts</span></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:bcc1fcbe-ec6a-49ec-bac0-3b9697ab94ee"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "32a0830b-aa1e-4cf6-92cb-510a6714a659",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:32a0830b-aa1e-4cf6-92cb-510a6714a659"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "27ce52b9-df34-4764-8b91-6b1ea5babc3d",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999214"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:27ce52b9-df34-4764-8b91-6b1ea5babc3d"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "64602fc3-21a8-49ed-94d3-062757f0294e",
+    "target": [
+     {
+      "reference": "urn:uuid:bcc1fcbe-ec6a-49ec-bac0-3b9697ab94ee"
+     }
+    ],
+    "recorded": "2014-01-04",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:32a0830b-aa1e-4cf6-92cb-510a6714a659",
+       "display": "Henry Seven"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:27ce52b9-df34-4764-8b91-6b1ea5babc3d",
+       "display": "Henry Seven"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:64602fc3-21a8-49ed-94d3-062757f0294e"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "not-allergic-to-peanuts-c-cdar2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

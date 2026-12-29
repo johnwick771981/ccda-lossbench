@@ -1,0 +1,214 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "b9180612-7a41-4797-b980-1e051c806e4a",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "problem-targetsitecode-qualifier-c-cdar2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:708a0fb9-6cf4-4b4e-8808-2bf63637d0fa",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:69efe5a7-127a-4a32-9dfb-eb7096da4be4",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "Problem List"
+        }
+       ],
+       "text": "Problem List"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Name</th><th>Dates</th><th>Location/Qualifier</th><th>Status</th></tr></thead><tbody><tr id=\"Problem1\"><td id=\"ProblemDescription1\">Below Knee Amputation</td><td><span>Onset: Apr 2 2014</span></td><td>Left</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1cdd78a4-77b4-4b2c-af43-e683201a7ba8"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b9180612-7a41-4797-b980-1e051c806e4a"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "708a0fb9-6cf4-4b4e-8808-2bf63637d0fa",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:708a0fb9-6cf4-4b4e-8808-2bf63637d0fa"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "2f464fd6-e25a-4561-a231-0d9a21bca30a",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2f464fd6-e25a-4561-a231-0d9a21bca30a"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "69efe5a7-127a-4a32-9dfb-eb7096da4be4",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:69efe5a7-127a-4a32-9dfb-eb7096da4be4"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1cdd78a4-77b4-4b2c-af43-e683201a7ba8",
+    "identifier": [
+     {
+      "system": "urn:uuid:ac416033-3cc1-4485-ab31-36ce7669f55c",
+      "value": "urn:uuid:ac416033-3cc1-4485-ab31-36ce7669f55c"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "code=None code_system=None code_system_name=None code_system_version=None display_name=None original_text=ED(media_type=None, language=None, charset=None, compression=None, representation=None, value=None, reference=TEL(value='#ProblemDescription1', use=None, use_period=None, null_flavor=None)) translation=[CD(code='V49.75', code_system='2.16.840.1.113883.6.103', code_system_name='ICD-9', code_system_version=None, display_name='Below Knee Amputation Status', original_text=None, translation=None, qualifier=None, null_flavor=None)] qualifier=None null_flavor='OTH'"
+    },
+    "bodySite": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "30021000",
+        "display": "Structure of lower extremity from knee to ankle"
+       }
+      ],
+      "text": "Structure of lower extremity from knee to ankle"
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:708a0fb9-6cf4-4b4e-8808-2bf63637d0fa",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "2014-04-02",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Problem1\"><td id=\"ProblemDescription1\">Below Knee Amputation</td><td><span>Onset: Apr 2 2014</span></td><td>Left</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:1cdd78a4-77b4-4b2c-af43-e683201a7ba8"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "problem-targetsitecode-qualifier-c-cdar2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

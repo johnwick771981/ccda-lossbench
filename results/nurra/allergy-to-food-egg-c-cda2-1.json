@@ -1,0 +1,287 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "5e956cfe-b44c-4456-9945-7b49f89531f2",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "allergy-to-food-egg-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc8a3301-cfdc-474f-b6fd-c32cc65bad1a",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:72602d7d-23d3-465c-96a8-0e7e80c604d0",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Allergies, Adverse Reactions and Alerts",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Allergen</th><th>Reaction</th><th>Reaction Severity</th><th>Documentation Date</th><th>Start Date</th></tr></thead><tbody><tr id=\"allergy5\"><td id=\"allergy5allergen\">Egg</td><td id=\"allergy5reaction\">Hives</td><td id=\"allergy5reactionseverity\">Moderate</td><td>Jan 4 2014</td><td>1998</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2f0775ff-60b4-4517-8a34-b99548149272"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:5e956cfe-b44c-4456-9945-7b49f89531f2"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "dc8a3301-cfdc-474f-b6fd-c32cc65bad1a",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:dc8a3301-cfdc-474f-b6fd-c32cc65bad1a"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "935a21a5-f863-4c0b-98c3-1dbb2d0a2647",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:935a21a5-f863-4c0b-98c3-1dbb2d0a2647"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "72602d7d-23d3-465c-96a8-0e7e80c604d0",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:72602d7d-23d3-465c-96a8-0e7e80c604d0"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "2f0775ff-60b4-4517-8a34-b99548149272",
+    "identifier": [
+     {
+      "system": "urn:uuid:0fffb34f-c1e0-47c2-92af-c414a3ff21ec",
+      "value": "urn:uuid:0fffb34f-c1e0-47c2-92af-c414a3ff21ec"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "category": [
+     "food"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "102263004",
+       "display": "Eggs (edible)"
+      }
+     ],
+     "text": "Eggs (edible)"
+    },
+    "patient": {
+     "reference": "urn:uuid:dc8a3301-cfdc-474f-b6fd-c32cc65bad1a",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "1998",
+    "recordedDate": "2014-01-04",
+    "recorder": {
+     "reference": "urn:uuid:75d00bce-a501-4054-a649-6f838eb63b59",
+     "display": "Henry Seven"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "247472004",
+          "display": "Wheal"
+         }
+        ],
+        "text": "Wheal"
+       }
+      ],
+      "onset": "1998",
+      "severity": "moderate"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy5\"><td id=\"allergy5allergen\">Egg</td><td id=\"allergy5reaction\">Hives</td><td id=\"allergy5reactionseverity\">Moderate</td><td>Jan 4 2014</td><td>1998</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:2f0775ff-60b4-4517-8a34-b99548149272"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "75d00bce-a501-4054-a649-6f838eb63b59",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:75d00bce-a501-4054-a649-6f838eb63b59"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "2e897461-644c-4720-8526-96ec35711947",
+    "target": [
+     {
+      "reference": "urn:uuid:2f0775ff-60b4-4517-8a34-b99548149272"
+     }
+    ],
+    "recorded": "2014-01-04",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:75d00bce-a501-4054-a649-6f838eb63b59",
+       "display": "Henry Seven"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2e897461-644c-4720-8526-96ec35711947"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "allergy-to-food-egg-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

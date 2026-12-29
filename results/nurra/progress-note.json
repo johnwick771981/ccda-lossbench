@@ -1,0 +1,2780 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "b1449f17-cca2-493f-ba7c-cfef58ee5fe8",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19",
+     "value": "999022"
+    },
+    "status": "final",
+    "attester": [
+     {
+      "mode": "legal",
+      "party": {
+       "reference": "urn:uuid:db0d9a1b-d831-4fa2-88d3-25e156d2d030",
+       "display": "Henry Seven"
+      },
+      "time": "2005-03-29T22:44:11-05:00"
+     },
+     {
+      "mode": "professional",
+      "party": {
+       "reference": "urn:uuid:2ee7bb2a-ea93-4c4e-bec2-095dbfab32f4",
+       "display": "Henry Seven"
+      },
+      "time": "2005-03-29T22:44:11-05:00"
+     }
+    ],
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/DataEntererExtension",
+      "valueReference": {
+       "reference": "urn:uuid:25c8a400-0954-4a33-808f-b0ddff8c31e5"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "reference": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformantExtension",
+      "valueReference": {
+       "display": "Rose Everyman (SPOUSE)"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/InformationRecipientExtension",
+      "valueReference": {
+       "display": "Henry Seven"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/ParticipantExtension",
+      "valueReference": {
+       "display": "Abigail Ruth"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
+      "valueReference": {
+       "reference": "urn:uuid:cf5d8275-ba0b-4f32-a824-cf59eb422473"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/PerformerExtension",
+      "valueReference": {
+       "reference": "urn:uuid:1be6ef7a-11e8-4023-9417-4d4c450660c5"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/ccda/StructureDefinition/OrderExtension",
+      "valueReference": {
+       "reference": "urn:uuid:1dfe5761-fa24-4a98-a63f-78375bbf9655"
+      }
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "11506-3",
+       "display": "Progress note"
+      }
+     ],
+     "text": "Progress note"
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "date": "2005-03-29T17:15:04-05:00",
+    "author": [
+     {
+      "display": "Henry Seven"
+     }
+    ],
+    "title": "Progress Note",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:96e75168-bd60-4915-bbd5-7027c2c41f16",
+     "display": "Good Health Clinic"
+    },
+    "encounter": {
+     "reference": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9"
+    },
+    "section": [
+     {
+      "title": "ALLERGIES AND ADVERSE REACTIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Substance</th><th>Reaction</th></tr></thead><tbody><tr><td id=\"substance1\">Penicillin</td><td id=\"reaction1\">Nausea</td></tr><tr><td id=\"substance2\">Codeine</td><td id=\"reaction2\">Wheezing</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "ASSESSMENT",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "51848-0",
+         "display": "Evaluation note"
+        }
+       ],
+       "text": "Evaluation note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>Recurrent GI bleed of unknown etiology; hypotension perhaps secondary to this but as likely secondary to polypharmacy.</li><li>Acute on chronic anemia secondary to #1.</li><li>Azotemia, acute renal failure with volume loss secondary to #1.</li><li>Hyperkalemia secondary to #3 and on ACE and K+ supplement.</li><li>Other chronic diagnoses as noted above, currently stable.</li></ol></div>"
+      }
+     },
+     {
+      "title": "CHIEF COMPLAINT",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10154-3",
+         "display": "CHIEF COMPLAINT"
+        }
+       ],
+       "text": "CHIEF COMPLAINT"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Dark stools.</p></div>"
+      }
+     },
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "HISTORY OF MEDICATION USE"
+        }
+       ],
+       "text": "HISTORY OF MEDICATION USE"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Directions</th><th>Start Date</th><th>Status</th><th>Indications</th><th>Monitored by</th></tr></thead><tbody><tr><td>Proventil 0.09 MG/ACTUAT inhalant solution</td><td>2 puffs q6 hours PRN wheezing</td><td>Jan 3, 2013</td><td>Active</td><td>Asthma</td><td>Penny Puffer, MD</td></tr><tr><td>Atenolol 25 MG Oral Tablet</td><td>1 every 12 hours Orally</td><td>Mar 18, 2013</td><td>Active</td><td>Hypertension</td><td></td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "OBJECTIVE DATA",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "61149-1",
+         "display": "OBJECTIVE DATA"
+        }
+       ],
+       "text": "OBJECTIVE DATA"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>Chest: clear to ausc. No rales, normal breath sounds</li><li>Heart: RR, PMI in normal location and no heave or evidence of cardiomegaly,normal heart sounds, no murm or gallop</li></ol></div>"
+      }
+     },
+     {
+      "title": "PHYSICAL EXAMINATION",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "29545-1",
+         "display": "PHYSICAL FINDINGS"
+        }
+       ],
+       "text": "PHYSICAL FINDINGS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ol><li>HEENT: All normal to examination.</li><li>Heart: RRR, no murmur.</li><li>THORAX &amp; LUNGS: Clear without rhonchi or wheeze.</li><li>ABDOMEN: No distension, tenderness, or guarding, obese, pos bowel sounds.</li><li>BACK: Normal to inspection and palpation, without tenderness; no presacral edema.</li><li>EXTREMITIES: Doughy edema bilaterally, chronic stasis changes, no asymmetrical swelling.</li></ol></div>"
+      }
+     },
+     {
+      "title": "TREATMENT PLAN",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "18776-5",
+         "display": "Plan of care note"
+        }
+       ],
+       "text": "Plan of care note"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Planned Care</th><th>Start Date</th><th>Patient Provider Rating</th><th>Provider Provider Rating</th><th>Provider</th><th>Patient Support/Caregiver</th></tr></thead><tbody><tr><td>Encounter for Check-up</td><td>October 15, 2013</td><td>1st, Normal Priority</td><td>3rd, Normal Priority</td><td>Dr. James Case</td><td></td></tr><tr><td>Care Goal: Weight loss from baseline weight 10%</td><td>October 15, 2013</td><td>1st, Normal Priority</td><td>3rd, Normal Priority</td><td></td><td></td></tr><tr><td>Nutrition Recommendation: Education</td><td>July 31, 2013</td><td></td><td></td><td></td><td></td></tr></tbody></table><span class=\"Bold\">Hand-off Communication:</span><span>Nurse Florence, RN to Nancy Nightingale, RN</span></div>"
+      }
+     },
+     {
+      "title": "PROBLEMS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "PROBLEM LIST"
+        }
+       ],
+       "text": "PROBLEM LIST"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Active Concerns</p><p>Resolved Concerns</p><ul><li>Problem #1<ul><li>Type II diabetes mellitus with ulcer (onset July 3, 2000)[authored Aug 14, 2013]</li></ul></li><li>Problem #2<ul><li>Acute Asthma (onset Apr 17, 2007) [authored Apr 17, 2007]</li></ul></li></ul><ul><li>Problem #3<ul><li>Pneumonia - Left lower lobe (onset Mar 10, 1998; resolution Mar 16, 1998) [authored Mar 16, 1998]</li></ul></li></ul></div>"
+      }
+     },
+     {
+      "title": "RESULTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "RESULTS"
+        }
+       ],
+       "text": "RESULTS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Result Type</th><th>Result Value</th><th>Relevant Reference Range</th><th>Interpretation</th><th>Date</th></tr></thead><tbody><tr><td id=\"result1\">Hemoglobin</td><td id=\"resultvalue1\">13.2 g/dL</td><td id=\"referencerange1\">Normal range for women is 12.0 to 15.5 grams per deciliter</td><td>Normal</td><td>July 31, 2013</td></tr><tr><td id=\"result2\">Leukocytes</td><td id=\"resultvalue2\">6.7 10*9/L</td><td id=\"referencerange2\">Normal white blood cell count range 3.5-10.5 billion cells/L</td><td>Normal</td><td>July 31, 2013</td></tr><tr><td id=\"result3\">Platelets</td><td id=\"resultvalue3\">123 10*9/L</td><td id=\"referencerange3\">Normal white blood cell count range 3.5-10.5 billion cells/L</td><td>Low</td><td>July 31, 2013</td></tr><tr><td id=\"result4\">Hematocrit</td><td id=\"resultvalue4\">35.3 %</td><td id=\"referencerange4\">Normal hematocrit range for female: 34.9-44.5 percent</td><td>Normal</td><td>July 31, 2013</td></tr><tr><td id=\"result5\">Erythrocytes</td><td id=\"resultvalue5\">4.21 10*12/L</td><td id=\"referencerange5\">Normal red blood cell count range 3.90-5.03 trillion cells/L</td><td>Normal</td><td>July 31, 2013</td></tr><tr><td id=\"result6\">Urea nitrogen, Serum</td><td>Pending</td><td>Pending</td><td>Pending</td><td>July 31, 2013</td></tr></tbody></table></div>"
+      }
+     },
+     {
+      "title": "REVIEW OF SYSTEMS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10187-3",
+         "display": "REVIEW OF SYSTEMS"
+        }
+       ],
+       "text": "REVIEW OF SYSTEMS"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Patient denies recent history of fever or malaise. Positive for weakness and shortness of breath. One episode of melena. No\n              recent headaches. Positive for osteoarthritis in hips, knees and hands.</p></div>"
+      }
+     },
+     {
+      "title": "SUBJECTIVE DATA",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "61150-9",
+         "display": "SUBJECTIVE"
+        }
+       ],
+       "text": "SUBJECTIVE"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Complaints of rectal bleeding, fatigue and a change in bowel patterns. Has several days of constipation alternating with\n              diarrhea.</p></div>"
+      }
+     },
+     {
+      "title": "VITAL SIGNS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3",
+         "display": "Vital signs"
+        }
+       ],
+       "text": "Vital signs"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Date / Time:</th><th>Sept 10, 2012</th><th>Sept 1, 2011</th></tr></thead><tbody><tr><th>Height</th><td id=\"vit1\">177 cm</td><td id=\"vit2\">177 cm</td></tr><tr><th>Weight</th><td id=\"vit3\">86 kg</td><td id=\"vit4\">88 kg</td></tr><tr><th>Blood Pressure</th><td id=\"vit5\">132/88</td><td id=\"vit6\">128/80</td></tr></tbody></table></div>"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b1449f17-cca2-493f-ba7c-cfef58ee5fe8"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19",
+      "value": "12345",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     },
+     {
+      "system": "http://hl7.org/fhir/sid/us-ssn",
+      "value": "111-00-1234",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "SS",
+         "display": "Social Security Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "use": "usual",
+      "text": "Mr. Adam Frankie Everyman",
+      "family": "Everyman",
+      "given": [
+       "Adam",
+       "Frankie"
+      ],
+      "prefix": [
+       "Mr."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(781)555-1212",
+      "use": "home"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1954-11-25",
+    "address": [
+     {
+      "use": "home",
+      "type": "physical",
+      "line": [
+       "17 Daws Rd."
+      ],
+      "city": "Blue Bell",
+      "state": "MA",
+      "postalCode": "02368",
+      "country": "US"
+     }
+    ],
+    "maritalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+       "code": "M",
+       "display": "Married"
+      }
+     ],
+     "text": "Married"
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GRFTH",
+          "display": "grandfather"
+         }
+        ],
+        "text": "grandfather"
+       },
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GUARD",
+          "display": "Guardian"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Ralph Relative",
+       "family": "Relative",
+       "given": [
+        "Ralph"
+       ]
+      },
+      "telecom": [
+       {
+        "system": "phone",
+        "value": "(781)555-1212",
+        "use": "home"
+       }
+      ],
+      "address": {
+       "use": "home",
+       "type": "physical",
+       "line": [
+        "17 Daws Rd."
+       ],
+       "city": "Blue Bell",
+       "state": "MA",
+       "postalCode": "02368",
+       "country": "US"
+      }
+     }
+    ],
+    "communication": [
+     {
+      "language": {
+       "coding": [
+        {
+         "system": "urn:ietf:bcp:47",
+         "code": "fr-CN"
+        }
+       ]
+      },
+      "preferred": true,
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-proficiency",
+        "extension": [
+         {
+          "url": "type",
+          "valueCoding": {
+           "system": "http://terminology.hl7.org/CodeSystem/v3-LanguageAbilityMode",
+           "code": "RWR",
+           "display": "Received written"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "managingOrganization": {
+     "reference": "urn:uuid:8d94a9c1-71ee-456d-adf9-c35f6bd537b8",
+     "display": "Good Health Clinic"
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+      "extension": [
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2106-3",
+         "display": "White"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "White"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+      "extension": [
+       {
+        "url": "ombCategory",
+        "valueCoding": {
+         "system": "urn:oid:2.16.840.1.113883.6.238",
+         "code": "2186-5",
+         "display": "Not Hispanic or Latino"
+        }
+       },
+       {
+        "url": "text",
+        "valueString": "Not Hispanic or Latino"
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+      "valueAddress": {
+       "type": "physical",
+       "state": "MA",
+       "postalCode": "02368",
+       "country": "USA"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-religion",
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "urn:oid:2.16.840.1.113883.1.11.19185",
+         "code": "1013",
+         "display": "Christian (non-Catholic, non-specific)"
+        }
+       ],
+       "text": "Christian (non-Catholic, non-specific)"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "8d94a9c1-71ee-456d-adf9-c35f6bd537b8",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "111122223333"
+     }
+    ],
+    "name": "Good Health Clinic",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(781)555-1212",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "21 North Ave"
+      ],
+      "city": "Burlington",
+      "state": "MA",
+      "postalCode": "02368",
+      "country": "USA"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:8d94a9c1-71ee-456d-adf9-c35f6bd537b8"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "1dd1adf9-5fa5-40ff-b81b-c8273dd79651",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "KP00017"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(555)555-1003",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "21 North Ave."
+      ],
+      "city": "Burlington",
+      "state": "MA",
+      "postalCode": "02368",
+      "country": "USA"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651"
+  },
+  {
+   "resource": {
+    "resourceType": "RelatedPerson",
+    "id": "9383e5c4-7cec-400c-9b66-6d0434b44805",
+    "patient": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "relationship": [
+     {
+      "coding": [
+       {
+        "system": "urn:oid:2.16.840.1.113883.1.11.19563",
+        "code": "SPS",
+        "display": "SPOUSE"
+       }
+      ],
+      "text": "SPOUSE"
+     }
+    ],
+    "name": [
+     {
+      "text": "Rose Everyman",
+      "family": "Everyman",
+      "given": [
+       "Rose"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9383e5c4-7cec-400c-9b66-6d0434b44805"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "db0d9a1b-d831-4fa2-88d3-25e156d2d030",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19",
+      "value": "KP00017"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(555)555-1003",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "21 North Ave."
+      ],
+      "city": "Burlington",
+      "state": "MA",
+      "postalCode": "02368",
+      "country": "USA"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:db0d9a1b-d831-4fa2-88d3-25e156d2d030"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "25c8a400-0954-4a33-808f-b0ddff8c31e5",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "43252"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(555)555-1003",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "21 North Ave."
+      ],
+      "city": "Burlington",
+      "state": "MA",
+      "postalCode": "02368",
+      "country": "USA"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:25c8a400-0954-4a33-808f-b0ddff8c31e5"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "96e75168-bd60-4915-bbd5-7027c2c41f16",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Good Health Clinic",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(555)555-1212",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "use": "work",
+      "line": [
+       "17 Daws Rd."
+      ],
+      "city": "Blue Bell",
+      "state": "MA",
+      "postalCode": "02368",
+      "country": "USA"
+     }
+    ],
+    "active": true
+   },
+   "fullUrl": "urn:uuid:96e75168-bd60-4915-bbd5-7027c2c41f16"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "cf5d8275-ba0b-4f32-a824-cf59eb422473",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19",
+      "value": "PseudoMD-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr. Pseudo Physician-1",
+      "family": "Physician-1",
+      "given": [
+       "Pseudo"
+      ],
+      "prefix": [
+       "Dr."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1-301-975-3251",
+      "use": "home"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:cf5d8275-ba0b-4f32-a824-cf59eb422473"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "1be6ef7a-11e8-4023-9417-4d4c450660c5",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19",
+      "value": "PseudoMD-3"
+     }
+    ],
+    "name": [
+     {
+      "text": "Dr. Pseudo Physician-3",
+      "family": "Physician-3",
+      "given": [
+       "Pseudo"
+      ],
+      "prefix": [
+       "Dr."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1-301-975-3251",
+      "use": "home"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:1be6ef7a-11e8-4023-9417-4d4c450660c5"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "acbd5d4f-bada-4c62-9c52-227d7315b828",
+    "identifier": [
+     {
+      "system": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66",
+      "value": "urn:uuid:ab1791b0-5c71-11db-b0de-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "190389009",
+       "display": "Type II diabetes mellitus with ulcer (disorder)"
+      }
+     ],
+     "text": "Type II diabetes mellitus with ulcer (disorder)"
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "onsetDateTime": "2000-07-03",
+    "recordedDate": "2013-07-30"
+   },
+   "fullUrl": "urn:uuid:acbd5d4f-bada-4c62-9c52-227d7315b828"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9c1e373a-2ff3-40e6-a54e-40d4cd9ca090",
+    "identifier": [
+     {
+      "system": "urn:uuid:11d088a8-b957-401c-8ee0-3bd20a772fc0",
+      "value": "urn:uuid:11d088a8-b957-401c-8ee0-3bd20a772fc0"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "195977004",
+       "display": "Mixed asthma"
+      }
+     ],
+     "text": "Mixed asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "onsetDateTime": "2007-04-14",
+    "recordedDate": "2007-04-14T15:15:00-08:00"
+   },
+   "fullUrl": "urn:uuid:9c1e373a-2ff3-40e6-a54e-40d4cd9ca090"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c99d8b80-c0dc-4db7-abd0-0d07ff5ba941",
+    "identifier": [
+     {
+      "system": "urn:uuid:10506b4d-c30a-4220-8bec-97bff9568fd1",
+      "value": "urn:uuid:10506b4d-c30a-4220-8bec-97bff9568fd1"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved",
+       "display": "Resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "233604007",
+       "display": "Pneumonia"
+      }
+     ],
+     "text": "Pneumonia"
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "onsetPeriod": {
+     "start": "1998-03-10",
+     "end": "1998-03-16"
+    },
+    "recordedDate": "1998-03-16T10:30:00-08:00"
+   },
+   "fullUrl": "urn:uuid:c99d8b80-c0dc-4db7-abd0-0d07ff5ba941"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "58b7490e-9f96-4d04-847e-1989845b2d42",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:4adc1020-7b14-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "70618",
+       "display": "Penicillin"
+      }
+     ],
+     "text": "Penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "onsetDateTime": "1998-05-01",
+    "recordedDate": "1998-05-01T11:45:00-08:00",
+    "recorder": {
+     "reference": "urn:uuid:75319a06-d179-4797-bf9a-795642aed01b",
+     "display": "Patricia Patty Primary M.D."
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "422587007",
+          "display": "Nausea"
+         }
+        ],
+        "text": "Nausea"
+       }
+      ],
+      "onset": "2008-02-26T08:05:00-08:00",
+      "severity": "mild"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:58b7490e-9f96-4d04-847e-1989845b2d42"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "44151436-5e0a-4adf-906d-4262351d006d",
+    "identifier": [
+     {
+      "system": "urn:uuid:901db0f8-9355-4794-81cd-fd951ef07917",
+      "value": "urn:uuid:901db0f8-9355-4794-81cd-fd951ef07917"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2670",
+       "display": "codeine"
+      }
+     ],
+     "text": "codeine"
+    },
+    "patient": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "recordedDate": "1998-05-01T11:45:00-08:00",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "56018004",
+          "display": "Wheezing"
+         }
+        ],
+        "text": "Wheezing"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:44151436-5e0a-4adf-906d-4262351d006d"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b1d662c6-e10b-4c58-a7e4-f1b86310332e",
+    "identifier": [
+     {
+      "system": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66",
+      "value": "urn:uuid:cdbd33f0-6cde-11db-9fe1-0800200c9a66"
+     }
+    ],
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "573621",
+       "display": "albuterol 0.09 MG/ACTUAT [Proventil]"
+      }
+     ],
+     "text": "albuterol 0.09 MG/ACTUAT [Proventil]"
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectivePeriod": {
+     "start": "2013-01-03"
+    },
+    "dateAsserted": "2013-07-30",
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "195967001",
+        "display": "Asthma"
+       }
+      ],
+      "text": "Asthma"
+     }
+    ],
+    "dosage": [
+     {
+      "timing": {
+       "repeat": {
+        "period": 6,
+        "periodUnit": "h"
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38216",
+         "display": "Inhalation Route of Administration"
+        }
+       ],
+       "text": "Inhalation Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 2
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b1d662c6-e10b-4c58-a7e4-f1b86310332e"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b3f3b932-551d-457c-8cf2-a84a99f082ed",
+    "identifier": [
+     {
+      "system": "urn:uuid:6c844c75-aa34-411c-b7bd-5e4a9f206e29",
+      "value": "urn:uuid:6c844c75-aa34-411c-b7bd-5e4a9f206e29"
+     }
+    ],
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "197380",
+       "display": "atenolol 25 MG Oral Tablet"
+      }
+     ],
+     "text": "atenolol 25 MG Oral Tablet"
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectivePeriod": {
+     "start": "2012-03-18"
+    },
+    "dateAsserted": "2013-07-30",
+    "reasonCode": [
+     {
+      "coding": [
+       {
+        "system": "http://snomed.info/sct",
+        "code": "38341003",
+        "display": "Hypertensive disorder, systemic arterial"
+       }
+      ],
+      "text": "Hypertensive disorder, systemic arterial"
+     }
+    ],
+    "dosage": [
+     {
+      "timing": {
+       "repeat": {
+        "period": 12,
+        "periodUnit": "h"
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38288",
+         "display": "Oral Route of Administration"
+        }
+       ],
+       "text": "Oral Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b3f3b932-551d-457c-8cf2-a84a99f082ed"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "592ced33-4366-4a56-ada1-29bc193e5372",
+    "identifier": [
+     {
+      "system": "urn:uuid:31b73bd0-cffc-4599-902e-dbe54bc56cb4",
+      "value": "urn:uuid:31b73bd0-cffc-4599-902e-dbe54bc56cb4"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85353-1",
+       "display": "Vital signs, weight, height, head circumference, oxygen saturation and BMI panel"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "hasMember": [
+     {
+      "reference": "urn:uuid:98c178de-bce0-4521-9137-b6807f17d46f"
+     },
+     {
+      "reference": "urn:uuid:d11c25f2-d616-4a27-b8da-cd28a417a309"
+     },
+     {
+      "reference": "urn:uuid:c98289fb-fdef-4509-b961-9a19b5f0809c"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:592ced33-4366-4a56-ada1-29bc193e5372"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "98c178de-bce0-4521-9137-b6807f17d46f",
+    "identifier": [
+     {
+      "system": "urn:uuid:ed9589fd-fda0-41f7-a3d0-dc537554f5c2",
+      "value": "urn:uuid:ed9589fd-fda0-41f7-a3d0-dc537554f5c2"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8302-2",
+       "display": "Body height"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "valueQuantity": {
+     "value": 177,
+     "unit": "cm",
+     "system": "http://unitsofmeasure.org",
+     "code": "cm"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:98c178de-bce0-4521-9137-b6807f17d46f"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d11c25f2-d616-4a27-b8da-cd28a417a309",
+    "identifier": [
+     {
+      "system": "urn:uuid:f4e729e2-a97f-4a7e-8e23-c92f9b6b55cf",
+      "value": "urn:uuid:f4e729e2-a97f-4a7e-8e23-c92f9b6b55cf"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3141-9",
+       "display": "Patient Body Weight - Measured"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "valueQuantity": {
+     "value": 86,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d11c25f2-d616-4a27-b8da-cd28a417a309"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c98289fb-fdef-4509-b961-9a19b5f0809c",
+    "status": "final",
+    "identifier": [
+     {
+      "system": "urn:uuid:a0e39c70-9674-4b2a-9837-cdf74200d8d5",
+      "value": "urn:uuid:a0e39c70-9674-4b2a-9837-cdf74200d8d5"
+     }
+    ],
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2012-09-10",
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 132,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 88,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:c98289fb-fdef-4509-b961-9a19b5f0809c"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f93fd89e-8e32-448a-9ccb-3177e96c2594",
+    "identifier": [
+     {
+      "system": "urn:uuid:24f6ad18-c512-40fc-82bd-1e131aa9e52b",
+      "value": "urn:uuid:24f6ad18-c512-40fc-82bd-1e131aa9e52b"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85353-1",
+       "display": "Vital signs, weight, height, head circumference, oxygen saturation and BMI panel"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2011-09-01",
+    "hasMember": [
+     {
+      "reference": "urn:uuid:d72fc9f8-7897-46a7-8ea8-2ea26a8e5c6f"
+     },
+     {
+      "reference": "urn:uuid:8adcf488-37a2-412d-8778-a13e4fbbee30"
+     },
+     {
+      "reference": "urn:uuid:52ba6c73-efc4-4cbd-99b5-9c982103b8c1"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f93fd89e-8e32-448a-9ccb-3177e96c2594"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d72fc9f8-7897-46a7-8ea8-2ea26a8e5c6f",
+    "identifier": [
+     {
+      "system": "urn:uuid:05c047cd-28c3-41cd-be6c-56f8cc0c3f2f",
+      "value": "urn:uuid:05c047cd-28c3-41cd-be6c-56f8cc0c3f2f"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8302-2",
+       "display": "Body height"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2011-09-01",
+    "valueQuantity": {
+     "value": 177,
+     "unit": "cm",
+     "system": "http://unitsofmeasure.org",
+     "code": "cm"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d72fc9f8-7897-46a7-8ea8-2ea26a8e5c6f"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8adcf488-37a2-412d-8778-a13e4fbbee30",
+    "identifier": [
+     {
+      "system": "urn:uuid:21b0f3d5-7d07-4f4f-ad7e-c33dc2ca3835",
+      "value": "urn:uuid:21b0f3d5-7d07-4f4f-ad7e-c33dc2ca3835"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-vital-signs"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3141-9",
+       "display": "Patient Body Weight - Measured"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2011-09-01",
+    "valueQuantity": {
+     "value": 88,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:8adcf488-37a2-412d-8778-a13e4fbbee30"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "52ba6c73-efc4-4cbd-99b5-9c982103b8c1",
+    "status": "final",
+    "identifier": [
+     {
+      "system": "urn:uuid:b046c35a-59c7-4215-ae09-9a8409a30b21",
+      "value": "urn:uuid:b046c35a-59c7-4215-ae09-9a8409a30b21"
+     }
+    ],
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9",
+       "display": "Blood pressure panel with all children optional"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2011-09-01",
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6",
+         "display": "Systolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 128,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4",
+         "display": "Diastolic blood pressure"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 80,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      },
+      "interpretation": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:52ba6c73-efc4-4cbd-99b5-9c982103b8c1"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "9b6a3437-5802-4be8-800d-4af04d521536",
+    "identifier": [
+     {
+      "system": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "57021-8",
+       "display": "CBC W Auto Differential panel in Blood"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "result": [
+     {
+      "reference": "urn:uuid:4a2d2d03-a612-4eb1-8bb1-87cd51a4c1ea",
+      "display": "Hemoglobin"
+     },
+     {
+      "reference": "urn:uuid:ba99df36-a69f-4d43-bda3-169035ef90ec",
+      "display": "Leukocytes"
+     },
+     {
+      "reference": "urn:uuid:55e14a73-654e-4749-b13e-3cc53bd1d77e",
+      "display": "Platelets"
+     },
+     {
+      "reference": "urn:uuid:572411db-ddfe-4f8e-a8b8-5fb70d958e5d",
+      "display": "Hematocrit"
+     },
+     {
+      "reference": "urn:uuid:488c8e8f-173a-4f6a-a344-cf7a15dd50ca",
+      "display": "Erythrocytes"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9b6a3437-5802-4be8-800d-4af04d521536"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4a2d2d03-a612-4eb1-8bb1-87cd51a4c1ea",
+    "identifier": [
+     {
+      "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7",
+       "display": "Hemoglobin"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 13.2,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 12.0,
+       "unit": "g/dL",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/dL"
+      },
+      "high": {
+       "value": 15.5,
+       "unit": "g/dL",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/dL"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:4a2d2d03-a612-4eb1-8bb1-87cd51a4c1ea"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ba99df36-a69f-4d43-bda3-169035ef90ec",
+    "identifier": [
+     {
+      "system": "urn:uuid:a69b3d60-2ffd-4440-958b-72b3335ff35f",
+      "value": "urn:uuid:a69b3d60-2ffd-4440-958b-72b3335ff35f"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "6690-2",
+       "display": "Leukocytes"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 6.7,
+     "unit": "10*9/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*9/L"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 4.3,
+       "unit": "10*9/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*9/L"
+      },
+      "high": {
+       "value": 10.8,
+       "unit": "10*9/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*9/L"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ba99df36-a69f-4d43-bda3-169035ef90ec"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "55e14a73-654e-4749-b13e-3cc53bd1d77e",
+    "identifier": [
+     {
+      "system": "urn:uuid:ef5c1c58-4665-4556-a8e8-6e720d82f572",
+      "value": "urn:uuid:ef5c1c58-4665-4556-a8e8-6e720d82f572"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "777-3",
+       "display": "Platelets"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 123,
+     "unit": "10*9/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*9/L"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "A",
+        "display": "Abnormal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 150,
+       "unit": "10*9/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*9/L"
+      },
+      "high": {
+       "value": 350,
+       "unit": "10*9/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*9/L"
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"result3\">Platelets</td></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:55e14a73-654e-4749-b13e-3cc53bd1d77e"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "572411db-ddfe-4f8e-a8b8-5fb70d958e5d",
+    "identifier": [
+     {
+      "system": "urn:uuid:7c0704bb-9c40-41b5-9c7d-26b2d59e234f",
+      "value": "urn:uuid:7c0704bb-9c40-41b5-9c7d-26b2d59e234f"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "4544-3",
+       "display": "Hematocrit"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 35.3,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "A",
+        "display": "Abnormal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 34.9,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      },
+      "high": {
+       "value": 44.5,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><td id=\"result4\">Hematocrit</td></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:572411db-ddfe-4f8e-a8b8-5fb70d958e5d"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "488c8e8f-173a-4f6a-a344-cf7a15dd50ca",
+    "identifier": [
+     {
+      "system": "urn:uuid:bccd6fc9-0c7f-455e-8616-923ed0d04d09",
+      "value": "urn:uuid:bccd6fc9-0c7f-455e-8616-923ed0d04d09"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "789-8",
+       "display": "Erythrocytes"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2013-03-11T08:30:00-08:00",
+    "valueQuantity": {
+     "value": 4.21,
+     "unit": "10*12/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*12/L"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "low": {
+       "value": 3.9,
+       "unit": "10*12/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*12/L"
+      },
+      "high": {
+       "value": 5.03,
+       "unit": "10*12/L",
+       "system": "http://unitsofmeasure.org",
+       "code": "10*12/L"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:488c8e8f-173a-4f6a-a344-cf7a15dd50ca"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "9a3a1709-9665-47a7-86da-c54d10fd3631",
+    "identifier": [
+     {
+      "system": "urn:uuid:122ed3ae-6d9e-43d0-bfa2-434ea34b1426",
+      "value": "urn:uuid:122ed3ae-6d9e-43d0-bfa2-434ea34b1426"
+     }
+    ],
+    "status": "registered",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "166312007",
+       "display": "Blood chemistry"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2008-03-20T09:30:00-08:00",
+    "result": [
+     {
+      "reference": "urn:uuid:18a30e55-7b00-4c52-a24c-c38095addf02",
+      "display": "Urea nitrogen, Serum"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9a3a1709-9665-47a7-86da-c54d10fd3631"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "18a30e55-7b00-4c52-a24c-c38095addf02",
+    "identifier": [
+     {
+      "system": "urn:uuid:aed821af-3330-4138-97f0-e84dfe5f3c35",
+      "value": "urn:uuid:aed821af-3330-4138-97f0-e84dfe5f3c35"
+     }
+    ],
+    "status": "registered",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3094-0",
+       "display": "Urea nitrogen, Serum"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "effectiveDateTime": "2008-03-20T09:30:00-08:00",
+    "dataAbsentReason": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+       "code": "unknown"
+      }
+     ]
+    }
+   },
+   "fullUrl": "urn:uuid:18a30e55-7b00-4c52-a24c-c38095addf02"
+  },
+  {
+   "resource": {
+    "resourceType": "Goal",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-goal"
+     ]
+    },
+    "id": "12a076fe-8351-4165-9c97-9391f53c6872",
+    "identifier": [
+     {
+      "system": "urn:uuid:9b56c25d-9104-45ee-9fa4-e0f3afaa01c1",
+      "value": "urn:uuid:9b56c25d-9104-45ee-9fa4-e0f3afaa01c1"
+     }
+    ],
+    "lifecycleStatus": "active",
+    "description": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "45735-8",
+       "display": "Weight loss"
+      }
+     ],
+     "text": "Weight loss"
+    },
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "expressedBy": {
+     "reference": "urn:uuid:9d16a9a6-a8d1-47fc-bdb2-fb26f9e8e293"
+    },
+    "priority": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "394848005",
+       "display": "Normal priority"
+      }
+     ],
+     "text": "Normal priority"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Care Goal: Weight loss from baseline weight 10%</p></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:12a076fe-8351-4165-9c97-9391f53c6872"
+  },
+  {
+   "resource": {
+    "resourceType": "Location",
+    "id": "38fbf5bc-a524-41c4-97bd-6e9828bd448e",
+    "status": "active",
+    "mode": "instance",
+    "name": "Good Health Clinic",
+    "address": {
+     "line": [
+      "21 North Ave"
+     ],
+     "city": "Burlington",
+     "state": "MA",
+     "postalCode": "02368",
+     "country": "USA"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.540.1.113883.19.2",
+      "value": "2.16.540.1.113883.19.2"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:38fbf5bc-a524-41c4-97bd-6e9828bd448e"
+  },
+  {
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "46a2656a-97ed-48f1-abfc-d9505b1081e9",
+    "identifier": [
+     {
+      "value": "2.16.840.1.113883.19:9937012"
+     }
+    ],
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB",
+     "display": "ambulatory"
+    },
+    "type": [
+     {
+      "coding": [
+       {
+        "code": "99213",
+        "system": "http://www.ama-assn.org/go/cpt",
+        "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+       }
+      ],
+      "text": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+     }
+    ],
+    "period": {
+     "start": "2005-03-29",
+     "end": "2005-03-29"
+    },
+    "location": [
+     {
+      "location": {
+       "reference": "urn:uuid:38fbf5bc-a524-41c4-97bd-6e9828bd448e",
+       "display": "Good Health Clinic"
+      },
+      "status": "completed"
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    }
+   },
+   "fullUrl": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "ca30e63b-78ca-4364-a979-bf4d95be1f8d",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "51848-0",
+       "display": "Assessment"
+      }
+     ],
+     "text": "Assessment"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "UmVjdXJyZW50IEdJIGJsZWVkIG9mIHVua25vd24gZXRpb2xvZ3k7IGh5cG90ZW5zaW9uIHBlcmhhcHMgc2Vjb25kYXJ5IHRvIHRoaXMgYnV0IGFzIGxpa2VseSBzZWNvbmRhcnkgdG8gcG9seXBoYXJtYWN5LgpBY3V0ZSBvbiBjaHJvbmljIGFuZW1pYSBzZWNvbmRhcnkgdG8gIzEuCkF6b3RlbWlhLCBhY3V0ZSByZW5hbCBmYWlsdXJlIHdpdGggdm9sdW1lIGxvc3Mgc2Vjb25kYXJ5IHRvICMxLgpIeXBlcmthbGVtaWEgc2Vjb25kYXJ5IHRvICMzIGFuZCBvbiBBQ0UgYW5kIEsrIHN1cHBsZW1lbnQuCk90aGVyIGNocm9uaWMgZGlhZ25vc2VzIGFzIG5vdGVkIGFib3ZlLCBjdXJyZW50bHkgc3RhYmxlLg=="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PG9sPjxsaT5SZWN1cnJlbnQgR0kgYmxlZWQgb2YgdW5rbm93biBldGlvbG9neTsgaHlwb3RlbnNpb24gcGVyaGFwcyBzZWNvbmRhcnkgdG8gdGhpcyBidXQgYXMgbGlrZWx5IHNlY29uZGFyeSB0byBwb2x5cGhhcm1hY3kuPC9saT48bGk+QWN1dGUgb24gY2hyb25pYyBhbmVtaWEgc2Vjb25kYXJ5IHRvICMxLjwvbGk+PGxpPkF6b3RlbWlhLCBhY3V0ZSByZW5hbCBmYWlsdXJlIHdpdGggdm9sdW1lIGxvc3Mgc2Vjb25kYXJ5IHRvICMxLjwvbGk+PGxpPkh5cGVya2FsZW1pYSBzZWNvbmRhcnkgdG8gIzMgYW5kIG9uIEFDRSBhbmQgSysgc3VwcGxlbWVudC48L2xpPjxsaT5PdGhlciBjaHJvbmljIGRpYWdub3NlcyBhcyBub3RlZCBhYm92ZSwgY3VycmVudGx5IHN0YWJsZS48L2xpPjwvb2w+"
+      }
+     }
+    ],
+    "date": "2005-03-29T00:00:00Z",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651",
+      "display": "Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ca30e63b-78ca-4364-a979-bf4d95be1f8d"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "182ad8d4-10bc-4687-9972-b64a60080b71",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29545-1",
+       "display": "Physical Examination"
+      }
+     ],
+     "text": "Physical Examination"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "SEVFTlQ6IEFsbCBub3JtYWwgdG8gZXhhbWluYXRpb24uCkhlYXJ0OiBSUlIsIG5vIG11cm11ci4KVEhPUkFYICYgTFVOR1M6IENsZWFyIHdpdGhvdXQgcmhvbmNoaSBvciB3aGVlemUuCkFCRE9NRU46IE5vIGRpc3RlbnNpb24sIHRlbmRlcm5lc3MsIG9yIGd1YXJkaW5nLCBvYmVzZSwgcG9zIGJvd2VsIHNvdW5kcy4KQkFDSzogTm9ybWFsIHRvIGluc3BlY3Rpb24gYW5kIHBhbHBhdGlvbiwgd2l0aG91dCB0ZW5kZXJuZXNzOyBubyBwcmVzYWNyYWwgZWRlbWEuCkVYVFJFTUlUSUVTOiBEb3VnaHkgZWRlbWEgYmlsYXRlcmFsbHksIGNocm9uaWMgc3Rhc2lzIGNoYW5nZXMsIG5vIGFzeW1tZXRyaWNhbCBzd2VsbGluZy4="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PG9sPjxsaT5IRUVOVDogQWxsIG5vcm1hbCB0byBleGFtaW5hdGlvbi48L2xpPjxsaT5IZWFydDogUlJSLCBubyBtdXJtdXIuPC9saT48bGk+VEhPUkFYICZhbXA7IExVTkdTOiBDbGVhciB3aXRob3V0IHJob25jaGkgb3Igd2hlZXplLjwvbGk+PGxpPkFCRE9NRU46IE5vIGRpc3RlbnNpb24sIHRlbmRlcm5lc3MsIG9yIGd1YXJkaW5nLCBvYmVzZSwgcG9zIGJvd2VsIHNvdW5kcy48L2xpPjxsaT5CQUNLOiBOb3JtYWwgdG8gaW5zcGVjdGlvbiBhbmQgcGFscGF0aW9uLCB3aXRob3V0IHRlbmRlcm5lc3M7IG5vIHByZXNhY3JhbCBlZGVtYS48L2xpPjxsaT5FWFRSRU1JVElFUzogRG91Z2h5IGVkZW1hIGJpbGF0ZXJhbGx5LCBjaHJvbmljIHN0YXNpcyBjaGFuZ2VzLCBubyBhc3ltbWV0cmljYWwgc3dlbGxpbmcuPC9saT48L29sPg=="
+      }
+     }
+    ],
+    "date": "2005-03-29T00:00:00Z",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651",
+      "display": "Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:182ad8d4-10bc-4687-9972-b64a60080b71"
+  },
+  {
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "88e4027b-1ba8-4e77-b49a-00e56a67bf83",
+    "status": "current",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10187-3",
+       "display": "Review of Systems"
+      }
+     ],
+     "text": "Review of Systems"
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category",
+        "code": "clinical-note",
+        "display": "Clinical Note"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:a39662c2-cde0-4cbe-a93d-de7de8c0bae2",
+     "display": "Mr. Adam Frankie Everyman"
+    },
+    "content": [
+     {
+      "attachment": {
+       "contentType": "text/plain",
+       "data": "UGF0aWVudCBkZW5pZXMgcmVjZW50IGhpc3Rvcnkgb2YgZmV2ZXIgb3IgbWFsYWlzZS4gUG9zaXRpdmUgZm9yIHdlYWtuZXNzIGFuZCBzaG9ydG5lc3Mgb2YgYnJlYXRoLiBPbmUgZXBpc29kZSBvZiBtZWxlbmEuIE5vCiAgICAgICAgICAgICAgcmVjZW50IGhlYWRhY2hlcy4gUG9zaXRpdmUgZm9yIG9zdGVvYXJ0aHJpdGlzIGluIGhpcHMsIGtuZWVzIGFuZCBoYW5kcy4="
+      }
+     },
+     {
+      "attachment": {
+       "contentType": "text/html",
+       "data": "PHA+UGF0aWVudCBkZW5pZXMgcmVjZW50IGhpc3Rvcnkgb2YgZmV2ZXIgb3IgbWFsYWlzZS4gUG9zaXRpdmUgZm9yIHdlYWtuZXNzIGFuZCBzaG9ydG5lc3Mgb2YgYnJlYXRoLiBPbmUgZXBpc29kZSBvZiBtZWxlbmEuIE5vCiAgICAgICAgICAgICAgcmVjZW50IGhlYWRhY2hlcy4gUG9zaXRpdmUgZm9yIG9zdGVvYXJ0aHJpdGlzIGluIGhpcHMsIGtuZWVzIGFuZCBoYW5kcy48L3A+"
+      }
+     }
+    ],
+    "date": "2005-03-29T00:00:00Z",
+    "context": {
+     "encounter": [
+      {
+       "reference": "urn:uuid:46a2656a-97ed-48f1-abfc-d9505b1081e9",
+       "display": "Office or other outpatient visit for the evaluation and management of an established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. When using time for code selection, 20-29 minutes of total time is spent on the date of the encounter."
+      }
+     ]
+    },
+    "author": [
+     {
+      "reference": "urn:uuid:1dd1adf9-5fa5-40ff-b81b-c8273dd79651",
+      "display": "Henry Seven"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:88e4027b-1ba8-4e77-b49a-00e56a67bf83"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "75319a06-d179-4797-bf9a-795642aed01b",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "555555555"
+     }
+    ],
+    "name": [
+     {
+      "use": "nickname",
+      "text": "Patricia Patty Primary M.D.",
+      "family": "Primary",
+      "given": [
+       "Patricia",
+       "Patty"
+      ],
+      "suffix": [
+       "M.D."
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(555)-1004",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "1004 Healthcare Drive"
+      ],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "99123",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:75319a06-d179-4797-bf9a-795642aed01b"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "4c9efce6-4b8c-4da3-9614-cd8e191a79bf",
+    "target": [
+     {
+      "reference": "urn:uuid:58b7490e-9f96-4d04-847e-1989845b2d42"
+     }
+    ],
+    "recorded": "1998-05-01T11:45:00-08:00",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:75319a06-d179-4797-bf9a-795642aed01b",
+       "display": "Patricia Patty Primary M.D."
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:4c9efce6-4b8c-4da3-9614-cd8e191a79bf"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19",
+  "value": "999022"
+ },
+ "timestamp": "2005-03-29T17:15:04-05:00"
+}

@@ -1,0 +1,215 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "098c84ad-0c5b-4c7b-bfa8-2ae7741e82a2",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "med-at-bedtime-c-cdar2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:6de2ebab-ff7b-4cf2-bee1-83db41ebd6b7",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:d4735f8b-79a3-4943-95e0-a2cf0dce35ae",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "History of Medication Use"
+        }
+       ],
+       "text": "History of Medication Use"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Instructions</th><th>Dosage</th><th>Effective Dates (start - stop)</th><th>Status</th></tr></thead><tbody><tr id=\"Medication_6\"><td><span id=\"MedicationName_6\">3 ML Insulin Glargine 100 UNT/ML Pen Injector [Lantus]</span></td><td><span id=\"MedicationSig_6\">Administer 40 units at bedtime</span></td><td><span>40 units</span></td><td>Jan-09-2009 -</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b3dd34a3-7ec2-496b-a1be-aa7851cbebbc"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:098c84ad-0c5b-4c7b-bfa8-2ae7741e82a2"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "6de2ebab-ff7b-4cf2-bee1-83db41ebd6b7",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6de2ebab-ff7b-4cf2-bee1-83db41ebd6b7"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "21d0fc94-a8a7-4082-9e83-728e3192b2f9",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:21d0fc94-a8a7-4082-9e83-728e3192b2f9"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "d4735f8b-79a3-4943-95e0-a2cf0dce35ae",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:d4735f8b-79a3-4943-95e0-a2cf0dce35ae"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b3dd34a3-7ec2-496b-a1be-aa7851cbebbc",
+    "identifier": [
+     {
+      "system": "urn:uuid:1310a2d3-f888-4722-b4c4-a3c5911ac7f9",
+      "value": "urn:uuid:1310a2d3-f888-4722-b4c4-a3c5911ac7f9"
+     }
+    ],
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "847232",
+       "display": "3 ML insulin glargine 100 UNT/ML Pen Injector [Lantus]"
+      }
+     ],
+     "text": "3 ML insulin glargine 100 UNT/ML Pen Injector [Lantus]"
+    },
+    "subject": {
+     "reference": "urn:uuid:6de2ebab-ff7b-4cf2-bee1-83db41ebd6b7",
+     "display": "Example Patient"
+    },
+    "effectivePeriod": {
+     "start": "2009-01-09"
+    },
+    "dosage": [
+     {
+      "timing": {
+       "repeat": {
+        "when": [
+         "HS"
+        ]
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38299",
+         "display": "Subcutaneous Route of Administration"
+        }
+       ],
+       "text": "Subcutaneous Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 40,
+         "unit": "[IU]",
+         "system": "http://unitsofmeasure.org",
+         "code": "[IU]"
+        }
+       }
+      ]
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_6\"><td><span id=\"MedicationName_6\">3 ML Insulin Glargine 100 UNT/ML Pen Injector [Lantus]</span></td><td><span id=\"MedicationSig_6\">Administer 40 units at bedtime</span></td><td><span>40 units</span></td><td>Jan-09-2009 -</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:b3dd34a3-7ec2-496b-a1be-aa7851cbebbc"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "med-at-bedtime-c-cdar2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

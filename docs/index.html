@@ -1,0 +1,311 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>13 of 625 clinical facts went missing or moved</title><style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14110f);--ink:light-dark(#1c1613,#f6efe9);--soft:light-dark(#5f544d,#bfb2a8);--line:light-dark(#e2d9d2,#3a322d);--ok:light-dark(#d9cfc7,#4a4039);--bad:light-dark(#d1123f,#ff5478);--warn:light-dark(#f2b705,#f2b705);--code:light-dark(#f8f3ef,#1f1a17)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:1180px;margin:auto;padding:clamp(28px,5vw,64px) max(4vw,16px)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0;max-width:20ch;text-wrap:balance}h2{font-size:28px;line-height:1.15;letter-spacing:-.015em;margin:64px 0 8px}h3{font-size:19px;line-height:1.3;margin:0}
+p{margin:12px 0;max-width:68ch}a{color:inherit;text-underline-offset:3px}.soft,small{color:var(--soft);font-size:14px}
+.warnbox{border:2px solid var(--bad);padding:10px 14px;max-width:none}
+.map{display:flex;flex-wrap:wrap;gap:5px 9px;margin:30px 0 12px}.map span{display:flex;gap:2px}.map i{width:12px;height:22px;background:var(--ok);border-radius:2px}.map a{display:block;width:12px;height:22px;border-radius:2px;background:var(--bad)}.map a:hover,.map a:focus-visible{outline:3px solid var(--ink)}.map .caution{background:var(--warn)}.map .unclear{background:none;border:2px solid var(--soft)}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px}.key b{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:7px;background:var(--ok)}
+article{border-top:2px solid var(--line);padding:26px 0;scroll-margin-top:12px}.tag{display:inline-block;font-size:14px;font-weight:700;padding:1px 9px;border-radius:4px;background:var(--bad);color:light-dark(#fff,#14110f);margin-bottom:8px}.tag.caution{background:var(--warn);color:#1c1613}.tag.unclear{background:none;border:1px solid var(--soft);color:var(--ink);font-weight:500}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}.pair h4{margin:0 0 6px;font-size:14px}pre{margin:0;background:var(--code);padding:13px;overflow:auto;max-height:340px;font:13px/1.5 ui-monospace,Menlo,monospace;border-radius:6px}mark{background:var(--warn);color:#1c1613}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;margin-top:14px}th,td{text-align:left;padding:7px 14px 7px 0;border-bottom:1px solid var(--line)}td+td,th+th{text-align:right;font-variant-numeric:tabular-nums}.hit{color:var(--bad);font-weight:700}
+@media(max-width:760px){.pair{grid-template-columns:minmax(0,1fr)}td,th{padding-right:8px;font-size:14px}}
+</style></head><body><main><h1>13 of 625 clinical facts went missing or moved</h1><p><a href="https://github.com/NurraHealth/ccda-to-fhir">NurraHealth ccda-to-fhir</a> 0.3 converted 56 of HL7’s public example documents. They state 625 checkable facts across 140 medications, allergies, problems and lab results. 612 arrived in place and 13 did not.</p><div class="map"><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i></span><span><i></i></span><span><a class="caution" href="#f0" title="Peanut: negated caution" aria-label="Peanut: negated caution"></a><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><a class="caution" href="#f1" title="No known: Allergy to substance (disorder): none known caution" aria-label="No known: Allergy to substance (disorder): none known caution"></a></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><a class="moved" href="#f2" title="Pneumonia: end misplaced" aria-label="Pneumonia: end misplaced"></a></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><a class="lost" href="#f3" title="penicillin G: severity lost" aria-label="penicillin G: severity lost"></a></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><a class="lost" href="#f4" title="ibuprofen 600 MG Oral Tablet: record lost" aria-label="ibuprofen 600 MG Oral Tablet: record lost"></a></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><a class="lost" href="#f3" title="ALLERGENIC EXTRACT, PENICILLIN: severity lost" aria-label="ALLERGENIC EXTRACT, PENICILLIN: severity lost"></a></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><a class="lost" href="#f5" title="aspirin: severity lost" aria-label="aspirin: severity lost"></a></span><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><a class="caution" href="#f6" title="Pneumonia: onset caution" aria-label="Pneumonia: onset caution"></a></span><span><i></i><i></i><a class="caution" href="#f7" title="Asthma: onset caution" aria-label="Asthma: onset caution"></a></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><a class="moved" href="#f2" title="Pneumonia: end misplaced" aria-label="Pneumonia: end misplaced"></a></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><a class="moved" href="#f2" title="Pneumonia: end misplaced" aria-label="Pneumonia: end misplaced"></a></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><a class="moved" href="#f2" title="Pneumonia: end misplaced" aria-label="Pneumonia: end misplaced"></a></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><a class="lost" href="#f8" title="Below Knee Amputation Status: code lost" aria-label="Below Knee Amputation Status: code lost"></a><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><a class="changed" href="#f9" title="diphenhydrAMINE hydrochloride 5 mg, lidocaine 50 mg, aluminum &amp; magnesium hydroxide-simethicone 80-80-8 mg/mL SUSP 1.6667 mL: name changed" aria-label="diphenhydrAMINE hydrochloride 5 mg, lidocaine 50 mg, aluminum &amp; magnesium hydroxide-simethicone 80-80-8 mg/mL SUSP 1.6667 mL: name changed"></a><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i></span><span><i></i><a class="lost" href="#f10" title="4 ML bevacizumab 25 MG/ML Injection: start lost" aria-label="4 ML bevacizumab 25 MG/ML Injection: start lost"></a><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i></span><span><i></i></span><span><i></i><i></i><a class="unclear" href="#f11" title="aspirin 81 MG Oral Tablet: status unclear" aria-label="aspirin 81 MG Oral Tablet: status unclear"></a><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><a class="moved" href="#f12" title="Acute pharyngitis: end misplaced" aria-label="Acute pharyngitis: end misplaced"></a></span><span><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><a class="lost" href="#f8" title="Below Knee Amputation Status: code lost" aria-label="Below Knee Amputation Status: code lost"></a><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="key"><span><b></b>In place</span><span><b style="background:var(--bad)"></b>Lost, changed or misplaced</span><span><b style="background:var(--warn)"></b>Follows the guide but easy to misread</span></div><p class="soft">Each bar is one fact the source states. Bars that touch belong to the same record. Select a coloured one to see it.</p><h2>What went wrong</h2><article id="f4"><span class="tag lost">Lost · high severity</span><h3>ibuprofen 600 MG Oral Tablet: whole record</h3><p>The source says <strong>ibuprofen 600 MG Oral Tablet</strong>. The output has <strong>no matching resource</strong>.</p><p>The whole record is missing from the output.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>&lt;!-- Medications should be specified at a level corresponding to prescription when possible, such as 600mg oral tablet (non-branded)--&gt;
+<mark>&lt;code code=&quot;197806&quot; displayName=&quot;ibuprofen 600 MG Oral Tablet&quot; codeSystem=&quot;2.16.840.1.113883.6.88&quot; codeSystemName=&quot;RxNorm&quot;&gt;</mark>
+  &lt;originalText&gt;
+    &lt;reference value=&quot;#MedicationName_0&quot;/&gt;
+  &lt;/originalText&gt;
+&lt;/code&gt;</pre></div><div><h4>FHIR output</h4><pre>Nothing in the Bundle matches this record.</pre></div></div><small>discharge-summary.xml:848</small></article><article id="f9"><span class="tag changed">Changed · high severity</span><h3>diphenhydrAMINE hydrochloride 5 mg, lidocaine 50 mg, aluminum &amp; magnesium hydroxide-simethicone 80-80-8 mg/mL SUSP 1.6667 mL: name</h3><p>The source says <strong>diphenhydrAMINE hydrochloride 5 mg, lidocaine 50 mg, aluminum &amp; magnesium hydroxide-simethicone 80-80-8 mg/mL SUSP 1.6667 mL</strong>. The output has <strong>Medication information not provided</strong>.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>&lt;!-- The element SHOULD contain the name of the medication. --&gt;
+<mark>&lt;name&gt;diphenhydrAMINE hydrochloride 5 mg, lidocaine 50 mg, aluminum &amp;amp; magnesium hydroxide-simethicone 80-80-8 mg/mL SUSP 1.6667 mL&lt;/name&gt;</mark>
+&lt;!-- This code represents the pharmaceutical dose form (e.g., tablet, capsule, liquid) and SHOULD be present, if not implied by the product.
+    It MAY be present if implied by the product.
+    The value of this code may affect the units used in the substance administration quantity element. --&gt;
+&lt;pharm:formCode code=&quot;385023001&quot; codeSystem=&quot;2.16.840.1.113883.6.96&quot; codeSystemName=&quot;SNOMED CT&quot; displayName=&quot;Oral solution&quot; /&gt;</pre></div><div><h4>FHIR output</h4><pre>MedicationRequest
+{
+  &quot;medicationCodeableConcept&quot;: {
+    &quot;extension&quot;: [
+      {
+        &quot;url&quot;: &quot;http://hl7.org/fhir/StructureDefinition/data-absent-reason&quot;,
+        &quot;valueCode&quot;: &quot;unknown&quot;
+      }
+    ],
+    &quot;text&quot;: &quot;Medication information not provided&quot;
+  }
+}</pre></div></div><small>drug-mixture-c-cdar2-1.xml:66</small></article><article id="f8"><span class="tag lost">Lost · high severity</span><h3>Below Knee Amputation Status: code</h3><p>The source says <strong>Below Knee Amputation Status (V49.75)</strong>. The output has <strong>text only: code=None code_system=None code_system_name=None code_system_version=None display_name=None original_text=ED(media_type=None, language=None, charset=</strong>.</p><p>The name survives but the code does not.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>&lt;!-- This is a SNOMED code as the primary vocabulary for problem lists. It would be preferable to have a SNOMED code but no direct translation is available here. --&gt;
+<mark>&lt;value xsi:type=&quot;CD&quot; nullFlavor=&quot;OTH&quot;&gt;</mark>
+  &lt;originalText&gt;
+    &lt;reference value=&quot;#ProblemDescription14&quot; /&gt;
+  &lt;/originalText&gt;
+  &lt;translation xsi:type=&quot;CD&quot; code=&quot;V49.75&quot; codeSystem=&quot;2.16.840.1.113883.6.103&quot; codeSystemName=&quot;ICD-9&quot; displayName=&quot;Below Knee Amputation Status&quot; /&gt;</pre></div><div><h4>FHIR output</h4><pre>Condition
+{
+  &quot;code&quot;: {
+    &quot;text&quot;: &quot;code=None code_system=None code_system_name=None code_system_version=None display_name=None original_text=ED(media_type=None, language=None, charset=None, compression=None, representation=None, value=None, reference=TEL(value=&#x27;#ProblemDescription14&#x27;, use=None, use_period=None, null_flavor=None)) translation=[CD(code=&#x27;V49.75&#x27;, code_system=&#x27;2.16.840.1.113883.6.103&#x27;, code_system_name=&#x27;ICD-9&#x27;, code_system_version=None, display_name=&#x27;Below Knee Amputation Status&#x27;, original_text=None, translation=None, qualifier=None, null_flavor=None)] qualifier=None null_flavor=&#x27;OTH&#x27;&quot;
+  }
+}</pre></div></div><small>problems-in-empty-c-cda-2-1-c-cdar2-1.xml:612, problem-targetsitecode-qualifier-c-cdar2-1.xml:71</small></article><article id="f3"><span class="tag lost">Lost · medium severity</span><h3>penicillin G: severity</h3><p>The source says <strong>Moderate to severe</strong>. The output has <strong>absent</strong>.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>        &lt;statusCode code=&quot;completed&quot;/&gt;
+<mark>        &lt;value xsi:type=&quot;CD&quot; code=&quot;371924009&quot; displayName=&quot;Moderate to severe&quot; codeSystem=&quot;2.16.840.1.113883.6.96&quot; codeSystemName=&quot;SNOMED CT&quot;/&gt;</mark>
+      &lt;/observation&gt;
+    &lt;/entryRelationship&gt;
+  &lt;/observation&gt;
+&lt;/entryRelationship&gt;</pre></div><div><h4>FHIR output</h4><pre>AllergyIntolerance
+{
+  &quot;reaction&quot;: [
+    {
+      &quot;manifestation&quot;: [
+        {
+          &quot;coding&quot;: [
+            {
+              &quot;system&quot;: &quot;http://snomed.info/sct&quot;,
+              &quot;code&quot;: &quot;73879007&quot;,
+              &quot;display&quot;: &quot;Nausea&quot;
+            }
+          ],
+          &quot;text&quot;: &quot;Nausea&quot;
+        }
+      ],
+      &quot;onset&quot;: &quot;2007-05-01&quot;
+    }
+  ]
+}</pre></div></div><small>discharge-summary.xml:571, history-and-physical.xml:429</small></article><article id="f5"><span class="tag lost">Lost · medium severity</span><h3>aspirin: severity</h3><p>The source says <strong>Mild to moderate</strong>. The output has <strong>absent</strong>.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>        &lt;statusCode code=&quot;completed&quot;/&gt;
+<mark>        &lt;value xsi:type=&quot;CD&quot; code=&quot;371923003&quot; displayName=&quot;Mild to moderate&quot; codeSystem=&quot;2.16.840.1.113883.6.96&quot; codeSystemName=&quot;SNOMED CT&quot;/&gt;</mark>
+      &lt;/observation&gt;
+    &lt;/entryRelationship&gt;
+  &lt;/observation&gt;
+&lt;/entryRelationship&gt;</pre></div><div><h4>FHIR output</h4><pre>AllergyIntolerance
+{
+  &quot;reaction&quot;: [
+    {
+      &quot;manifestation&quot;: [
+        {
+          &quot;coding&quot;: [
+            {
+              &quot;system&quot;: &quot;http://snomed.info/sct&quot;,
+              &quot;code&quot;: &quot;247472004&quot;,
+              &quot;display&quot;: &quot;Wheal&quot;
+            }
+          ],
+          &quot;text&quot;: &quot;Wheal&quot;
+        }
+      ],
+      &quot;onset&quot;: &quot;2008-05-01&quot;
+    }
+  ]
+}</pre></div></div><small>history-and-physical.xml:569</small></article><article id="f10"><span class="tag lost">Lost · medium severity</span><h3>4 ML bevacizumab 25 MG/ML Injection: start</h3><p>The source says <strong>20180215</strong>. The output has <strong>absent</strong>.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>as an example scheduled for a future date relative to the date of the encounter.  --&gt;
+<mark>        &lt;effectiveTime value = &quot;20180215&quot; /&gt;</mark>
+        &lt;routeCode code=&quot;C38276&quot;
+            codeSystem=&quot;2.16.840.1.113883.3.26.1.1&quot;
+            codeSystemName=&quot;NCI Thesaurus&quot;
+            displayName=&quot;Intravenous Route of Administration&quot;/&gt;</pre></div><div><h4>FHIR output</h4><pre>MedicationRequest
+{
+  &quot;status&quot;: &quot;active&quot;,
+  &quot;dosageInstruction&quot;: [
+    {
+      &quot;route&quot;: {
+        &quot;coding&quot;: [
+          {
+            &quot;system&quot;: &quot;http://ncimeta.nci.nih.gov&quot;,
+            &quot;code&quot;: &quot;C38276&quot;,
+            &quot;display&quot;: &quot;Intravenous Route of Administration&quot;
+          }
+        ],
+        &quot;text&quot;: &quot;Intravenous Route of Administration&quot;
+      },
+      &quot;doseAndRate&quot;: [
+        {
+          &quot;doseQuantity&quot;: {
+            &quot;value&quot;: 5,
+            &quot;unit&quot;: &quot;mg/kg&quot;,
+            &quot;system&quot;: &quot;http://unitsofmeasure.org&quot;,
+            &quot;code&quot;: &quot;mg/kg&quot;
+          }
+        }
+      ]
+    }
+  ]
+}</pre></div></div><small>med-relative-dose-iv-drug-c-cda2-1.xml:61</small></article><article id="f2"><span class="tag moved">Misplaced · low severity</span><h3>Pneumonia: end</h3><p>The source says <strong>19980316</strong>. The output has <strong>1998-03-16, in another field</strong>.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>  &lt;!-- The high value reflects when the problem was known to be resolved --&gt;
+<mark>  &lt;high value=&quot;19980316&quot;/&gt;</mark>
+&lt;/effectiveTime&gt;
+&lt;value xsi:type=&quot;CD&quot; code=&quot;233604007&quot; codeSystem=&quot;2.16.840.1.113883.6.96&quot; displayName=&quot;Pneumonia&quot;&gt;
+  &lt;qualifier&gt;
+    &lt;name code=&quot;363698007&quot; displayName=&quot;Finding site&quot;/&gt;</pre></div><div><h4>FHIR output</h4><pre>Condition
+{
+  &quot;onsetPeriod&quot;: {
+    &quot;start&quot;: &quot;1998-03-10&quot;,
+    &quot;end&quot;: &quot;1998-03-16&quot;
+  },
+  &quot;clinicalStatus&quot;: {
+    &quot;coding&quot;: [
+      {
+        &quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/condition-clinical&quot;,
+        &quot;code&quot;: &quot;resolved&quot;,
+        &quot;display&quot;: &quot;Resolved&quot;
+      }
+    ]
+  }
+}</pre></div></div><small>consultation-note.xml:1545, progress-note.xml:1285, referral-note.xml:2361, transfer-summary.xml:3883</small></article><article id="f12"><span class="tag moved">Misplaced · low severity</span><h3>Acute pharyngitis: end</h3><p>The source says <strong>20140405235959-0500</strong>. The output has <strong>2014-04-05T23:59:59-05:00, in another field</strong>.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>  &lt;!-- This reflects a common confusion point since people often consider dates to include the day at the boundary, but this ia RIM-related boundary constraint--&gt;
+<mark>  &lt;high value=&quot;20140405235959-0500&quot;/&gt;</mark>
+&lt;/effectiveTime&gt;
+&lt;!-- This is a SNOMED code as the primary vocabulary for problem lists--&gt;
+&lt;value xsi:type=&quot;CD&quot; code=&quot;363746003&quot; codeSystem=&quot;2.16.840.1.113883.6.96&quot; codeSystemName=&quot;SNOMED CT&quot; displayName=&quot;Acute pharyngitis&quot;&gt;
+  &lt;originalText&gt;</pre></div><div><h4>FHIR output</h4><pre>Condition
+{
+  &quot;onsetPeriod&quot;: {
+    &quot;start&quot;: &quot;2014-04-02&quot;,
+    &quot;end&quot;: &quot;2014-04-05T23:59:59-05:00&quot;
+  },
+  &quot;clinicalStatus&quot;: {
+    &quot;coding&quot;: [
+      {
+        &quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/condition-clinical&quot;,
+        &quot;code&quot;: &quot;resolved&quot;,
+        &quot;display&quot;: &quot;Resolved&quot;
+      }
+    ]
+  }
+}</pre></div></div><small>resolved-problem-c-cda2-1.xml:77</small></article><h2>Worth knowing</h2><p>These are not counted as errors.</p><article id="f0"><span class="tag caution">Caution</span><h3>Peanut: negated</h3><p>The source says <strong>patient does NOT have this</strong>. The output has <strong>active, confirmed; negative only in an extension</strong>.</p><p>HL7&#x27;s guide allows this, but a client that does not read the extension sees an ordinary, current allergy.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>&lt;!-- negationInd is used here as valueNegationInd - the substance allergy--&gt;
+<mark>&lt;observation classCode=&quot;OBS&quot; moodCode=&quot;EVN&quot; negationInd=&quot;true&quot;&gt;</mark>
+    &lt;!-- allergy observation template --&gt;
+    &lt;templateId root=&quot;2.16.840.1.113883.10.20.22.4.7&quot;/&gt;
+    &lt;templateId root=&quot;2.16.840.1.113883.10.20.22.4.7&quot; extension=&quot;2014-06-09&quot;/&gt;
+    &lt;id root=&quot;55ac1612-2d3f-4084-b687-0997446cabad&quot;/&gt;</pre></div><div><h4>FHIR output</h4><pre>AllergyIntolerance
+{
+  &quot;clinicalStatus&quot;: {
+    &quot;coding&quot;: [
+      {
+        &quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical&quot;,
+        &quot;code&quot;: &quot;active&quot;,
+        &quot;display&quot;: &quot;Active&quot;
+      }
+    ]
+  },
+  &quot;verificationStatus&quot;: {
+    &quot;coding&quot;: [
+      {
+        &quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/allergyintolerance-verification&quot;,
+        &quot;code&quot;: &quot;confirmed&quot;
+      }
+    ]
+  },
+  &quot;extension&quot;: [
+    {
+      &quot;url&quot;: &quot;http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk&quot;,
+      &quot;extension&quot;: [
+        {
+          &quot;url&quot;: &quot;substance&quot;,
+          &quot;valueCodeableConcept&quot;: {
+            &quot;coding&quot;: [
+              {
+                &quot;system&quot;: &quot;http://snomed.info/sct&quot;,
+                &quot;code&quot;: &quot;762952008&quot;,
+                &quot;display&quot;: &quot;Peanut&quot;
+              }
+            ],
+            &quot;text&quot;: &quot;Peanut&quot;
+          }
+        },
+        {
+          &quot;url&quot;: &quot;exposureRisk&quot;,
+          &quot;valueCodeableConcept&quot;: {
+            &quot;coding&quot;: [
+              {
+                &quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/allerg-intol-substance-exp-risk&quot;,
+                &quot;code&quot;: &quot;no-known-reaction-risk&quot;,
+                &quot;display&quot;: &quot;No Known Reaction Risk&quot;
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}</pre></div></div><small>not-allergic-to-peanuts-c-cdar2-1.xml:57</small></article><article id="f1"><span class="tag caution">Caution</span><h3>No known: Allergy to substance (disorder): none known</h3><p>The source says <strong>No known: Allergy to substance (disorder)</strong>. The output has <strong>active, confirmed; negative only in an extension</strong>.</p><p>HL7&#x27;s guide allows this, but a client that does not read the extension sees an ordinary, current allergy.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>&lt;!-- The use of negationInd corresponds with the newer Observation.valueNegationInd --&gt;
+<mark>&lt;observation classCode=&quot;OBS&quot; moodCode=&quot;EVN&quot; negationInd=&quot;true&quot;&gt;</mark>
+  &lt;!-- allergy - intolerance observation template --&gt;
+  &lt;templateId root=&quot;2.16.840.1.113883.10.20.22.4.7&quot; extension=&quot;2014-06-09&quot;/&gt;
+  &lt;id root=&quot;4adc1020-7b14-11db-9fe1-0800200c9a66&quot;/&gt;
+  &lt;code code=&quot;ASSERTION&quot; codeSystem=&quot;2.16.840.1.113883.5.4&quot;/&gt;</pre></div><div><h4>FHIR output</h4><pre>AllergyIntolerance
+{
+  &quot;clinicalStatus&quot;: {
+    &quot;coding&quot;: [
+      {
+        &quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical&quot;,
+        &quot;code&quot;: &quot;active&quot;,
+        &quot;display&quot;: &quot;Active&quot;
+      }
+    ]
+  },
+  &quot;verificationStatus&quot;: {
+    &quot;coding&quot;: [
+      {
+        &quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/allergyintolerance-verification&quot;,
+        &quot;code&quot;: &quot;confirmed&quot;
+      }
+    ]
+  },
+  &quot;extension&quot;: [
+    {
+      &quot;url&quot;: &quot;http://hl7.org/fhir/StructureDefinition/allergyintolerance-substanceExposureRisk&quot;,
+      &quot;extension&quot;: [
+        {
+          &quot;url&quot;: &quot;substance&quot;,
+          &quot;valueCodeableConcept&quot;: {
+            &quot;coding&quot;: [
+              {
+                &quot;system&quot;: &quot;http://snomed.info/sct&quot;,
+                &quot;code&quot;: &quot;105590001&quot;,
+                &quot;display&quot;: &quot;Substance&quot;
+              }
+            ],
+            &quot;text&quot;: &quot;Substance&quot;
+          }
+        },
+        {
+          &quot;url&quot;: &quot;exposureRisk&quot;,
+          &quot;valueCodeableConcept&quot;: {
+            &quot;coding&quot;: [
+              {
+                &quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/allerg-intol-substance-exp-risk&quot;,
+                &quot;code&quot;: &quot;no-known-reaction-risk&quot;,
+                &quot;display&quot;: &quot;No Known Reaction Risk&quot;
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}</pre></div></div><small>ccd.xml:461</small></article><article id="f6"><span class="tag caution">Caution</span><h3>Pneumonia: onset</h3><p>The source says <strong>20080103</strong>. The output has <strong>onset age 57</strong>.</p><p>FHIR stores one kind of onset. The age was kept and the date dropped.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>&lt;effectiveTime&gt;
+<mark>  &lt;low value=&quot;20080103&quot;/&gt;</mark>
+&lt;/effectiveTime&gt;
+&lt;value xsi:type=&quot;CD&quot; code=&quot;233604007&quot; codeSystem=&quot;2.16.840.1.113883.6.96&quot; displayName=&quot;Pneumonia&quot;/&gt;
+
+&lt;entryRelationship typeCode=&quot;SUBJ&quot; inversionInd=&quot;true&quot;&gt;</pre></div><div><h4>FHIR output</h4><pre>Condition
+{
+  &quot;onsetAge&quot;: {
+    &quot;value&quot;: 57,
+    &quot;unit&quot;: &quot;year&quot;,
+    &quot;system&quot;: &quot;http://unitsofmeasure.org&quot;,
+    &quot;code&quot;: &quot;a&quot;
+  }
+}</pre></div></div><small>history-and-physical.xml:1387</small></article><article id="f7"><span class="tag caution">Caution</span><h3>Asthma: onset</h3><p>The source says <strong>20070103</strong>. The output has <strong>onset age 57</strong>.</p><p>FHIR stores one kind of onset. The age was kept and the date dropped.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>&lt;effectiveTime&gt;
+<mark>  &lt;low value=&quot;20070103&quot;/&gt;</mark>
+&lt;/effectiveTime&gt;
+&lt;value xsi:type=&quot;CD&quot; code=&quot;195967001&quot; codeSystem=&quot;2.16.840.1.113883.6.96&quot; displayName=&quot;Asthma&quot;/&gt;
+
+&lt;entryRelationship typeCode=&quot;SUBJ&quot; inversionInd=&quot;true&quot;&gt;</pre></div><div><h4>FHIR output</h4><pre>Condition
+{
+  &quot;onsetAge&quot;: {
+    &quot;value&quot;: 57,
+    &quot;unit&quot;: &quot;year&quot;,
+    &quot;system&quot;: &quot;http://unitsofmeasure.org&quot;,
+    &quot;code&quot;: &quot;a&quot;
+  }
+}</pre></div></div><small>history-and-physical.xml:1439</small></article><article id="f11"><span class="tag unclear">Unclear</span><h3>aspirin 81 MG Oral Tablet: status</h3><p>The source says <strong>completed</strong>. The output has <strong>active</strong>.</p><p>The source says completed but gives no past end date.</p><div class="pair"><div><h4>Source C-CDA</h4><pre>&lt;/text&gt;
+<mark>&lt;statusCode code=&quot;completed&quot;/&gt;</mark>
+&lt;!-- This is a one-time administration, so low and high times are not used --&gt;
+&lt;!-- It is xsi:type = &quot;TS&quot;, but that cannot be explicitly declared given the base CDA schema --&gt;
+&lt;!-- This format was determined as appropriate in San Antonio meeting, January 2014 --&gt;
+&lt;!-- See DSTU 423 of C-CDA 1.1 for more information http://www.hl7.org/dstucomments/showdetail_comment.cfm?commentid=423 --&gt;</pre></div><div><h4>FHIR output</h4><pre>MedicationStatement
+{
+  &quot;status&quot;: &quot;active&quot;
+}</pre></div></div><small>single-administration-of-medication-at-single-point-in-time-c-cda2-1.xml:55</small></article><h2>Every field checked</h2><div class="scroll"><table><thead><tr><th>Field</th><th>Facts</th><th>In place</th><th>Problems</th></tr></thead><tbody><tr><td>allergy code</td><td>21</td><td>21</td><td>0</td></tr><tr><td>allergy negated</td><td>1</td><td>1</td><td>0</td></tr><tr><td>allergy none known</td><td>5</td><td>5</td><td>0</td></tr><tr><td>allergy onset</td><td>17</td><td>17</td><td>0</td></tr><tr><td>allergy reaction</td><td>21</td><td>21</td><td>0</td></tr><tr><td>allergy severity</td><td>21</td><td>18</td><td class=hit>3</td></tr><tr><td>allergy status</td><td>20</td><td>20</td><td>0</td></tr><tr><td>medication as needed</td><td>4</td><td>4</td><td>0</td></tr><tr><td>medication code</td><td>22</td><td>22</td><td>0</td></tr><tr><td>medication dose</td><td>21</td><td>21</td><td>0</td></tr><tr><td>medication end</td><td>6</td><td>6</td><td>0</td></tr><tr><td>medication frequency</td><td>19</td><td>19</td><td>0</td></tr><tr><td>medication name</td><td>1</td><td>0</td><td class=hit>1</td></tr><tr><td>medication negated</td><td>1</td><td>1</td><td>0</td></tr><tr><td>medication none known</td><td>5</td><td>5</td><td>0</td></tr><tr><td>medication record</td><td>1</td><td>0</td><td class=hit>1</td></tr><tr><td>medication route</td><td>19</td><td>19</td><td>0</td></tr><tr><td>medication start</td><td>23</td><td>22</td><td class=hit>1</td></tr><tr><td>medication status</td><td>23</td><td>22</td><td>0</td></tr><tr><td>medication timing event</td><td>1</td><td>1</td><td>0</td></tr><tr><td>problem code</td><td>29</td><td>27</td><td class=hit>2</td></tr><tr><td>problem end</td><td>5</td><td>0</td><td class=hit>5</td></tr><tr><td>problem negated</td><td>1</td><td>1</td><td>0</td></tr><tr><td>problem none known</td><td>3</td><td>3</td><td>0</td></tr><tr><td>problem onset</td><td>28</td><td>28</td><td>0</td></tr><tr><td>problem status</td><td>28</td><td>28</td><td>0</td></tr><tr><td>result code</td><td>52</td><td>52</td><td>0</td></tr><tr><td>result interpretation</td><td>43</td><td>43</td><td>0</td></tr><tr><td>result reference range</td><td>37</td><td>37</td><td>0</td></tr><tr><td>result status</td><td>52</td><td>52</td><td>0</td></tr><tr><td>result time</td><td>52</td><td>52</td><td>0</td></tr><tr><td>result value</td><td>44</td><td>44</td><td>0</td></tr></tbody></table></div><h2>Refused documents</h2><p>The converter stopped with an error on these. A clear refusal is safer than silent loss, so they are not counted above.</p><ul><li>free-text-allergy-to-clinical-trial-drug-c-cda2-1.xml: Value error, Allergy Concern Act (2.16.840.1.113883.10.20.22.4.30): effectiveTime SHALL contain low when statusCode=&#x27;active&#x27; (CONF:1198-7504) [type=value_error, input_value={&#x27;class_code&#x27;: &#x27;ACT&#x27;, &#x27;mo...=None, organizer=None)]}, input_type=dict]</li></ul><h2>Limits</h2><p>These are teaching examples, not real patient records, so the percentage does not predict how a converter performs in production. A record that is missing altogether counts as one lost fact. Only coded entries for four record types are read. Narrative text, procedures, immunisations and vital signs are not checked.</p><p class="soft">Records: HL7 C-CDA-Examples, commit ad5007abd9, CC0. ccda-lossbench 0.1.0.</p></main></body></html>

@@ -1,0 +1,7868 @@
+{
+ "tool": "0.1.0",
+ "converter": {
+  "key": "nurra",
+  "name": "NurraHealth ccda-to-fhir",
+  "version": "0.3",
+  "url": "https://github.com/NurraHealth/ccda-to-fhir"
+ },
+ "corpus": {
+  "source": "https://github.com/HL7/C-CDA-Examples",
+  "commit": "ad5007abd912a45bbd04ce96e871c70954c2b2c2",
+  "license": "CC0-1.0"
+ },
+ "documents": [
+  {
+   "file": "allergy-to-food-egg-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to food egg/Allergy to food egg(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "Eggs (edible)",
+     "line": 75,
+     "end": 166,
+     "resource": "AllergyIntolerance/2f0775ff-60b4-4517-8a34-b99548149272",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Eggs (edible) (102263004)",
+       "found": "Eggs (edible)",
+       "line": 126,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 54,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "1998",
+       "found": "1998",
+       "line": 88,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheal",
+       "found": "Wheal",
+       "line": 149,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Moderate",
+       "found": "moderate",
+       "line": 161,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "allergy-to-specific-substance-latex-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to latex/Allergy to specific substance latex(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "Latex",
+     "line": 75,
+     "end": 152,
+     "resource": "AllergyIntolerance/5806bad1-7503-4e82-abe4-a31d457df637",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Latex (111088007)",
+       "found": "Latex",
+       "line": 113,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 54,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140103",
+       "found": "2014-01-03",
+       "line": 88,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Anaphylaxis",
+       "found": "Anaphylaxis",
+       "line": 135,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Severe",
+       "found": "severe",
+       "line": 147,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "allergy-to-specific-drug-codeine-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to specific drug Codeine/Allergy to specific drug Codeine(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 7,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "codeine",
+     "line": 123,
+     "end": 274,
+     "resource": "AllergyIntolerance/099c57ae-5d45-4f81-99de-718d8b5d6397",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "codeine (2670)",
+       "found": "codeine",
+       "line": 188,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 99,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20100315",
+       "found": "2010-03-15",
+       "line": 134,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Nausea",
+       "found": "Nausea",
+       "line": 210,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Nausea",
+       "found": "Nausea",
+       "line": 250,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Severe",
+       "found": "severe, mild",
+       "line": 225,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Mild",
+       "found": "severe, mild",
+       "line": 264,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "allergy-to-specific-drug-penicillin-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to specific drug Penicillin/Allergy to specific drug Penicillin(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "penicillin G",
+     "line": 75,
+     "end": 153,
+     "resource": "AllergyIntolerance/cbab1b13-62db-4a47-acea-ab2d78974d24",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "penicillin G (7980)",
+       "found": "penicillin G",
+       "line": 112,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 54,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "2006",
+       "found": "2006",
+       "line": 88,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Anaphylaxis",
+       "found": "Anaphylaxis",
+       "line": 135,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Severe",
+       "found": "severe",
+       "line": 148,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "allergy-to-specific-drug-class-penicillins-c-cda2-1.xml",
+   "origin": "Allergies/Allergy to specific drug class Penicillins/Allergy to specific drug class Penicillins(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "Penicillin",
+     "line": 75,
+     "end": 150,
+     "resource": "AllergyIntolerance/3770c9eb-96fd-4b3a-a279-c6ca2980688c",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Penicillin (764146007)",
+       "found": "Penicillin",
+       "line": 111,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 54,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "2006",
+       "found": "2006",
+       "line": 88,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Anaphylaxis",
+       "found": "Anaphylaxis",
+       "line": 134,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Severe",
+       "found": "severe",
+       "line": 145,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "free-text-allergy-to-clinical-trial-drug-c-cda2-1.xml",
+   "origin": "Allergies/Free-text Allergy to clinical trial drug/Free-text Allergy to clinical trial drug(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": "Value error, Allergy Concern Act (2.16.840.1.113883.10.20.22.4.30): effectiveTime SHALL contain low when statusCode='active' (CONF:1198-7504) [type=value_error, input_value={'class_code': 'ACT', 'mo...=None, organizer=None)]}, input_type=dict]"
+  },
+  {
+   "file": "no-known-allergies-with-author-timestamp-c-cda2-1.xml",
+   "origin": "Allergies/No Known Allergies/No Known Allergies with Author Timestamp(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 1,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "No known: Allergy to substance (disorder)",
+     "line": 60,
+     "end": 107,
+     "resource": "AllergyIntolerance/5e6eeb6a-ff94-40fc-a5e4-c4fec0d025ed",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "No known: Allergy to substance (disorder)",
+       "found": "stated in the resource",
+       "line": 60,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "no-known-medication-allergies-c-cda2-1.xml",
+   "origin": "Allergies/No Known Medication Allergies/No Known Medication Allergies(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 1,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "No known: Allergy to drug (finding)",
+     "line": 61,
+     "end": 100,
+     "resource": "AllergyIntolerance/a74c6d38-8ef8-4e95-b6a3-103ea50d5c70",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "No known: Allergy to drug (finding)",
+       "found": "stated in the resource",
+       "line": 61,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "not-allergic-to-peanuts-c-cdar2-1.xml",
+   "origin": "Allergies/Not Allergic to Peanuts/Not Allergic to Peanuts(C-CDAR2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 2,
+    "shortened": 0,
+    "caution": 1,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "Peanut",
+     "line": 57,
+     "end": 99,
+     "resource": "AllergyIntolerance/bcc1fcbe-ec6a-49ec-bac0-3b9697ab94ee",
+     "facts": [
+      {
+       "field": "negated",
+       "outcome": "caution",
+       "expected": "patient does NOT have this",
+       "found": "active, confirmed; negative only in an extension",
+       "line": 57,
+       "level": "",
+       "note": "HL7's guide allows this, but a client that does not read the extension sees an ordinary, current allergy."
+      },
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Peanut (762952008)",
+       "found": "762952008, in the exposure-risk extension",
+       "line": 95,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "2006",
+       "found": "2006",
+       "line": 70,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "withdrawn-allergy-to-specific-drug-epinephrine-c-cda2-1.xml",
+   "origin": "Allergies/Withdrawn Allergy to specific drug Epinephrine/Withdrawn_Allergy to specific drug Epinephrine(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "epinephrine",
+     "line": 84,
+     "end": 190,
+     "resource": "AllergyIntolerance/38a9a643-162c-45be-a58e-8bf1676e961e",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "epinephrine (3992)",
+       "found": "epinephrine",
+       "line": 145,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 62,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140103",
+       "found": "2014-01-03",
+       "line": 97,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Ventricular tachycardia",
+       "found": "Ventricular tachycardia",
+       "line": 169,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Severe",
+       "found": "severe",
+       "line": 183,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ccd.xml",
+   "origin": "Documents/CCD/CCD 2/CCD.xml",
+   "records_in": 2,
+   "error": null,
+   "counts": {
+    "kept": 3,
+    "shortened": 0,
+    "caution": 1,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "No known: Allergy to substance (disorder)",
+     "line": 461,
+     "end": 497,
+     "resource": "AllergyIntolerance/5488274e-d2f3-4ee0-969b-b723332b007f",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "caution",
+       "expected": "No known: Allergy to substance (disorder)",
+       "found": "active, confirmed; negative only in an extension",
+       "line": 461,
+       "level": "",
+       "note": "HL7's guide allows this, but a client that does not read the extension sees an ordinary, current allergy."
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Leukocytes [#/\u200bvolume] in Blood by Manual count",
+     "line": 753,
+     "end": 769,
+     "resource": "Observation/970add09-fcfb-41ba-be6e-91a20cd89c86",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Leukocytes [#/\u200bvolume] in Blood by Manual count (804-5)",
+       "found": "Leukocytes [#/\u200bvolume] in Blood by Manual count",
+       "line": 756,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "registered",
+       "line": 761,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "20141015103026-0500",
+       "found": "2014-10-15T10:30:26-05:00",
+       "line": 762,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "consultation-note.xml",
+   "origin": "Documents/Consultation Note/Consultation_Note.xml",
+   "records_in": 14,
+   "error": null,
+   "counts": {
+    "kept": 66,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 1,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "Penicillin",
+     "line": 373,
+     "end": 433,
+     "resource": "AllergyIntolerance/e3b8b7d6-c925-4231-aa96-b40f5ee80d69",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Penicillin (70618)",
+       "found": "Penicillin",
+       "line": 401,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 358,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "19980501",
+       "found": "1998-05-01",
+       "line": 386,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Nausea",
+       "found": "Nausea",
+       "line": 419,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Mild",
+       "found": "mild",
+       "line": 428,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "allergy",
+     "label": "codeine",
+     "line": 474,
+     "end": 548,
+     "resource": "AllergyIntolerance/f2298cf2-beb5-48f6-a396-ab496f353647",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "codeine (2670)",
+       "found": "codeine",
+       "line": 500,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 459,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheezing",
+       "found": "Wheezing",
+       "line": 517,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Moderate",
+       "found": "moderate",
+       "line": 529,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
+     "line": 751,
+     "end": 840,
+     "resource": "MedicationStatement/8890d46e-b71a-4477-9dba-ae4755f0983d",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "albuterol 0.09 MG/ACTUAT [Proventil] (573621)",
+       "found": "albuterol 0.09 MG/ACTUAT [Proventil]",
+       "line": 771,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20130103",
+       "found": "2013-01-03",
+       "line": 757,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 760,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 755,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "2",
+       "found": "2",
+       "line": 763,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Inhalation Route of Administration",
+       "found": "Inhalation Route of Administration",
+       "line": 762,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "atenolol 25 MG Oral Tablet",
+     "line": 843,
+     "end": 876,
+     "resource": "MedicationStatement/76ae4e32-baa8-4166-84f8-4fc17fde16a1",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "atenolol 25 MG Oral Tablet (197380)",
+       "found": "atenolol 25 MG Oral Tablet",
+       "line": 862,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20120318",
+       "found": "2012-03-18",
+       "line": 849,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 12 h",
+       "found": "1 per 12 h",
+       "line": 852,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 847,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1",
+       "found": "1",
+       "line": 855,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 854,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Type II diabetes mellitus with ulcer (disorder)",
+     "line": 1404,
+     "end": 1434,
+     "resource": "Condition/8bd86e8c-5229-40b8-80f5-5f2df7622bdd",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Type II diabetes mellitus with ulcer (disorder) (190389009)",
+       "found": "Type II diabetes mellitus with ulcer (disorder)",
+       "line": 1417,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 1431,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20000703",
+       "found": "2000-07-03",
+       "line": 1414,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Mixed asthma",
+     "line": 1461,
+     "end": 1482,
+     "resource": "Condition/6cc4cd67-ea84-49e2-a2f2-df90c11c7713",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Mixed asthma (195977004)",
+       "found": "Mixed asthma",
+       "line": 1474,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 1445,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070414",
+       "found": "2007-04-14",
+       "line": 1470,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Acute Asthma",
+     "line": 1485,
+     "end": 1506,
+     "resource": "Condition/3b994423-ff27-45de-a18a-33eda16f1178",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Acute Asthma (304527002)",
+       "found": "Acute Asthma",
+       "line": 1497,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 1445,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070417",
+       "found": "2007-04-17",
+       "line": 1494,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Pneumonia",
+     "line": 1533,
+     "end": 1560,
+     "resource": "Condition/77d95f07-80c4-451c-9e4b-81044a11503e",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Pneumonia (233604007)",
+       "found": "Pneumonia",
+       "line": 1547,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "ended",
+       "found": "resolved",
+       "line": 1545,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "19980310",
+       "found": "1998-03-10",
+       "line": 1543,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "moved",
+       "expected": "19980316",
+       "found": "1998-03-16, in another field",
+       "line": 1545,
+       "level": "low",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Hemoglobin",
+     "line": 1695,
+     "end": 1720,
+     "resource": "Observation/dc2f4048-24ad-4d65-a8d9-cea5491e25a9",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Hemoglobin (718-7)",
+       "found": "Hemoglobin",
+       "line": 1699,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1700,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1701,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "13.2 g/dL",
+       "found": "13.2 g/dL",
+       "line": 1702,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 1703,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 12.0 and at most 15.5 g/dL",
+       "found": "at least 12.0 and at most 15.5 g/dL",
+       "line": 1714,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Leukocytes",
+     "line": 1723,
+     "end": 1751,
+     "resource": "Observation/d0885e4f-6cfd-43b1-aba1-181748649b7f",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Leukocytes (6690-2)",
+       "found": "Leukocytes",
+       "line": 1727,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1728,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1729,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "6.7 10*9/L",
+       "found": "6.7 10*9/L",
+       "line": 1730,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 1735,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 4.3 and at most 10.8 10*9/L",
+       "found": "at least 4.3 and at most 10.8 10*9/L",
+       "line": 1745,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Platelets",
+     "line": 1754,
+     "end": 1781,
+     "resource": "Observation/54ebbe99-d0f7-4e84-816b-3db3c54a7617",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Platelets (777-3)",
+       "found": "Platelets",
+       "line": 1758,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1762,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1763,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "123 10*9/L",
+       "found": "123 10*9/L",
+       "line": 1764,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Abnormal",
+       "found": "Abnormal",
+       "line": 1765,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 150 and at most 350 10*9/L",
+       "found": "at least 150 and at most 350 10*9/L",
+       "line": 1775,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Hematocrit",
+     "line": 1784,
+     "end": 1811,
+     "resource": "Observation/32afc010-cd83-4e1a-abfc-05a8504850e3",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Hematocrit (4544-3)",
+       "found": "Hematocrit",
+       "line": 1788,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1792,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1793,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "35.3 %",
+       "found": "35.3 %",
+       "line": 1794,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Abnormal",
+       "found": "Abnormal",
+       "line": 1795,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 34.9 and at most 44.5 %",
+       "found": "at least 34.9 and at most 44.5 %",
+       "line": 1805,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Erythrocytes",
+     "line": 1814,
+     "end": 1838,
+     "resource": "Observation/db5a4175-186d-408f-ab3c-40707524eec5",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Erythrocytes (789-8)",
+       "found": "Erythrocytes",
+       "line": 1818,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1819,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1820,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "4.21 10*12/L",
+       "found": "4.21 10*12/L",
+       "line": 1821,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 1822,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 3.90 and at most 5.03 10*12/L",
+       "found": "at least 3.90 and at most 5.03 10*12/L",
+       "line": 1832,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Urea nitrogen, Serum",
+     "line": 1861,
+     "end": 1869,
+     "resource": "Observation/35774b41-08e4-4249-bd94-3afc8264bfda",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Urea nitrogen, Serum (3094-0)",
+       "found": "Urea nitrogen, Serum",
+       "line": 1865,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "registered",
+       "line": 1866,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "200803200930-0800",
+       "found": "2008-03-20T09:30:00-08:00",
+       "line": 1867,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "discharge-summary.xml",
+   "origin": "Documents/Discharge Summary/Discharge_Summary.xml",
+   "records_in": 6,
+   "error": null,
+   "counts": {
+    "kept": 20,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 2,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "penicillin G",
+     "line": 524,
+     "end": 576,
+     "resource": "AllergyIntolerance/59e5fb00-ff33-438a-82f6-713ba193b6bb",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "penicillin G (7980)",
+       "found": "penicillin G",
+       "line": 540,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 519,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070501",
+       "found": "2007-05-01",
+       "line": 534,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Nausea",
+       "found": "Nausea",
+       "line": 561,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "lost",
+       "expected": "Moderate to severe",
+       "found": "absent",
+       "line": 571,
+       "level": "medium",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "allergy",
+     "label": "codeine",
+     "line": 591,
+     "end": 643,
+     "resource": "AllergyIntolerance/4793c8be-15b6-4f61-aa88-4b8aeedc52af",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "codeine (2670)",
+       "found": "codeine",
+       "line": 607,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 586,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20060501",
+       "found": "2006-05-01",
+       "line": 601,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheezing",
+       "found": "Wheezing",
+       "line": 628,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Moderate",
+       "found": "moderate",
+       "line": 638,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "allergy",
+     "label": "Egg",
+     "line": 659,
+     "end": 716,
+     "resource": "AllergyIntolerance/2184be6d-59cb-439e-8b69-c57cd18b3168",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Egg (291P45F896)",
+       "found": "Egg",
+       "line": 679,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 653,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "1998",
+       "found": "1998",
+       "line": 671,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheal",
+       "found": "Wheal",
+       "line": 701,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Moderate",
+       "found": "moderate",
+       "line": 711,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "ibuprofen 600 MG Oral Tablet",
+     "line": 816,
+     "end": 865,
+     "resource": null,
+     "facts": [
+      {
+       "field": "record",
+       "outcome": "lost",
+       "expected": "ibuprofen 600 MG Oral Tablet",
+       "found": "no matching resource",
+       "line": 848,
+       "level": "high",
+       "note": "The whole record is missing from the output."
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Dark stools",
+     "line": 1354,
+     "end": 1368,
+     "resource": "Condition/458d8f59-0f45-4418-91a6-614c86c11633",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Dark stools (35064005)",
+       "found": "Dark stools",
+       "line": 1367,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 1348,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140906",
+       "found": "2014-09-06",
+       "line": 1364,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Appendicitis",
+     "line": 1385,
+     "end": 1399,
+     "resource": "Condition/7669c871-0ce9-4e9d-8e0f-f975e8152a8f",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Appendicitis (74400008)",
+       "found": "Appendicitis",
+       "line": 1398,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 1379,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140908",
+       "found": "2014-09-08",
+       "line": 1395,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "history-and-physical.xml",
+   "origin": "Documents/History and Physical/History_and_Physical.xml",
+   "records_in": 9,
+   "error": null,
+   "counts": {
+    "kept": 40,
+    "shortened": 3,
+    "caution": 2,
+    "moved": 0,
+    "changed": 0,
+    "lost": 2,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "ALLERGENIC EXTRACT, PENICILLIN",
+     "line": 378,
+     "end": 432,
+     "resource": "AllergyIntolerance/0500b6d3-beb4-4d55-ba89-b9cab7dfa10b",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "ALLERGENIC EXTRACT, PENICILLIN (314422)",
+       "found": "ALLERGENIC EXTRACT, PENICILLIN",
+       "line": 395,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 372,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070501",
+       "found": "2007-05-01",
+       "line": 385,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Nausea",
+       "found": "Nausea",
+       "line": 417,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "lost",
+       "expected": "Moderate to severe",
+       "found": "absent",
+       "line": 429,
+       "level": "medium",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "allergy",
+     "label": "codeine",
+     "line": 448,
+     "end": 502,
+     "resource": "AllergyIntolerance/acd051e7-a4d1-4823-9b79-383b8c9117dc",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "codeine (2670)",
+       "found": "codeine",
+       "line": 465,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 442,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20060501",
+       "found": "2006-05-01",
+       "line": 455,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheezing",
+       "found": "Wheezing",
+       "line": 487,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Moderate",
+       "found": "moderate",
+       "line": 499,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "allergy",
+     "label": "aspirin",
+     "line": 518,
+     "end": 572,
+     "resource": "AllergyIntolerance/6686c59e-2c20-4388-9cf1-1fc5029f2da1",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "aspirin (1191)",
+       "found": "aspirin",
+       "line": 535,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 512,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20080501",
+       "found": "2008-05-01",
+       "line": 525,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheal",
+       "found": "Wheal",
+       "line": 557,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "lost",
+       "expected": "Mild to moderate",
+       "found": "absent",
+       "line": 569,
+       "level": "medium",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
+     "line": 1037,
+     "end": 1242,
+     "resource": "MedicationStatement/55fc5a0f-a920-484d-b5a2-b47bba8d6499",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "albuterol 0.09 MG/ACTUAT [Proventil] (573621)",
+       "found": "albuterol 0.09 MG/ACTUAT [Proventil]",
+       "line": 1065,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20070103",
+       "found": "2007-01-03",
+       "line": 1046,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "kept",
+       "expected": "20120515",
+       "found": "2012-05-15",
+       "line": 1047,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 1050,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "completed",
+       "line": 1044,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1 mg/actuat",
+       "found": "1 mg/actuat",
+       "line": 1053,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Inhalation Route of Administration",
+       "found": "Inhalation Route of Administration",
+       "line": 1052,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "as needed",
+       "outcome": "kept",
+       "expected": "only when needed",
+       "found": "as needed",
+       "line": 1234,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Pneumonia",
+     "line": 1377,
+     "end": 1413,
+     "resource": "Condition/13047866-1e04-4b02-9adf-8ccd6fae6760",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Pneumonia (233604007)",
+       "found": "Pneumonia",
+       "line": 1389,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern completed",
+       "found": "inactive",
+       "line": 1371,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "caution",
+       "expected": "20080103",
+       "found": "onset age 57",
+       "line": 1387,
+       "level": "",
+       "note": "FHIR stores one kind of onset. The age was kept and the date dropped."
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Asthma",
+     "line": 1429,
+     "end": 1465,
+     "resource": "Condition/4fe92bd5-89c9-4d35-9104-ba8bc27360c6",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Asthma (195967001)",
+       "found": "Asthma",
+       "line": 1441,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern completed",
+       "found": "inactive",
+       "line": 1423,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "caution",
+       "expected": "20070103",
+       "found": "onset age 57",
+       "line": 1439,
+       "level": "",
+       "note": "FHIR stores one kind of onset. The age was kept and the date dropped."
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "HGB",
+     "line": 1775,
+     "end": 1804,
+     "resource": "Observation/0cd24834-0496-493e-9230-44b0d573d14d",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "HGB (30313-1)",
+       "found": "HGB",
+       "line": 1779,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1783,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "shortened",
+       "expected": "200003231430",
+       "found": "2000-03-23",
+       "line": 1784,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "13.2 g/dl",
+       "found": "13.2 g/dl",
+       "line": 1785,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 1786,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 12.0 and at most 15.5 g/dl",
+       "found": "at least 12.0 and at most 15.5 g/dl",
+       "line": 1798,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "WBC",
+     "line": 1807,
+     "end": 1835,
+     "resource": "Observation/c191c965-6b7e-47a0-a8ac-12372235903c",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "WBC (33765-9)",
+       "found": "WBC",
+       "line": 1811,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1815,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "shortened",
+       "expected": "200003231430",
+       "found": "2000-03-23",
+       "line": 1816,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "6.7 10+3/ul",
+       "found": "6.7 10+3/ul",
+       "line": 1817,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 1818,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 4.3 and at most 10.8 10+3/ul",
+       "found": "at least 4.3 and at most 10.8 10+3/ul",
+       "line": 1829,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "PLT",
+     "line": 1838,
+     "end": 1866,
+     "resource": "Observation/fca8a98a-7c3a-4544-9f37-c4e0f3e2a03f",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "PLT (26515-7)",
+       "found": "PLT",
+       "line": 1842,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1846,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "shortened",
+       "expected": "200003231430",
+       "found": "2000-03-23",
+       "line": 1847,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "123 10+3/ul",
+       "found": "123 10+3/ul",
+       "line": 1848,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Low",
+       "found": "Low",
+       "line": 1849,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 150 and at most 350 10+3/ul",
+       "found": "at least 150 and at most 350 10+3/ul",
+       "line": 1860,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "operative-note.xml",
+   "origin": "Documents/Operative Note/Operative_Note.xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 7,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "Propofol 20 MG/ML Injectable Suspension",
+     "line": 395,
+     "end": 433,
+     "resource": "MedicationStatement/bb7fc024-2fc0-4c17-bf97-62726efbe252",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Propofol 20 MG/ML Injectable Suspension (153475)",
+       "found": "Propofol 20 MG/ML Injectable Suspension",
+       "line": 422,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20120512",
+       "found": "2012-05-12",
+       "line": 403,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "kept",
+       "expected": "20120512",
+       "found": "2012-05-12",
+       "line": 404,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 1 h",
+       "found": "1 per 1 h",
+       "line": 407,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "completed",
+       "line": 401,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "20 mg/mL",
+       "found": "20 mg/mL",
+       "line": 410,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Intravenous Route of Administration",
+       "found": "Intravenous Route of Administration",
+       "line": 409,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "procedure-note.xml",
+   "origin": "Documents/Procedure Note/Procedure_Note.xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 7,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "Propofol 20 MG/ML Injectable Suspension",
+     "line": 563,
+     "end": 608,
+     "resource": "MedicationStatement/590d5025-f9c6-47aa-82a0-c924b740f4a6",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Propofol 20 MG/ML Injectable Suspension (153475)",
+       "found": "Propofol 20 MG/ML Injectable Suspension",
+       "line": 590,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20120512",
+       "found": "2012-05-12",
+       "line": 571,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "kept",
+       "expected": "20120512",
+       "found": "2012-05-12",
+       "line": 572,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 1 h",
+       "found": "1 per 1 h",
+       "line": 575,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "completed",
+       "line": 569,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "20 mg/mL",
+       "found": "20 mg/mL",
+       "line": 578,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Intravenous Route of Administration",
+       "found": "Intravenous Route of Administration",
+       "line": 577,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "progress-note.xml",
+   "origin": "Documents/Progress Note/Progress_Note.xml",
+   "records_in": 13,
+   "error": null,
+   "counts": {
+    "kept": 63,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 1,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "Penicillin",
+     "line": 450,
+     "end": 510,
+     "resource": "AllergyIntolerance/58b7490e-9f96-4d04-847e-1989845b2d42",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Penicillin (70618)",
+       "found": "Penicillin",
+       "line": 478,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 418,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "19980501",
+       "found": "1998-05-01",
+       "line": 463,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Nausea",
+       "found": "Nausea",
+       "line": 496,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Mild",
+       "found": "mild",
+       "line": 505,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "allergy",
+     "label": "codeine",
+     "line": 551,
+     "end": 625,
+     "resource": "AllergyIntolerance/44151436-5e0a-4adf-906d-4262351d006d",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "codeine (2670)",
+       "found": "codeine",
+       "line": 577,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 536,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheezing",
+       "found": "Wheezing",
+       "line": 594,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Moderate",
+       "found": "moderate",
+       "line": 606,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
+     "line": 715,
+     "end": 811,
+     "resource": "MedicationStatement/b1d662c6-e10b-4c58-a7e4-f1b86310332e",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "albuterol 0.09 MG/ACTUAT [Proventil] (573621)",
+       "found": "albuterol 0.09 MG/ACTUAT [Proventil]",
+       "line": 735,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20130103",
+       "found": "2013-01-03",
+       "line": 721,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 724,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 719,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "2",
+       "found": "2",
+       "line": 727,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Inhalation Route of Administration",
+       "found": "Inhalation Route of Administration",
+       "line": 726,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "atenolol 25 MG Oral Tablet",
+     "line": 814,
+     "end": 854,
+     "resource": "MedicationStatement/b3f3b932-551d-457c-8cf2-a84a99f082ed",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "atenolol 25 MG Oral Tablet (197380)",
+       "found": "atenolol 25 MG Oral Tablet",
+       "line": 833,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20120318",
+       "found": "2012-03-18",
+       "line": 820,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 12 h",
+       "found": "1 per 12 h",
+       "line": 823,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 818,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1",
+       "found": "1",
+       "line": 826,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 825,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Type II diabetes mellitus with ulcer (disorder)",
+     "line": 1168,
+     "end": 1198,
+     "resource": "Condition/acbd5d4f-bada-4c62-9c52-227d7315b828",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Type II diabetes mellitus with ulcer (disorder) (190389009)",
+       "found": "Type II diabetes mellitus with ulcer (disorder)",
+       "line": 1181,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 1195,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20000703",
+       "found": "2000-07-03",
+       "line": 1178,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Mixed asthma",
+     "line": 1225,
+     "end": 1246,
+     "resource": "Condition/9c1e373a-2ff3-40e6-a54e-40d4cd9ca090",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Mixed asthma (195977004)",
+       "found": "Mixed asthma",
+       "line": 1238,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 1209,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070414",
+       "found": "2007-04-14",
+       "line": 1234,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Pneumonia",
+     "line": 1273,
+     "end": 1300,
+     "resource": "Condition/c99d8b80-c0dc-4db7-abd0-0d07ff5ba941",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Pneumonia (233604007)",
+       "found": "Pneumonia",
+       "line": 1287,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "ended",
+       "found": "resolved",
+       "line": 1285,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "19980310",
+       "found": "1998-03-10",
+       "line": 1283,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "moved",
+       "expected": "19980316",
+       "found": "1998-03-16, in another field",
+       "line": 1285,
+       "level": "low",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Hemoglobin",
+     "line": 1398,
+     "end": 1423,
+     "resource": "Observation/4a2d2d03-a612-4eb1-8bb1-87cd51a4c1ea",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Hemoglobin (718-7)",
+       "found": "Hemoglobin",
+       "line": 1402,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1403,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1404,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "13.2 g/dL",
+       "found": "13.2 g/dL",
+       "line": 1405,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 1406,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 12.0 and at most 15.5 g/dL",
+       "found": "at least 12.0 and at most 15.5 g/dL",
+       "line": 1417,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Leukocytes",
+     "line": 1426,
+     "end": 1454,
+     "resource": "Observation/ba99df36-a69f-4d43-bda3-169035ef90ec",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Leukocytes (6690-2)",
+       "found": "Leukocytes",
+       "line": 1430,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1431,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1432,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "6.7 10*9/L",
+       "found": "6.7 10*9/L",
+       "line": 1433,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 1438,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 4.3 and at most 10.8 10*9/L",
+       "found": "at least 4.3 and at most 10.8 10*9/L",
+       "line": 1448,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Platelets",
+     "line": 1457,
+     "end": 1484,
+     "resource": "Observation/55e14a73-654e-4749-b13e-3cc53bd1d77e",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Platelets (777-3)",
+       "found": "Platelets",
+       "line": 1461,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1465,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1466,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "123 10*9/L",
+       "found": "123 10*9/L",
+       "line": 1467,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Abnormal",
+       "found": "Abnormal",
+       "line": 1468,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 150 and at most 350 10*9/L",
+       "found": "at least 150 and at most 350 10*9/L",
+       "line": 1478,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Hematocrit",
+     "line": 1487,
+     "end": 1514,
+     "resource": "Observation/572411db-ddfe-4f8e-a8b8-5fb70d958e5d",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Hematocrit (4544-3)",
+       "found": "Hematocrit",
+       "line": 1491,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1495,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1496,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "35.3 %",
+       "found": "35.3 %",
+       "line": 1497,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Abnormal",
+       "found": "Abnormal",
+       "line": 1498,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 34.9 and at most 44.5 %",
+       "found": "at least 34.9 and at most 44.5 %",
+       "line": 1508,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Erythrocytes",
+     "line": 1517,
+     "end": 1541,
+     "resource": "Observation/488c8e8f-173a-4f6a-a344-cf7a15dd50ca",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Erythrocytes (789-8)",
+       "found": "Erythrocytes",
+       "line": 1521,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 1522,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 1523,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "4.21 10*12/L",
+       "found": "4.21 10*12/L",
+       "line": 1524,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 1525,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 3.90 and at most 5.03 10*12/L",
+       "found": "at least 3.90 and at most 5.03 10*12/L",
+       "line": 1535,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Urea nitrogen, Serum",
+     "line": 1565,
+     "end": 1581,
+     "resource": "Observation/18a30e55-7b00-4c52-a24c-c38095addf02",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Urea nitrogen, Serum (3094-0)",
+       "found": "Urea nitrogen, Serum",
+       "line": 1569,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "registered",
+       "line": 1570,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "200803200930-0800",
+       "found": "2008-03-20T09:30:00-08:00",
+       "line": 1571,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "referral-note.xml",
+   "origin": "Documents/Referral Note/Referral_Note.xml",
+   "records_in": 14,
+   "error": null,
+   "counts": {
+    "kept": 66,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 1,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "Penicillin",
+     "line": 535,
+     "end": 595,
+     "resource": "AllergyIntolerance/5eb06fff-e947-4b36-aea9-a2a00cc22e4b",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Penicillin (70618)",
+       "found": "Penicillin",
+       "line": 563,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 519,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "19980501",
+       "found": "1998-05-01",
+       "line": 548,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Nausea",
+       "found": "Nausea",
+       "line": 581,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Mild",
+       "found": "mild",
+       "line": 590,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "allergy",
+     "label": "codeine",
+     "line": 637,
+     "end": 712,
+     "resource": "AllergyIntolerance/5ae4e1ed-0d75-446d-9599-361fccdf4e16",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "codeine (2670)",
+       "found": "codeine",
+       "line": 664,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 621,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheezing",
+       "found": "Wheezing",
+       "line": 681,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Moderate",
+       "found": "moderate",
+       "line": 693,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
+     "line": 1041,
+     "end": 1130,
+     "resource": "MedicationStatement/cbf68811-0d8e-49df-8540-fb312649cac6",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "albuterol 0.09 MG/ACTUAT [Proventil] (573621)",
+       "found": "albuterol 0.09 MG/ACTUAT [Proventil]",
+       "line": 1061,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20130103",
+       "found": "2013-01-03",
+       "line": 1047,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 1050,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 1045,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "2",
+       "found": "2",
+       "line": 1053,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Inhalation Route of Administration",
+       "found": "Inhalation Route of Administration",
+       "line": 1052,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "atenolol 25 MG Oral Tablet",
+     "line": 1133,
+     "end": 1166,
+     "resource": "MedicationStatement/d0ab8d2e-8e5f-41de-af0a-4ae4b63c1d82",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "atenolol 25 MG Oral Tablet (197380)",
+       "found": "atenolol 25 MG Oral Tablet",
+       "line": 1152,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20120318",
+       "found": "2012-03-18",
+       "line": 1139,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 12 h",
+       "found": "1 per 12 h",
+       "line": 1142,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 1137,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1",
+       "found": "1",
+       "line": 1145,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 1144,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Type II diabetes mellitus with ulcer (disorder)",
+     "line": 2200,
+     "end": 2247,
+     "resource": "Condition/a2f2cd71-1ef5-42df-aeeb-1be6bdeb0d48",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Type II diabetes mellitus with ulcer (disorder) (190389009)",
+       "found": "Type II diabetes mellitus with ulcer (disorder)",
+       "line": 2213,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 2244,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20000703",
+       "found": "2000-07-03",
+       "line": 2210,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Mixed asthma",
+     "line": 2275,
+     "end": 2297,
+     "resource": "Condition/d3440467-129a-4c05-8a20-a2d45ac79549",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Mixed asthma (195977004)",
+       "found": "Mixed asthma",
+       "line": 2288,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 2258,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070414",
+       "found": "2007-04-14",
+       "line": 2284,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Acute Asthma",
+     "line": 2300,
+     "end": 2321,
+     "resource": "Condition/88fc678b-d425-478d-ac03-3254b2100dc2",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Acute Asthma (304527002)",
+       "found": "Acute Asthma",
+       "line": 2312,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 2258,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070417",
+       "found": "2007-04-17",
+       "line": 2309,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Pneumonia",
+     "line": 2349,
+     "end": 2377,
+     "resource": "Condition/37805a76-414b-4c07-830d-f0dc88e13e5c",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Pneumonia (233604007)",
+       "found": "Pneumonia",
+       "line": 2363,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "ended",
+       "found": "resolved",
+       "line": 2361,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "19980310",
+       "found": "1998-03-10",
+       "line": 2359,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "moved",
+       "expected": "19980316",
+       "found": "1998-03-16, in another field",
+       "line": 2361,
+       "level": "low",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Hemoglobin",
+     "line": 2743,
+     "end": 2768,
+     "resource": "Observation/98bca5ab-7544-451a-8e84-5e249ea3ac26",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Hemoglobin (718-7)",
+       "found": "Hemoglobin",
+       "line": 2747,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 2748,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 2749,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "13.2 g/dL",
+       "found": "13.2 g/dL",
+       "line": 2750,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 2751,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 12.0 and at most 15.5 g/dL",
+       "found": "at least 12.0 and at most 15.5 g/dL",
+       "line": 2762,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Leukocytes",
+     "line": 2771,
+     "end": 2800,
+     "resource": "Observation/d11e3caf-31b1-4ece-a9ee-b5cc4d5abdc4",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Leukocytes (6690-2)",
+       "found": "Leukocytes",
+       "line": 2775,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 2776,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 2777,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "6.7 10*9/L",
+       "found": "6.7 10*9/L",
+       "line": 2778,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 2783,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 4.3 and at most 10.8 10*9/L",
+       "found": "at least 4.3 and at most 10.8 10*9/L",
+       "line": 2794,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Platelets",
+     "line": 2803,
+     "end": 2831,
+     "resource": "Observation/2a0e3de3-f2ab-4564-9482-9992be905d5d",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Platelets (777-3)",
+       "found": "Platelets",
+       "line": 2807,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 2811,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 2812,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "123 10*9/L",
+       "found": "123 10*9/L",
+       "line": 2813,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "below low threshold",
+       "found": "below low threshold",
+       "line": 2814,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 150 and at most 350 10*9/L",
+       "found": "at least 150 and at most 350 10*9/L",
+       "line": 2825,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Hematocrit",
+     "line": 2834,
+     "end": 2862,
+     "resource": "Observation/5b97762d-0a3f-45d1-9cd9-63d5f8a3a3ef",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Hematocrit (4544-3)",
+       "found": "Hematocrit",
+       "line": 2838,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 2842,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 2843,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "35.3 %",
+       "found": "35.3 %",
+       "line": 2844,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "below low threshold",
+       "found": "below low threshold",
+       "line": 2845,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 34.9 and at most 44.5 %",
+       "found": "at least 34.9 and at most 44.5 %",
+       "line": 2856,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Erythrocytes",
+     "line": 2865,
+     "end": 2890,
+     "resource": "Observation/095f6fb7-7773-4940-8a30-7e67483bf89b",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Erythrocytes (789-8)",
+       "found": "Erythrocytes",
+       "line": 2869,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 2870,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 2871,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "4.21 10*12/L",
+       "found": "4.21 10*12/L",
+       "line": 2872,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 2873,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 3.90 and at most 5.03 10*12/L",
+       "found": "at least 3.90 and at most 5.03 10*12/L",
+       "line": 2884,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Urea nitrogen, Serum",
+     "line": 2906,
+     "end": 2914,
+     "resource": "Observation/cba76a10-4d85-4909-9b91-ac952b41d926",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Urea nitrogen, Serum (3094-0)",
+       "found": "Urea nitrogen, Serum",
+       "line": 2910,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "registered",
+       "line": 2911,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "200803200930-0800",
+       "found": "2008-03-20T09:30:00-08:00",
+       "line": 2912,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "transfer-summary.xml",
+   "origin": "Documents/Transfer Summary/Transfer_Summary.xml",
+   "records_in": 14,
+   "error": null,
+   "counts": {
+    "kept": 67,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 1,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "Penicillin",
+     "line": 505,
+     "end": 570,
+     "resource": "AllergyIntolerance/4a6920e6-058d-4514-9356-4685f3941ebd",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Penicillin (70618)",
+       "found": "Penicillin",
+       "line": 535,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 488,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "19980501",
+       "found": "1998-05-01",
+       "line": 518,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Nausea",
+       "found": "Nausea",
+       "line": 554,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Mild",
+       "found": "mild",
+       "line": 564,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "allergy",
+     "label": "codeine",
+     "line": 615,
+     "end": 698,
+     "resource": "AllergyIntolerance/53ba89d9-0786-4fe0-a7ae-36ad4f40ffaa",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "codeine (2670)",
+       "found": "codeine",
+       "line": 644,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 598,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reaction",
+       "outcome": "kept",
+       "expected": "Wheezing",
+       "found": "Wheezing",
+       "line": 662,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "severity",
+       "outcome": "kept",
+       "expected": "Moderate",
+       "found": "moderate",
+       "line": 676,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "albuterol 0.09 MG/ACTUAT [Proventil]",
+     "line": 2422,
+     "end": 2517,
+     "resource": "MedicationStatement/b1a84eca-491b-4a5d-bd6c-562920ce0575",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "albuterol 0.09 MG/ACTUAT [Proventil] (573621)",
+       "found": "albuterol 0.09 MG/ACTUAT [Proventil]",
+       "line": 2444,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20130103",
+       "found": "2013-01-03",
+       "line": 2428,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 2431,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 2426,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "2",
+       "found": "2",
+       "line": 2435,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Inhalation Route of Administration",
+       "found": "Inhalation Route of Administration",
+       "line": 2433,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "atenolol 25 MG Oral Tablet",
+     "line": 2520,
+     "end": 2556,
+     "resource": "MedicationStatement/b640b2c9-79cc-4284-b33c-6b6adf5b5a2b",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "atenolol 25 MG Oral Tablet (197380)",
+       "found": "atenolol 25 MG Oral Tablet",
+       "line": 2540,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20120318",
+       "found": "2012-03-18",
+       "line": 2526,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 12 h",
+       "found": "1 per 12 h",
+       "line": 2529,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 2524,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1",
+       "found": "1",
+       "line": 2533,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 2531,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Malignant neoplasm of liver (disorder)",
+     "line": 3696,
+     "end": 3762,
+     "resource": "Condition/771976e9-ee53-48d6-a0ac-c4573987cde8",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Malignant neoplasm of liver (disorder) (93870000)",
+       "found": "Malignant neoplasm of liver (disorder)",
+       "line": 3710,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 3758,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20130703",
+       "found": "2013-07-03",
+       "line": 3706,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Chest pain",
+     "line": 3791,
+     "end": 3814,
+     "resource": "Condition/4b307447-3105-493d-9f2c-eb2ab016999a",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Chest pain (29857009)",
+       "found": "Chest pain",
+       "line": 3804,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 3773,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070414",
+       "found": "2007-04-14",
+       "line": 3800,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Angina",
+     "line": 3817,
+     "end": 3839,
+     "resource": "Condition/3a1d2fe6-9f57-4b59-aaba-ea9f7d118050",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Angina (194828000)",
+       "found": "Angina",
+       "line": 3829,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 3773,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20070417",
+       "found": "2007-04-17",
+       "line": 3826,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Pneumonia",
+     "line": 3871,
+     "end": 3900,
+     "resource": "Condition/3fe9272f-3739-4191-9973-8a9f2a8c8cd0",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Pneumonia (233604007)",
+       "found": "Pneumonia",
+       "line": 3885,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "ended",
+       "found": "resolved",
+       "line": 3883,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "19980310",
+       "found": "1998-03-10",
+       "line": 3881,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "moved",
+       "expected": "19980316",
+       "found": "1998-03-16, in another field",
+       "line": 3883,
+       "level": "low",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Hemoglobin",
+     "line": 4285,
+     "end": 4311,
+     "resource": "Observation/75577abf-554c-493d-892d-c0aa5c1c93a3",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Hemoglobin (718-7)",
+       "found": "Hemoglobin",
+       "line": 4289,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 4290,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 4291,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "13.2 g/dL",
+       "found": "13.2 g/dL",
+       "line": 4292,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 4293,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 12.0 and at most 15.5 g/dL",
+       "found": "at least 12.0 and at most 15.5 g/dL",
+       "line": 4305,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Leukocytes",
+     "line": 4314,
+     "end": 4344,
+     "resource": "Observation/048c958a-357e-4be7-b977-35cdd3e1e1cd",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Leukocytes (6690-2)",
+       "found": "Leukocytes",
+       "line": 4318,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 4319,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 4320,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "6.7 10*9/L",
+       "found": "6.7 10*9/L",
+       "line": 4321,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 4326,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 4.3 and at most 10.8 10*9/L",
+       "found": "at least 4.3 and at most 10.8 10*9/L",
+       "line": 4338,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Platelets",
+     "line": 4347,
+     "end": 4376,
+     "resource": "Observation/e040da1b-196b-46e7-af16-a23a31d1c283",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Platelets (777-3)",
+       "found": "Platelets",
+       "line": 4351,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 4355,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 4356,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "123 10*9/L",
+       "found": "123 10*9/L",
+       "line": 4357,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "below low threshold",
+       "found": "below low threshold",
+       "line": 4358,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 150 and at most 350 10*9/L",
+       "found": "at least 150 and at most 350 10*9/L",
+       "line": 4370,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Hematocrit",
+     "line": 4379,
+     "end": 4408,
+     "resource": "Observation/0a2476ff-bb38-48a7-9d83-eb7b7223684e",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Hematocrit (4544-3)",
+       "found": "Hematocrit",
+       "line": 4383,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 4387,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 4388,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "35.3 %",
+       "found": "35.3 %",
+       "line": 4389,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "below low threshold",
+       "found": "below low threshold",
+       "line": 4390,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 34.9 and at most 44.5 %",
+       "found": "at least 34.9 and at most 44.5 %",
+       "line": 4402,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Erythrocytes",
+     "line": 4411,
+     "end": 4438,
+     "resource": "Observation/363bfc8b-aa0f-4ba1-b2a9-41921aac91a7",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Erythrocytes (789-8)",
+       "found": "Erythrocytes",
+       "line": 4415,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 4417,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201303110830-0800",
+       "found": "2013-03-11T08:30:00-08:00",
+       "line": 4418,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "4.21 10*12/L",
+       "found": "4.21 10*12/L",
+       "line": 4419,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 4420,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 3.90 and at most 5.03 10*12/L",
+       "found": "at least 3.90 and at most 5.03 10*12/L",
+       "line": 4432,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Urea nitrogen, Serum",
+     "line": 4455,
+     "end": 4465,
+     "resource": "Observation/ba1b0d1e-715e-49a2-a63f-da4b2862db5c",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Urea nitrogen, Serum (3094-0)",
+       "found": "Urea nitrogen, Serum",
+       "line": 4459,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "registered",
+       "line": 4461,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "200803200930-0800",
+       "found": "2008-03-20T09:30:00-08:00",
+       "line": 4462,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 4464,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "external-document-reference-qrda-template-c-cdar2-1.xml",
+   "origin": "General/External Document Reference/External Document Reference QRDA Template (C-CDAR2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 3,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "Community acquired pneumonia",
+     "line": 64,
+     "end": 145,
+     "resource": "Condition/c420c5c9-b40c-41d4-9f00-5e7f2691cfbb",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Community acquired pneumonia (385093006)",
+       "found": "Community acquired pneumonia",
+       "line": 84,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 59,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140227",
+       "found": "2014-02-27",
+       "line": 82,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "problems-in-empty-c-cda-2-1-c-cdar2-1.xml",
+   "origin": "General/External Document Reference/PROBLEMS_in_Empty_C-CDA_2.1 (C-CDAR2.1).xml",
+   "records_in": 5,
+   "error": null,
+   "counts": {
+    "kept": 8,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 1,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "No known: Allergy to drug (finding)",
+     "line": 419,
+     "end": 441,
+     "resource": "AllergyIntolerance/09a448ac-cfd6-45c3-83bb-131d40d3422c",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "No known: Allergy to drug (finding)",
+       "found": "stated in the resource",
+       "line": 419,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "drug or medication",
+     "line": 460,
+     "end": 482,
+     "resource": "MedicationRequest/2e62f965-20c9-456a-8ea7-b8817313514d",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "drug or medication",
+       "found": "stated in the resource",
+       "line": 460,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "drug or medication",
+     "line": 503,
+     "end": 525,
+     "resource": "MedicationRequest/399bd151-85d6-4f6c-9ac9-f521c3bba815",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "drug or medication",
+       "found": "stated in the resource",
+       "line": 503,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Below Knee Amputation Status",
+     "line": 597,
+     "end": 626,
+     "resource": "Condition/ad60bf38-24ee-4698-9b03-3bc0e155c34f",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "lost",
+       "expected": "Below Knee Amputation Status (V49.75)",
+       "found": "text only: code=None code_system=None code_system_name=None code_system_version=None display_name=None original_text=ED(media_type=None, language=None, charset=None, compression=None, representation=None, value=None, reference=TEL(value='#ProblemDescription14', use=None, use_period=None, null_flavor=None)) translation=[CD(code='V49.75', code_system='2.16.840.1.113883.6.103', code_system_name='ICD-9', code_system_version=None, display_name='Below Knee Amputation Status', original_text=None, translation=None, qualifier=None, null_flavor=None)] qualifier=None null_flavor='OTH'",
+       "line": 612,
+       "level": "high",
+       "note": "The name survives but the code does not."
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 591,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140402",
+       "found": "2014-04-02",
+       "line": 609,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "Community acquired pneumonia",
+     "line": 643,
+     "end": 719,
+     "resource": "Condition/7871db24-92d6-4519-a9fd-f5b1bfc4506c",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Community acquired pneumonia (385093006)",
+       "found": "Community acquired pneumonia",
+       "line": 661,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 638,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140227",
+       "found": "2014-02-27",
+       "line": 659,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ccd-parent-document-replace-c-cdar2-1.xml",
+   "origin": "General/Parent Document Replace Relationship/CCD Parent Document Replace (C-CDAR2.1).xml",
+   "records_in": 4,
+   "error": null,
+   "counts": {
+    "kept": 4,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "allergy",
+     "label": "No known: Allergy to drug (finding)",
+     "line": 426,
+     "end": 448,
+     "resource": "AllergyIntolerance/119785dc-c3e6-469f-ab94-b0afb607ff25",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "No known: Allergy to drug (finding)",
+       "found": "stated in the resource",
+       "line": 426,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "drug or medication",
+     "line": 467,
+     "end": 489,
+     "resource": "MedicationRequest/d6d8a298-e616-461d-b492-222519be3876",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "drug or medication",
+       "found": "stated in the resource",
+       "line": 467,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "drug or medication",
+     "line": 510,
+     "end": 532,
+     "resource": "MedicationRequest/b1e30b6c-ed90-47c4-8320-dcb3c85f7c68",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "drug or medication",
+       "found": "stated in the resource",
+       "line": 510,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "label": "No known problems",
+     "line": 591,
+     "end": 622,
+     "resource": "Condition/4283b237-0e6d-4500-9979-de86e973b679",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "No known problems",
+       "found": "stated in the resource",
+       "line": 591,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "no-known-problems-section-example.xml",
+   "origin": "Guide Examples/Problem Section (entries required) (V3)_2.16.840.1.113883.10.20.22.2.5.1/No Known Problems Section Example.xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 1,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "No known problems",
+     "line": 70,
+     "end": 108,
+     "resource": "Condition/f2e2e38c-dd35-4484-b842-d34d9fc224a8",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "No known problems",
+       "found": "stated in the resource",
+       "line": 70,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "drug-mixture-c-cdar2-1.xml",
+   "origin": "Medications/Drug Mixture/Drug Mixture (C-CDAR2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 6,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 1,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "diphenhydrAMINE hydrochloride 5 mg, lidocaine 50 mg, aluminum & magnesium hydroxide-simethicone 80-80-8 mg/mL SUSP 1.6667 mL",
+     "line": 34,
+     "end": 168,
+     "resource": "MedicationRequest/2aa5e34c-6bb7-4740-9358-499b59f6ebd1",
+     "facts": [
+      {
+       "field": "name",
+       "outcome": "changed",
+       "expected": "diphenhydrAMINE hydrochloride 5 mg, lidocaine 50 mg, aluminum & magnesium hydroxide-simethicone 80-80-8 mg/mL SUSP 1.6667 mL",
+       "found": "Medication information not provided",
+       "line": 66,
+       "level": "high",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20220111",
+       "found": "2022-01-11",
+       "line": 43,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "kept",
+       "expected": "20220119055900+0000",
+       "found": "2022-01-19T05:59:00+00:00",
+       "line": 44,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every .5 d",
+       "found": "1 per 0.5 d",
+       "line": 47,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 41,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "5 mL",
+       "found": "5 mL",
+       "line": 53,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oropharyngeal Route of Administration",
+       "found": "Oropharyngeal Route of Administration",
+       "line": 49,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "free-text-medication-sig-c-cdar2-1.xml",
+   "origin": "Medications/Free Text Medication SIG/Free Text Medication SIG (C-CDAR2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 2,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "(unnamed)",
+     "line": 42,
+     "end": 81,
+     "resource": "MedicationStatement/81b085a5-97d1-49c4-a27e-c8209e9c62bd",
+     "facts": [
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20180110",
+       "found": "2018-01-10",
+       "line": 52,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 49,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "med-relative-dose-iv-drug-c-cda2-1.xml",
+   "origin": "Medications/Med Relative Dose IV Drug/Med Relative Dose IV Drug(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 4,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 1,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "4 ML bevacizumab 25 MG/ML Injection",
+     "line": 49,
+     "end": 121,
+     "resource": "MedicationRequest/f605cc7f-0ce6-41f8-8f6c-b969f708a8ba",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "4 ML bevacizumab 25 MG/ML Injection (1657066)",
+       "found": "4 ML bevacizumab 25 MG/ML Injection",
+       "line": 77,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "lost",
+       "expected": "20180215",
+       "found": "absent",
+       "line": 61,
+       "level": "medium",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 58,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "5 mg/kg",
+       "found": "5 mg/kg",
+       "line": 69,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Intravenous Route of Administration",
+       "found": "Intravenous Route of Administration",
+       "line": 62,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "med-at-bedtime-c-cdar2-1.xml",
+   "origin": "Medications/Med at bedtime/Med at bedtime(C-CDAR2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 6,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "3 ML insulin glargine 100 UNT/ML Pen Injector [Lantus]",
+     "line": 50,
+     "end": 106,
+     "resource": "MedicationStatement/b3dd34a3-7ec2-496b-a1be-aa7851cbebbc",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "3 ML insulin glargine 100 UNT/ML Pen Injector [Lantus] (847232)",
+       "found": "3 ML insulin glargine 100 UNT/ML Pen Injector [Lantus]",
+       "line": 80,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20090109",
+       "found": "2009-01-09",
+       "line": 60,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "timing event",
+       "outcome": "kept",
+       "expected": "HS",
+       "found": "HS",
+       "line": 66,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 57,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "40 [IU]",
+       "found": "40 [IU]",
+       "line": 72,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Subcutaneous Route of Administration",
+       "found": "Subcutaneous Route of Administration",
+       "line": 69,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "med-every-4-6-hours-c-cda2-1.xml",
+   "origin": "Medications/Med every 4-6 hours/Med every 4-6 hours(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 6,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "pseudoephedrine hydrochloride 30 MG Oral Tablet [Sudafed]",
+     "line": 51,
+     "end": 121,
+     "resource": "MedicationRequest/f660b383-da1a-4d92-aaa6-7084c2a4b09e",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "pseudoephedrine hydrochloride 30 MG Oral Tablet [Sudafed] (1049529)",
+       "found": "pseudoephedrine hydrochloride 30 MG Oral Tablet [Sudafed]",
+       "line": 88,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20140118",
+       "found": "2014-01-18",
+       "line": 64,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 4 to 6 h",
+       "found": "1 per 4 to 6 h",
+       "line": 72,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 61,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "2",
+       "found": "2",
+       "line": 79,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 77,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "med-oral-qid-with-prn-c-cda2-1.xml",
+   "origin": "Medications/Med oral QID with PRN/Med oral QID with PRN(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 7,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "ibuprofen 600 MG Oral Tablet",
+     "line": 51,
+     "end": 130,
+     "resource": "MedicationRequest/d45889a2-4132-4f21-9937-5c8966500e23",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "ibuprofen 600 MG Oral Tablet (197806)",
+       "found": "ibuprofen 600 MG Oral Tablet",
+       "line": 85,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20131218",
+       "found": "2013-12-18",
+       "line": 64,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 72,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 61,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1",
+       "found": "1",
+       "line": 76,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 74,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "as needed",
+       "outcome": "kept",
+       "expected": "only when needed",
+       "found": "as needed",
+       "line": 120,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "med-oral-liquid-prn-c-cda2-1.xml",
+   "origin": "Medications/Med oral liquid PRN/Med oral liquid PRN(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 8,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "Noscapine 3 MG/ML Oral Solution",
+     "line": 56,
+     "end": 126,
+     "resource": "MedicationRequest/11aadbe2-1e14-4ec2-b544-e25773b833c8",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Noscapine 3 MG/ML Oral Solution (102494)",
+       "found": "Noscapine 3 MG/ML Oral Solution",
+       "line": 87,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20171221",
+       "found": "2017-12-21",
+       "line": 66,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "kept",
+       "expected": "20171231",
+       "found": "2017-12-31",
+       "line": 67,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 4 to 6 h",
+       "found": "1 per 4 to 6 h",
+       "line": 74,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 64,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "2 mL",
+       "found": "2 mL",
+       "line": 80,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 79,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "as needed",
+       "outcome": "kept",
+       "expected": "only when needed",
+       "found": "as needed",
+       "line": 116,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "med-oral-with-indications-and-instructions-c-cda2-1.xml",
+   "origin": "Medications/Med oral with indications and instructions/Med oral with indications and instructions(C-CDA2.1).xml",
+   "records_in": 3,
+   "error": null,
+   "counts": {
+    "kept": 16,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "ibuprofen 600 MG Oral Tablet",
+     "line": 93,
+     "end": 157,
+     "resource": "MedicationStatement/b48455cc-64cc-47fa-bced-e44388d78ec5",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "ibuprofen 600 MG Oral Tablet (197806)",
+       "found": "ibuprofen 600 MG Oral Tablet",
+       "line": 122,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20130310",
+       "found": "2013-03-10",
+       "line": 104,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 113,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 102,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1",
+       "found": "1",
+       "line": 115,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "as needed",
+       "outcome": "kept",
+       "expected": "only when needed",
+       "found": "as needed",
+       "line": 147,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "ibuprofen 600 MG Oral Tablet",
+     "line": 162,
+     "end": 227,
+     "resource": "MedicationStatement/8ee37982-1bff-4aa5-b3e9-9f0d49df2727",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "ibuprofen 600 MG Oral Tablet (197806)",
+       "found": "ibuprofen 600 MG Oral Tablet",
+       "line": 187,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20130310",
+       "found": "2013-03-10",
+       "line": 172,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 179,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 170,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1",
+       "found": "1",
+       "line": 181,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "medication",
+     "label": "ibuprofen 600 MG Oral Tablet",
+     "line": 234,
+     "end": 302,
+     "resource": "MedicationStatement/d117419a-9f7d-4695-bbd9-32be31cb5e1e",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "ibuprofen 600 MG Oral Tablet (197806)",
+       "found": "ibuprofen 600 MG Oral Tablet",
+       "line": 259,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20130310",
+       "found": "2013-03-10",
+       "line": 244,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 6 h",
+       "found": "1 per 6 h",
+       "line": 251,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "active",
+       "line": 242,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "1",
+       "found": "1",
+       "line": 253,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "medication-refused-c-cdar2-1.xml",
+   "origin": "Medications/Medication Refused/Medication Refused(C-CDAR2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 2,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "lisinopril 10 MG Oral Tablet",
+     "line": 50,
+     "end": 129,
+     "resource": "MedicationRequest/64910a7b-d762-4bba-a3e8-7bf0b95d751c",
+     "facts": [
+      {
+       "field": "negated",
+       "outcome": "kept",
+       "expected": "not taken / none known",
+       "found": "marked as negative",
+       "line": 50,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "lisinopril 10 MG Oral Tablet (314076)",
+       "found": "lisinopril 10 MG Oral Tablet",
+       "line": 71,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "no-medications-c-cda2-1.xml",
+   "origin": "Medications/No Medications/No Medications(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 1,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "Drug or medicament",
+     "line": 29,
+     "end": 78,
+     "resource": "MedicationRequest/a1ac2da4-9139-4cb0-97cc-f91cb1139737",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "Drug or medicament",
+       "found": "stated in the resource",
+       "line": 29,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "single-administration-of-medication-at-single-point-in-time-c-cda2-1.xml",
+   "origin": "Medications/Single administration of medication/Single administration of medication at single point in time(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 4,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 1
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "aspirin 81 MG Oral Tablet",
+     "line": 45,
+     "end": 104,
+     "resource": "MedicationStatement/b9d2b124-a01e-4a11-bb2c-e3aa308477a5",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "aspirin 81 MG Oral Tablet (243670)",
+       "found": "aspirin 81 MG Oral Tablet",
+       "line": 71,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "201309111603-0700",
+       "found": "2013-09-11T16:03:00-07:00",
+       "line": 60,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "unclear",
+       "expected": "completed",
+       "found": "active",
+       "line": 55,
+       "level": "",
+       "note": "The source says completed but gives no past end date."
+      },
+      {
+       "field": "dose",
+       "outcome": "kept",
+       "expected": "2",
+       "found": "2",
+       "line": 63,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 62,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "withdrawn-patient-reported-oral-medication-no-brand-c-cda2-1.xml",
+   "origin": "Medications/Withdrawn Patient reported oral medication/Withdrawn Patient reported oral medication no brand(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 6,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "medication",
+     "label": "Echinacea angustifolia extract",
+     "line": 51,
+     "end": 141,
+     "resource": "MedicationStatement/ddf4c236-512d-434d-8c6f-0486fd2152be",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Echinacea angustifolia extract (236121)",
+       "found": "Echinacea angustifolia extract",
+       "line": 88,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "start",
+       "outcome": "kept",
+       "expected": "20140409",
+       "found": "2014-04-09",
+       "line": 64,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "kept",
+       "expected": "20140510235959-0500",
+       "found": "2014-05-10T23:59:59-05:00",
+       "line": 66,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "frequency",
+       "outcome": "kept",
+       "expected": "every 1 d",
+       "found": "1 per 1 d",
+       "line": 74,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "completed",
+       "line": 61,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "route",
+       "outcome": "kept",
+       "expected": "Oral Route of Administration",
+       "found": "Oral Route of Administration",
+       "line": 76,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "active-problem-c-cda2-1.xml",
+   "origin": "Problems/Active Problem/Active Problem(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 3,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "Community acquired pneumonia",
+     "line": 55,
+     "end": 99,
+     "resource": "Condition/69c03c3d-f6b1-40ab-9eea-814b1831f2b6",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Community acquired pneumonia (385093006)",
+       "found": "Community acquired pneumonia",
+       "line": 73,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 49,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140227",
+       "found": "2014-02-27",
+       "line": 70,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "resolved-problem-c-cda2-1.xml",
+   "origin": "Problems/Complete or Resolved Problem/Resolved Problem(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 3,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 1,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "Acute pharyngitis",
+     "line": 59,
+     "end": 112,
+     "resource": "Condition/4f48401d-e0ab-44e4-a901-b52af592c8c4",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Acute pharyngitis (363746003)",
+       "found": "Acute pharyngitis",
+       "line": 80,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "ended",
+       "found": "resolved",
+       "line": 77,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140402",
+       "found": "2014-04-02",
+       "line": 74,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "end",
+       "outcome": "moved",
+       "expected": "20140405235959-0500",
+       "found": "2014-04-05T23:59:59-05:00, in another field",
+       "line": 77,
+       "level": "low",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "no-known-problems-c-cda2-1.xml",
+   "origin": "Problems/No Known Problems/No Known Problems(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 1,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "No known problems",
+     "line": 75,
+     "end": 109,
+     "resource": "Condition/0484a2d1-9935-4ba0-817d-b45b4ff5c435",
+     "facts": [
+      {
+       "field": "none known",
+       "outcome": "kept",
+       "expected": "No known problems",
+       "found": "stated in the resource",
+       "line": 75,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "patient-does-not-have-diabetes-c-cda2-1.xml",
+   "origin": "Problems/Patient Does Not Have Diabetes/Patient Does Not Have Diabetes(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 2,
+    "shortened": 1,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "Diabetes mellitus type 2 (disorder)",
+     "line": 82,
+     "end": 110,
+     "resource": "Condition/1a79ebd0-1b45-4754-8747-7fa2a19d227f",
+     "facts": [
+      {
+       "field": "negated",
+       "outcome": "kept",
+       "expected": "patient does NOT have this",
+       "found": "marked as negative",
+       "line": 82,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Diabetes mellitus type 2 (disorder) (44054006)",
+       "found": "Diabetes mellitus type 2 (disorder)",
+       "line": 104,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "shortened",
+       "expected": "20151201160506",
+       "found": "2015-12-01",
+       "line": 98,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "pregnancy-with-week-gestation-c-cda2-1.xml",
+   "origin": "Problems/Pregnancy with Week Gestation/Pregnancy with Week Gestation(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 3,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "Pregnancy",
+     "line": 60,
+     "end": 123,
+     "resource": "Condition/d4e5d232-ea9e-4906-9985-c6b9b10c1312",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Pregnancy (77386006)",
+       "found": "Pregnancy",
+       "line": 78,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 54,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20200103",
+       "found": "2020-01-03",
+       "line": 74,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "problem-targetsitecode-qualifier-c-cdar2-1.xml",
+   "origin": "Problems/Problem TargetSiteCode Qualifier/Problem TargetSiteCode Qualifier(C-CDAR2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 2,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 1,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "Below Knee Amputation Status",
+     "line": 56,
+     "end": 85,
+     "resource": "Condition/1cdd78a4-77b4-4b2c-af43-e683201a7ba8",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "lost",
+       "expected": "Below Knee Amputation Status (V49.75)",
+       "found": "text only: code=None code_system=None code_system_name=None code_system_version=None display_name=None original_text=ED(media_type=None, language=None, charset=None, compression=None, representation=None, value=None, reference=TEL(value='#ProblemDescription1', use=None, use_period=None, null_flavor=None)) translation=[CD(code='V49.75', code_system='2.16.840.1.113883.6.103', code_system_name='ICD-9', code_system_version=None, display_name='Below Knee Amputation Status', original_text=None, translation=None, qualifier=None, null_flavor=None)] qualifier=None null_flavor='OTH'",
+       "line": 71,
+       "level": "high",
+       "note": "The name survives but the code does not."
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 50,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140402",
+       "found": "2014-04-02",
+       "line": 68,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "problem-list-with-different-translation-and-qualifier-usages-c-cda2-1.xml",
+   "origin": "Problems/Problem Value, Translation, Qualifier examples/Problem List with different translation and qualifier usages(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 3,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "Secondary diabetes mellitus",
+     "line": 55,
+     "end": 122,
+     "resource": "Condition/5258d4d4-c798-49a4-b343-aacca3d8afd7",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Secondary diabetes mellitus (8801005)",
+       "found": "Secondary diabetes mellitus",
+       "line": 74,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 49,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "onset",
+       "outcome": "kept",
+       "expected": "20140227",
+       "found": "2014-02-27",
+       "line": 70,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "sdoh-problem-c-cda2-1.xml",
+   "origin": "Problems/SDOH Problem/SDOH Problem(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 2,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "problem",
+     "label": "Nutrition impaired due to limited access to healthful foods (finding)",
+     "line": 62,
+     "end": 119,
+     "resource": "Condition/ee67409b-614a-4aba-9cd7-412d77c85ad6",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Nutrition impaired due to limited access to healthful foods (finding) (445281000124101)",
+       "found": "Nutrition impaired due to limited access to healthful foods (finding)",
+       "line": 78,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "concern active",
+       "found": "active",
+       "line": 55,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-of-covid-test-positive-normal-c-cda2-1.xml",
+   "origin": "Results/Result COVID Positive/Results of COVID Test Positive Normal(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory specimen by NAA with probe detection",
+     "line": 63,
+     "end": 89,
+     "resource": "Observation/0cf8fd54-7bd6-465a-8ae8-7d54d3ce2d62",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory specimen by NAA with probe detection (94500-6)",
+       "found": "SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory specimen by NAA with probe detection",
+       "line": 72,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 76,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "202003221426-0500",
+       "found": "2020-03-22T14:26:00-05:00",
+       "line": 77,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "Detected",
+       "found": "Detected",
+       "line": 79,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Abnormal",
+       "found": "Abnormal",
+       "line": 80,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "result-panel-with-coded-values-of-negative-positive-c-cda2-1.xml",
+   "origin": "Results/Result panel with coded values of negative-positive/Result panel with coded values of negative-positive(C-CDA2.1).xml",
+   "records_in": 2,
+   "error": null,
+   "counts": {
+    "kept": 10,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Chlamydia trachomatis rRNA [Presence] in Urine by NAA with probe detection",
+     "line": 69,
+     "end": 95,
+     "resource": "Observation/81c52af1-5836-432c-8d2b-c4425815c055",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Chlamydia trachomatis rRNA [Presence] in Urine by NAA with probe detection (42931-6)",
+       "found": "Chlamydia trachomatis rRNA [Presence] in Urine by NAA with probe detection",
+       "line": 73,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 79,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201310221426-0500",
+       "found": "2013-10-22T14:26:00-05:00",
+       "line": 80,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "Negative",
+       "found": "Negative",
+       "line": 83,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 85,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Neisseria gonorrhoeae rRNA [Presence] in Urine by NAA with probe detection",
+     "line": 98,
+     "end": 133,
+     "resource": "Observation/51f8bb11-fed6-4add-bc48-65c50a8b7ce6",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Neisseria gonorrhoeae rRNA [Presence] in Urine by NAA with probe detection (60256-5)",
+       "found": "Neisseria gonorrhoeae rRNA [Presence] in Urine by NAA with probe detection",
+       "line": 102,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 108,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201310221426-0500",
+       "found": "2013-10-22T14:26:00-05:00",
+       "line": 109,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "Positive",
+       "found": "Positive",
+       "line": 111,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Abnormal",
+       "found": "Abnormal",
+       "line": 113,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "lab-with-multiple-reference-ranges-c-cda2-1.xml",
+   "origin": "Results/Result with Multiple Reference Ranges/Lab with Multiple Reference Ranges(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Nuclear Ab [Titer] in Serum by Immunofluorescence",
+     "line": 58,
+     "end": 116,
+     "resource": "Observation/cd9a405e-e956-45e7-9b43-15d1d7055fef",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Nuclear Ab [Titer] in Serum by Immunofluorescence (5048-4)",
+       "found": "Nuclear Ab [Titer] in Serum by Immunofluorescence",
+       "line": 63,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 67,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201703191230-0800",
+       "found": "2017-03-19T12:30:00-08:00",
+       "line": 68,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "Borderline, equal to 1:80",
+       "found": "Borderline, equal to 1:80",
+       "line": 69,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Abnormal",
+       "found": "Abnormal",
+       "line": 73,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "result-with-an-unstructured-string-as-value-urine-color-c-cda2-1.xml",
+   "origin": "Results/Result with an unstructured string as value (urine color)/Result with an unstructured string as value urine color (C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Color of Urine",
+     "line": 63,
+     "end": 78,
+     "resource": "Observation/a429cadf-ee04-479f-acd6-a00755d55ec4",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Color of Urine (5778-6)",
+       "found": "Color of Urine",
+       "line": 67,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 72,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "20131023090823-0500",
+       "found": "2013-10-23T09:08:23-05:00",
+       "line": 73,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "Amber",
+       "found": "Amber",
+       "line": 76,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 77,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "result-with-greater-than-a-specified-value-c-cda2-1.xml",
+   "origin": "Results/Result with greater than a specified value/Result with greater than a specified value(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 6,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Glucose [Mass/Volume] In Capillary Blood",
+     "line": 59,
+     "end": 104,
+     "resource": "Observation/74b17f0b-0c62-43d9-9594-b7720315af04",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Glucose [Mass/Volume] In Capillary Blood (32016-8)",
+       "found": "Glucose [Mass/Volume] In Capillary Blood",
+       "line": 63,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 68,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201403020908-0500",
+       "found": "2014-03-02T09:08:00-05:00",
+       "line": 69,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "more than 500 mg/dL",
+       "found": "more than 500 mg/dL",
+       "line": 72,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": ">",
+       "found": "Off scale high",
+       "line": 81,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 80 and at most 140 mg/dL",
+       "found": "at least 80 and at most 140 mg/dL",
+       "line": 85,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "result-with-lab-location-c-cdar2-1.xml",
+   "origin": "Results/Result with lab location/Result with lab location(C-CDAR2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 5,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "5811-5",
+     "line": 117,
+     "end": 146,
+     "resource": "Observation/725c813c-99fb-401a-a908-b2bd43a4fd0f",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "5811-5 (5811-5)",
+       "found": "5811-5",
+       "line": 121,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 131,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "20150622",
+       "found": "2015-06-22",
+       "line": 132,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "1.015 1",
+       "found": "1.015 1",
+       "line": 133,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 1.005 and at most 1.030 1",
+       "found": "at least 1.005 and at most 1.030 1",
+       "line": 140,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "result-with-non-numeric-physical-quantity-and-unit-c-cda2-1.xml",
+   "origin": "Results/Result with non-numeric physical quantity and unit/Result with non-numeric physical quantity and unit(C-CDA2.1).xml",
+   "records_in": 2,
+   "error": null,
+   "counts": {
+    "kept": 8,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Triglycerides",
+     "line": 70,
+     "end": 83,
+     "resource": "Observation/bf128b2b-74de-4c08-8e6b-59da122406de",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Triglycerides (3043-7)",
+       "found": "Triglycerides",
+       "line": 74,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 79,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201310200908-0500",
+       "found": "2013-10-20T09:08:00-05:00",
+       "line": 80,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "450 mg/dL",
+       "found": "450 mg/dL",
+       "line": 81,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Cholesterol in LDL by calculation",
+     "line": 86,
+     "end": 113,
+     "resource": "Observation/2bbcd145-e6eb-454c-815c-d13f709839bf",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Cholesterol in LDL by calculation (13457-7)",
+       "found": "Cholesterol in LDL by calculation",
+       "line": 90,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 95,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201310200908-0500",
+       "found": "2013-10-20T09:08:00-05:00",
+       "line": 96,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "Unable to calculate",
+       "found": "Unable to calculate",
+       "line": 99,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "chest-x-ray-with-narrative-report-c-cda2-1.xml",
+   "origin": "Results/Results Radiology with Image Narrative/Chest X ray with Narrative Report(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 3,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "XR Chest 2 Views",
+     "line": 66,
+     "end": 106,
+     "resource": "Observation/9d71db77-d589-4589-96b9-670aecf08ce4",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "XR Chest 2 Views (36643-5)",
+       "found": "XR Chest 2 Views",
+       "line": 71,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 77,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "20150225091059-0500",
+       "found": "2015-02-25T09:10:59-05:00",
+       "line": 79,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-unit-non-ucum-c-cda2-1.xml",
+   "origin": "Results/Results Unit Non-UCUM/Results Unit Non-UCUM(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 4,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Platelets [#/volume] in Blood",
+     "line": 64,
+     "end": 111,
+     "resource": "Observation/3dcad7b4-7e27-4f2f-9786-455741179f70",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Platelets [#/volume] in Blood (26515-7)",
+       "found": "Platelets [#/volume] in Blood",
+       "line": 68,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 75,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "20140213103700-0600",
+       "found": "2014-02-13T10:37:00-06:00",
+       "line": 76,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 90,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "basic-metabolic-panel-with-troponin-c-cda2-1.xml",
+   "origin": "Results/Results of Basic Metabolic Panel and Troponin/Basic Metabolic Panel with Troponin(C-CDA2.1).xml",
+   "records_in": 9,
+   "error": null,
+   "counts": {
+    "kept": 54,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Sodium [Moles/\u200bvolume] in Blood",
+     "line": 132,
+     "end": 162,
+     "resource": "Observation/5c01bb71-7d71-4cf8-8717-d0722db320f4",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Sodium [Moles/\u200bvolume] in Blood (2947-0)",
+       "found": "Sodium [Moles/\u200bvolume] in Blood",
+       "line": 138,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 146,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210020908-0500",
+       "found": "2012-10-02T09:08:00-05:00",
+       "line": 147,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "140 mmol/L",
+       "found": "140 mmol/L",
+       "line": 148,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 149,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 135 and at most 145 mmol/L",
+       "found": "at least 135 and at most 145 mmol/L",
+       "line": 154,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Potassium [Moles/\u200bvolume] in Blood",
+     "line": 165,
+     "end": 193,
+     "resource": "Observation/1a069e98-9861-42e5-bca8-30927718e6f5",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Potassium [Moles/\u200bvolume] in Blood (6298-4)",
+       "found": "Potassium [Moles/\u200bvolume] in Blood",
+       "line": 169,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 177,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210020908-0500",
+       "found": "2012-10-02T09:08:00-05:00",
+       "line": 178,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "4.2 mmol/L",
+       "found": "4.2 mmol/L",
+       "line": 179,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 180,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 3.5 and at most 5.2 mmol/L",
+       "found": "at least 3.5 and at most 5.2 mmol/L",
+       "line": 185,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Chloride [Moles/volume] in Blood",
+     "line": 196,
+     "end": 224,
+     "resource": "Observation/8a5840bd-33f3-4f45-a45a-429c7541c43d",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Chloride [Moles/volume] in Blood (2069-3)",
+       "found": "Chloride [Moles/volume] in Blood",
+       "line": 200,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 208,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210020908-0500",
+       "found": "2012-10-02T09:08:00-05:00",
+       "line": 209,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "98 mmol/L",
+       "found": "98 mmol/L",
+       "line": 210,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 211,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 95 and at most 110 mmol/L",
+       "found": "at least 95 and at most 110 mmol/L",
+       "line": 216,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Carbon dioxide, total [Moles/volume] in Serum or Plasma",
+     "line": 227,
+     "end": 256,
+     "resource": "Observation/6d8c30e5-ca81-4125-9eb5-937926b98194",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Carbon dioxide, total [Moles/volume] in Serum or Plasma (2028-9)",
+       "found": "Carbon dioxide, total [Moles/volume] in Serum or Plasma",
+       "line": 232,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 240,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210020908-0500",
+       "found": "2012-10-02T09:08:00-05:00",
+       "line": 241,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "24 mmol/L",
+       "found": "24 mmol/L",
+       "line": 242,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 243,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 23 and at most 29 mmol/L",
+       "found": "at least 23 and at most 29 mmol/L",
+       "line": 248,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Urea nitrogen [Mass/volume] in Blood",
+     "line": 259,
+     "end": 287,
+     "resource": "Observation/051b5d29-b297-47d1-9118-955d98c6f607",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Urea nitrogen [Mass/volume] in Blood (6299-2)",
+       "found": "Urea nitrogen [Mass/volume] in Blood",
+       "line": 263,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 271,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210020908-0500",
+       "found": "2012-10-02T09:08:00-05:00",
+       "line": 272,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "10 md/dL",
+       "found": "10 md/dL",
+       "line": 273,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 274,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 8 and at most 24 mg/dL",
+       "found": "at least 8 and at most 24 mg/dL",
+       "line": 279,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Creatinine [Mass/volume] in Blood",
+     "line": 290,
+     "end": 318,
+     "resource": "Observation/7c7691ab-0d3e-4f62-9afe-1aa3eca63900",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Creatinine [Mass/volume] in Blood (38483-4)",
+       "found": "Creatinine [Mass/volume] in Blood",
+       "line": 294,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 302,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210020908-0500",
+       "found": "2012-10-02T09:08:00-05:00",
+       "line": 303,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "1.2 mg/dL",
+       "found": "1.2 mg/dL",
+       "line": 304,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 305,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 0.8 and at most 1.3 mg/dL",
+       "found": "at least 0.8 and at most 1.3 mg/dL",
+       "line": 310,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Glucose [Mass/volume] in Blood",
+     "line": 321,
+     "end": 361,
+     "resource": "Observation/8707e30a-e1f7-4bfb-ac3a-2869f49d30ad",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Glucose [Mass/volume] in Blood (2339-0)",
+       "found": "Glucose [Mass/volume] in Blood",
+       "line": 325,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 333,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210020908-0500",
+       "found": "2012-10-02T09:08:00-05:00",
+       "line": 334,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "185 mmol/L",
+       "found": "185 mmol/L",
+       "line": 335,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "High",
+       "found": "High",
+       "line": 336,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 70 and at most 140 mg/dL",
+       "found": "at least 70 and at most 140 mg/dL",
+       "line": 341,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma",
+     "line": 379,
+     "end": 407,
+     "resource": "Observation/ac2238ba-7788-4b1c-a612-e1d7132ad049",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma (6598-7)",
+       "found": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma",
+       "line": 383,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 391,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210020908-0500",
+       "found": "2012-10-02T09:08:00-05:00",
+       "line": 392,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "0.01 ng/mL",
+       "found": "0.01 ng/mL",
+       "line": 393,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 394,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 0.0 and at most 0.1 ng/mL",
+       "found": "at least 0.0 and at most 0.1 ng/mL",
+       "line": 399,
+       "level": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "result",
+     "label": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma",
+     "line": 424,
+     "end": 452,
+     "resource": "Observation/dd940fc1-6f40-4e80-8420-025a61678071",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma (6598-7)",
+       "found": "Troponin T.Cardiac [Mass/Volume] In Serum Or Plasma",
+       "line": 428,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 436,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201210031008-0500",
+       "found": "2012-10-03T10:08:00-05:00",
+       "line": 437,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "0.01 ng/mL",
+       "found": "0.01 ng/mL",
+       "line": 438,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 439,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 0.0 and at most 0.1 ng/mL",
+       "found": "at least 0.0 and at most 0.1 ng/mL",
+       "line": 444,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-of-co2-test-normal-c-cda2-1.xml",
+   "origin": "Results/Results of CO2 Test/Results of CO2 Test Normal(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 6,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Carbon dioxide",
+     "line": 57,
+     "end": 90,
+     "resource": "Observation/adb3bf67-8892-4607-9766-941c3bf85e26",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Carbon dioxide (2028-9)",
+       "found": "Carbon dioxide",
+       "line": 61,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 70,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201208151005-0800",
+       "found": "2012-08-15T10:05:00-08:00",
+       "line": 72,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "27 mmol/L",
+       "found": "27 mmol/L",
+       "line": 73,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 75,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 23 and at most 29 mmol/L",
+       "found": "at least 23 and at most 29 mmol/L",
+       "line": 82,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-panel-with-pending-component-c-cda2-1.xml",
+   "origin": "Results/Results panel with pending component/Results panel with pending component(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 3,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Leukocytes [#/\u200bvolume] in Blood by Manual count",
+     "line": 60,
+     "end": 78,
+     "resource": "Observation/36c26e4b-bda4-4b50-bb53-fa6a3e487717",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Leukocytes [#/\u200bvolume] in Blood by Manual count (804-5)",
+       "found": "Leukocytes [#/\u200bvolume] in Blood by Manual count",
+       "line": 64,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "active",
+       "found": "registered",
+       "line": 71,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "20120806",
+       "found": "2012-08-06",
+       "line": 72,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-with-less-than-specific-value-c-cda2-1.xml",
+   "origin": "Results/Results with less than specific value/Results with less than specific value(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 6,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Natriuretic Peptide B [Mass/Volume] In Blood",
+     "line": 61,
+     "end": 93,
+     "resource": "Observation/d8d0e6db-b00c-491a-aedd-3115395ee314",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Natriuretic Peptide B [Mass/Volume] In Blood (42637-9)",
+       "found": "Natriuretic Peptide B [Mass/Volume] In Blood",
+       "line": 65,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 70,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201310200908-0500",
+       "found": "2013-10-20T09:08:00-05:00",
+       "line": 71,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "at least 0 and at most 5 pg/mL",
+       "found": "at least 0 and at most 5 pg/mL",
+       "line": 73,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 81,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 0 and at most 100 pg/mL",
+       "found": "at least 0 and at most 100 pg/mL",
+       "line": 85,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "results-with-translation-unit-c-cda2-1.xml",
+   "origin": "Results/Results with translation unit/Results with translation unit(C-CDA2.1).xml",
+   "records_in": 1,
+   "error": null,
+   "counts": {
+    "kept": 6,
+    "shortened": 0,
+    "caution": 0,
+    "moved": 0,
+    "changed": 0,
+    "lost": 0,
+    "unclear": 0
+   },
+   "records": [
+    {
+     "kind": "result",
+     "label": "Platelets [#/volume] in Blood",
+     "line": 59,
+     "end": 98,
+     "resource": "Observation/4872f1df-d665-4686-acb9-5af7af4ff69a",
+     "facts": [
+      {
+       "field": "code",
+       "outcome": "kept",
+       "expected": "Platelets [#/volume] in Blood (26515-7)",
+       "found": "Platelets [#/volume] in Blood",
+       "line": 63,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "status",
+       "outcome": "kept",
+       "expected": "completed",
+       "found": "final",
+       "line": 68,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "time",
+       "outcome": "kept",
+       "expected": "201310200908-0500",
+       "found": "2013-10-20T09:08:00-05:00",
+       "line": 70,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "value",
+       "outcome": "kept",
+       "expected": "152 10*3/uL",
+       "found": "152 10*3/uL",
+       "line": 74,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "interpretation",
+       "outcome": "kept",
+       "expected": "Normal",
+       "found": "Normal",
+       "line": 75,
+       "level": "",
+       "note": ""
+      },
+      {
+       "field": "reference range",
+       "outcome": "kept",
+       "expected": "at least 150 and at most 400 10*3/uL",
+       "found": "at least 150 and at most 400 10*3/uL",
+       "line": 90,
+       "level": "",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "c7f6fa8b-e474-4794-b372-b45fdde98e85",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "med-every-4-6-hours-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:30a1a3e9-8677-4c81-b652-bda73eea73cb",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:1772c459-e74d-4747-be3e-069dee33aba2",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "History of Medication Use"
+        }
+       ],
+       "text": "History of Medication Use"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Instructions</th><th>Dosage</th><th>Effective Dates (start - stop)</th><th>Status</th></tr></thead><tbody><tr id=\"Medication_1\"><td><span id=\"MedicationName_1\">Sudafed 30mg Oral Tablet</span></td><td><span>take 2 tablets every 4-6 hours</span></td><td><span>30 MG</span></td><td>Jan-18-2014 -</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f660b383-da1a-4d92-aaa6-7084c2a4b09e"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:c7f6fa8b-e474-4794-b372-b45fdde98e85"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "30a1a3e9-8677-4c81-b652-bda73eea73cb",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:30a1a3e9-8677-4c81-b652-bda73eea73cb"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "18ce7baa-8734-4455-b57e-aff441b5430b",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:18ce7baa-8734-4455-b57e-aff441b5430b"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "1772c459-e74d-4747-be3e-069dee33aba2",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:1772c459-e74d-4747-be3e-069dee33aba2"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "f660b383-da1a-4d92-aaa6-7084c2a4b09e",
+    "identifier": [
+     {
+      "system": "urn:uuid:36edd5f0-0b15-49f6-a395-7752b4f18b77",
+      "value": "urn:uuid:36edd5f0-0b15-49f6-a395-7752b4f18b77"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1049529",
+       "display": "pseudoephedrine hydrochloride 30 MG Oral Tablet [Sudafed]"
+      }
+     ],
+     "text": "pseudoephedrine hydrochloride 30 MG Oral Tablet [Sudafed]"
+    },
+    "subject": {
+     "reference": "urn:uuid:30a1a3e9-8677-4c81-b652-bda73eea73cb",
+     "display": "Example Patient"
+    },
+    "authoredOn": "2014-01-18",
+    "requester": {
+     "reference": "urn:uuid:079a20ba-400b-4b61-bf3e-035c2525a086",
+     "display": "Heartly Sixer MD"
+    },
+    "dosageInstruction": [
+     {
+      "timing": {
+       "repeat": {
+        "boundsPeriod": {
+         "start": "2014-01-18"
+        },
+        "period": 4,
+        "periodUnit": "h",
+        "periodMax": 6
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38288",
+         "display": "Oral Route of Administration"
+        }
+       ],
+       "text": "Oral Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 2
+        }
+       }
+      ]
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_1\"><td><span id=\"MedicationName_1\">Sudafed 30mg Oral Tablet</span></td><td><span>take 2 tablets every 4-6 hours</span></td><td><span>30 MG</span></td><td>Jan-18-2014 -</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:f660b383-da1a-4d92-aaa6-7084c2a4b09e"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "079a20ba-400b-4b61-bf3e-035c2525a086",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "66666"
+     }
+    ],
+    "name": [
+     {
+      "text": "Heartly Sixer MD",
+      "family": "Sixer",
+      "given": [
+       "Heartly"
+      ],
+      "suffix": [
+       "MD"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(301)666-6666",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "6666 StreetName St."
+      ],
+      "city": "Silver Spring",
+      "state": "MD",
+      "postalCode": "20901",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:079a20ba-400b-4b61-bf3e-035c2525a086"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "928cc2a9-f07a-4421-b1f5-84c161e9b58b",
+    "target": [
+     {
+      "reference": "urn:uuid:f660b383-da1a-4d92-aaa6-7084c2a4b09e"
+     }
+    ],
+    "recorded": "2014-01-18",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:079a20ba-400b-4b61-bf3e-035c2525a086",
+       "display": "Heartly Sixer MD"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:928cc2a9-f07a-4421-b1f5-84c161e9b58b"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "med-every-4-6-hours-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

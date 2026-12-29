@@ -1,0 +1,207 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "2f9272fb-f87c-428f-9605-1c969f6bee33",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "drug-mixture-c-cdar2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:cfae67d8-f092-4217-9cca-14fb5a63a553",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:aab104fc-3195-48bb-b4c7-74e0f8a7c834",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Medications",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "History of Medication use Narrative"
+        }
+       ],
+       "text": "History of Medication use Narrative"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2aa5e34c-6bb7-4740-9358-499b59f6ebd1"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2f9272fb-f87c-428f-9605-1c969f6bee33"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "cfae67d8-f092-4217-9cca-14fb5a63a553",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:cfae67d8-f092-4217-9cca-14fb5a63a553"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "f8863638-4179-4efe-83c1-fb5602df49d7",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f8863638-4179-4efe-83c1-fb5602df49d7"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "aab104fc-3195-48bb-b4c7-74e0f8a7c834",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:aab104fc-3195-48bb-b4c7-74e0f8a7c834"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "2aa5e34c-6bb7-4740-9358-499b59f6ebd1",
+    "identifier": [
+     {
+      "system": "urn:oid:1.2.840.114350.1.13.861.1.7.2.798268",
+      "value": "1012722087"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "medicationCodeableConcept": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ],
+     "text": "Medication information not provided"
+    },
+    "subject": {
+     "reference": "urn:uuid:cfae67d8-f092-4217-9cca-14fb5a63a553",
+     "display": "Example Patient"
+    },
+    "dosageInstruction": [
+     {
+      "timing": {
+       "repeat": {
+        "boundsPeriod": {
+         "start": "2022-01-11",
+         "end": "2022-01-19T05:59:00+00:00"
+        },
+        "period": 0.5,
+        "periodUnit": "d"
+       }
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38289",
+         "display": "Oropharyngeal Route of Administration"
+        }
+       ],
+       "text": "Oropharyngeal Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 5,
+         "unit": "mL",
+         "system": "http://unitsofmeasure.org",
+         "code": "mL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2aa5e34c-6bb7-4740-9358-499b59f6ebd1"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "drug-mixture-c-cdar2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

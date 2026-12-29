@@ -1,0 +1,262 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "7c83a439-633d-4647-8844-e6b6adcbad50",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "lab-with-multiple-reference-ranges-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:281b88f9-4826-4bcb-ba7b-1b5404444a3d",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:661273c6-83ef-4bf1-b547-1cd89374066f",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "RESULTS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "Relevant diagnostic tests/laboratory data Narrative"
+        }
+       ],
+       "text": "Relevant diagnostic tests/laboratory data Narrative"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Test Name</th><th>Results</th><th>Reference Range</th><th>Interpretation</th></tr></thead><tbody><tr id=\"result1\"><td>Antinuclear Antibodies, IFA</td><td>Borderline, equal to 1:80</td><td>Negative: &lt;1:80 Borderline: 1:80 Positive: &gt;1:80</td><td>Abnormal</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:04708e8e-2648-487f-ac19-c8363cbaab7b"
+       },
+       {
+        "reference": "urn:uuid:cd9a405e-e956-45e7-9b43-15d1d7055fef"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:7c83a439-633d-4647-8844-e6b6adcbad50"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "281b88f9-4826-4bcb-ba7b-1b5404444a3d",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:281b88f9-4826-4bcb-ba7b-1b5404444a3d"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "f20b27ca-6f9f-46b0-bc8e-6631cba9e6fa",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:f20b27ca-6f9f-46b0-bc8e-6631cba9e6fa"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "661273c6-83ef-4bf1-b547-1cd89374066f",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:661273c6-83ef-4bf1-b547-1cd89374066f"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "04708e8e-2648-487f-ac19-c8363cbaab7b",
+    "identifier": [
+     {
+      "system": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:7d5a02b0-67a4-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5048-4",
+       "display": "Nuclear Ab [Titer] in Serum by Immunofluorescence"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:281b88f9-4826-4bcb-ba7b-1b5404444a3d",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2017-03-19T12:30:00-08:00",
+    "result": [
+     {
+      "reference": "urn:uuid:cd9a405e-e956-45e7-9b43-15d1d7055fef",
+      "display": "Nuclear Ab [Titer] in Serum by Immunofluorescence"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:04708e8e-2648-487f-ac19-c8363cbaab7b"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "cd9a405e-e956-45e7-9b43-15d1d7055fef",
+    "identifier": [
+     {
+      "system": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66",
+      "value": "urn:uuid:107c2dc0-67a5-11db-bd13-0800200c9a66"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5048-4",
+       "display": "Nuclear Ab [Titer] in Serum by Immunofluorescence"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:281b88f9-4826-4bcb-ba7b-1b5404444a3d",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2017-03-19T12:30:00-08:00",
+    "valueString": "Borderline, equal to 1:80",
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "A",
+        "display": "Abnormal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "text": "Negative, less than 1:80"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"result1\"><td>Antinuclear Antibodies, IFA</td><td>Borderline, equal to 1:80</td><td>Negative: &lt;1:80 Borderline: 1:80 Positive: &gt;1:80</td><td>Abnormal</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:cd9a405e-e956-45e7-9b43-15d1d7055fef"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "lab-with-multiple-reference-ranges-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

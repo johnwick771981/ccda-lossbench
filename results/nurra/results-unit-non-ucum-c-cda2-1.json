@@ -1,0 +1,256 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "49bc14fc-7e9c-444c-8586-caed032dd46c",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "results-unit-non-ucum-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:16c6afa2-6467-4e9a-a16d-747f93cb40a7",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:da057461-c4e6-4d79-999c-946fe07baa56",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "Relevant diagnostic tests and/or laboratory data"
+        }
+       ],
+       "text": "Relevant diagnostic tests and/or laboratory data"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Description</th><th>Value / Unit</th><th>Interpretation</th><th>Reference Range</th></tr></thead><tbody><tr><th><span id=\"test1\">CBC</span>at 02-13-2014 10:37a</th></tr><tr><td id=\"component1\">Platelet count</td><td>152 THOUS/MCL</td><td>Normal</td><td>150-400</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:15fd04f6-314a-477c-8f24-2fcaa61804fc"
+       },
+       {
+        "reference": "urn:uuid:3dcad7b4-7e27-4f2f-9786-455741179f70"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:49bc14fc-7e9c-444c-8586-caed032dd46c"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "16c6afa2-6467-4e9a-a16d-747f93cb40a7",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:16c6afa2-6467-4e9a-a16d-747f93cb40a7"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "4395854c-8eec-4cff-8b96-e81ea3e3e7c4",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:4395854c-8eec-4cff-8b96-e81ea3e3e7c4"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "da057461-c4e6-4d79-999c-946fe07baa56",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:da057461-c4e6-4d79-999c-946fe07baa56"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "15fd04f6-314a-477c-8f24-2fcaa61804fc",
+    "identifier": [
+     {
+      "system": "urn:oid:1.2.3.4",
+      "value": "abcd"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "57021-8",
+       "display": "CBC W Auto Differential panel"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:16c6afa2-6467-4e9a-a16d-747f93cb40a7",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2014-02-13T10:37:00-06:00",
+    "result": [
+     {
+      "reference": "urn:uuid:3dcad7b4-7e27-4f2f-9786-455741179f70",
+      "display": "Platelets [#/volume] in Blood"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:15fd04f6-314a-477c-8f24-2fcaa61804fc"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3dcad7b4-7e27-4f2f-9786-455741179f70",
+    "identifier": [
+     {
+      "system": "urn:oid:1.2.3.4.5",
+      "value": "efgh"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26515-7",
+       "display": "Platelets [#/volume] in Blood"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:16c6afa2-6467-4e9a-a16d-747f93cb40a7",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2014-02-13T10:37:00-06:00",
+    "valueQuantity": {
+     "value": 152,
+     "unit": "THOUS/MCL"
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:3dcad7b4-7e27-4f2f-9786-455741179f70"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "results-unit-non-ucum-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

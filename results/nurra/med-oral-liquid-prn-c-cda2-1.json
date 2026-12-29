@@ -1,0 +1,305 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "a6d94912-5f5c-43e4-a3a4-fcd4c0cf65b9",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "med-oral-liquid-prn-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:959a2088-aaa7-421c-b96e-632681ac1bd9",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b280e7cf-b1d4-429f-8847-b9e78264ad6c",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "MEDICATIONS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0",
+         "display": "History of Medication Use"
+        }
+       ],
+       "text": "History of Medication Use"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Medication</th><th>Instructions</th><th>Dosage</th><th>Effective Dates (start - stop)</th><th>Status</th></tr></thead><tbody><tr id=\"Medication_1\"><td><span id=\"MedicationName_1\">Noscapine 3 MG/ML Oral Solution</span></td><td><span>every 4 to 6 hours prn for cough</span></td><td><span>6 mg (2 mL)</span></td><td>12/21/17 - 12/31/17</td><td>Active</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:11aadbe2-1e14-4ec2-b544-e25773b833c8"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:a6d94912-5f5c-43e4-a3a4-fcd4c0cf65b9"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "959a2088-aaa7-421c-b96e-632681ac1bd9",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:959a2088-aaa7-421c-b96e-632681ac1bd9"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "e3bf3360-eba7-4fe9-bb3e-07aabfa20ce8",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e3bf3360-eba7-4fe9-bb3e-07aabfa20ce8"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b280e7cf-b1d4-429f-8847-b9e78264ad6c",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:b280e7cf-b1d4-429f-8847-b9e78264ad6c"
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "11aadbe2-1e14-4ec2-b544-e25773b833c8",
+    "identifier": [
+     {
+      "system": "urn:uuid:7482acd4-693c-4539-b0db-f21c2bf477c0",
+      "value": "1015"
+     }
+    ],
+    "status": "active",
+    "intent": "plan",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "102494",
+       "display": "Noscapine 3 MG/ML Oral Solution"
+      }
+     ],
+     "text": "Noscapine 3 MG/ML Oral Solution"
+    },
+    "subject": {
+     "reference": "urn:uuid:959a2088-aaa7-421c-b96e-632681ac1bd9",
+     "display": "Example Patient"
+    },
+    "authoredOn": "2017-12-21T09:30:00-05:00",
+    "requester": {
+     "reference": "urn:uuid:edee034c-4005-47cd-bf9a-43a2ba406f3c",
+     "display": "Vincent Boombatz MD"
+    },
+    "dosageInstruction": [
+     {
+      "timing": {
+       "repeat": {
+        "boundsPeriod": {
+         "start": "2017-12-21",
+         "end": "2017-12-31"
+        },
+        "period": 4,
+        "periodUnit": "h",
+        "periodMax": 6
+       }
+      },
+      "asNeededCodeableConcept": {
+       "coding": [
+        {
+         "system": "http://snomed.info/sct",
+         "code": "49727002",
+         "display": "Cough"
+        }
+       ],
+       "text": "Cough"
+      },
+      "route": {
+       "coding": [
+        {
+         "system": "http://ncimeta.nci.nih.gov",
+         "code": "C38288",
+         "display": "Oral Route of Administration"
+        }
+       ],
+       "text": "Oral Route of Administration"
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 2,
+         "unit": "mL",
+         "system": "http://unitsofmeasure.org",
+         "code": "mL"
+        }
+       }
+      ]
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"Medication_1\"><td><span id=\"MedicationName_1\">Noscapine 3 MG/ML Oral Solution</span></td><td><span>every 4 to 6 hours prn for cough</span></td><td><span>6 mg (2 mL)</span></td><td>12/21/17 - 12/31/17</td><td>Active</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:11aadbe2-1e14-4ec2-b544-e25773b833c8"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "edee034c-4005-47cd-bf9a-43a2ba406f3c",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "54321"
+     }
+    ],
+    "name": [
+     {
+      "text": "Vincent Boombatz MD",
+      "family": "Boombatz",
+      "given": [
+       "Vincent"
+      ],
+      "suffix": [
+       "MD"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(212)123-4567",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "9987 ProviderPractice St."
+      ],
+      "city": "Anytown",
+      "state": "NY",
+      "postalCode": "99999",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:edee034c-4005-47cd-bf9a-43a2ba406f3c"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "5b8c0cbb-0405-4719-afb1-1d07fda94422",
+    "target": [
+     {
+      "reference": "urn:uuid:11aadbe2-1e14-4ec2-b544-e25773b833c8"
+     }
+    ],
+    "recorded": "2017-12-21T09:30:00-05:00",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:edee034c-4005-47cd-bf9a-43a2ba406f3c",
+       "display": "Vincent Boombatz MD"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:5b8c0cbb-0405-4719-afb1-1d07fda94422"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "med-oral-liquid-prn-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

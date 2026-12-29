@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wrapper written by ccda-lossbench. The clinical content below is HL7's example, unchanged:
+     Medications/Free Text Medication SIG/Free Text Medication SIG (C-CDAR2.1).xml -->
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdtc="urn:hl7-org:sdtc" xmlns:voc="urn:hl7-org:v3/voc">
+<realmCode code="US"/><typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+<templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2015-08-01"/><templateId root="2.16.840.1.113883.10.20.22.1.2" extension="2015-08-01"/>
+<id root="2.16.840.1.113883.19.5" extension="free-text-medication-sig-c-cdar2-1"/><code code="34133-9" codeSystem="2.16.840.1.113883.6.1" displayName="Summarization of Episode Note"/>
+<title>Example</title><effectiveTime value="20240101120000+0000"/><confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25"/><languageCode code="en-US"/>
+<recordTarget><patientRole><id root="2.16.840.1.113883.19.5" extension="patient-1"/><addr nullFlavor="UNK"/><telecom nullFlavor="UNK"/>
+<patient><name><given>Example</given><family>Patient</family></name><administrativeGenderCode code="F" codeSystem="2.16.840.1.113883.5.1"/><birthTime value="19700101"/></patient></patientRole></recordTarget>
+<author><time value="20240101120000+0000"/><assignedAuthor><id root="2.16.840.1.113883.19.5" extension="author-1"/><addr nullFlavor="UNK"/><telecom nullFlavor="UNK"/>
+<assignedPerson><name><given>Example</given><family>Author</family></name></assignedPerson></assignedAuthor></author>
+<custodian><assignedCustodian><representedCustodianOrganization><id root="2.16.840.1.113883.19.5"/><name>Example Clinic</name><telecom nullFlavor="UNK"/><addr nullFlavor="UNK"/></representedCustodianOrganization></assignedCustodian></custodian>
+<component><structuredBody>
+<component>
+<section>
+    <templateId root="2.16.840.1.113883.10.20.22.2.1.1" extension="2014-06-09"/>
+    <!-- Medication Section (entries required) -->
+    <code code="10160-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="History of Medication Use"/>
+    <title>MEDICATIONS</title>
+    <text>
+        <table border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Medication</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr ID="Medication_1">
+                     <td><!-- This shouldn't be used if a medication substance can be coded -->
+                        <content ID="MedicationSIG">Experimental '150 cure-all drug', take one tab by mouth every morning</content>
+                    </td>
+                    <td>Jan 10 2018</td>
+                    <td>Active</td> 
+                </tr>
+            </tbody>
+        </table>
+    </text>
+    <entry typeCode="DRIV">
+        <substanceAdministration classCode="SBADM" moodCode="EVN">
+            <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09"/>
+            <id root="1310a2d3-f888-4722-b4c4-a3c5911ac7f9"/>
+            <text>
+                <!-- This reference refers to medication information in unstructured portion of section-->
+                <reference value="#Medication_1"/>
+            </text>
+            <statusCode code="active"/>
+            <!-- This first effectiveTime shows that medication was added on January 10, 2018 (not known to have stopped)-->
+            <effectiveTime xsi:type="IVL_TS">
+                <low value="20180110"/>
+                <high nullFlavor="NI"/>
+            </effectiveTime>
+           <doseQuantity nullFlavor="UNK"/>
+            <consumable typeCode="CSM">
+                <manufacturedProduct classCode="MANU">
+                    <!-- ** Medication information ** -->
+                    <templateId root="2.16.840.1.113883.10.20.22.4.23" extension="2014-06-09"/>
+                    <manufacturedMaterial>
+                        <!-- Medications should be specified at a level corresponding to prescription when possible - coded information isn't available -->
+                        <code nullFlavor="UNK"/>                      
+                    </manufacturedMaterial>
+                </manufacturedProduct>
+            </consumable>
+            <entryRelationship typeCode="COMP">
+                <substanceAdministration classCode="SBADM" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.10.20.22.4.147"/>
+                    <code code="76662-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Medication Instructions"/>
+                    <text>
+                        <!-- Reference into the section.text to a tag that ONLY contains free text SIG -->
+                        <reference value="#MedicationSIG"/>
+                    </text>
+                    <consumable>
+                        <manufacturedProduct>
+                            <manufacturedLabeledDrug nullFlavor="NA"/>
+                        </manufacturedProduct>
+                    </consumable>
+                </substanceAdministration>
+            </entryRelationship>
+        </substanceAdministration>
+    </entry>
+</section>
+
+
+</component>
+</structuredBody></component></ClinicalDocument>

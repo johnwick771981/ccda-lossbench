@@ -1,0 +1,350 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "22396a55-f146-46f2-93b9-ca84fec63761",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "result-panel-with-coded-values-of-negative-positive-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:268cc6fe-3cdb-4426-8617-f4644a28882e",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2",
+         "display": "Relevant diagnostic tests and/or laboratory data"
+        }
+       ],
+       "text": "Relevant diagnostic tests and/or laboratory data"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Description</th><th>Value / Unit</th><th>Interpretation</th><th>Reference Range</th></tr></thead><tbody><tr><th>Chlamydia trachomatis and Neisseria gonorrhoeae rRNA panel -\n\t\t\t\t\t\tUrine by Probe and target amplification method at 10-22-2013 2:26p</th></tr><tr id=\"LabResult3\"><td>Chlamydia trachomatis rRNA [Presence] in Urine by Probe and target\n\t\t\t\t\t\tamplification method R</td><td>Negative</td><td>Normal</td><td>Negative</td></tr><tr id=\"LabResult4\"><td>Neisseria gonorrhoeae rRNA [Presence] in Urine by Probe and target\n\t\t\t\t\t\tamplification method R</td><td>Positive</td><td>Abnormal</td><td>Negative</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dfafadcb-7f54-46ae-8db8-de2533cb4f4e"
+       },
+       {
+        "reference": "urn:uuid:81c52af1-5836-432c-8d2b-c4425815c055"
+       },
+       {
+        "reference": "urn:uuid:51f8bb11-fed6-4add-bc48-65c50a8b7ce6"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:22396a55-f146-46f2-93b9-ca84fec63761"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "bb356a96-6607-4ac2-84c3-b61b36b9b996",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "d0b7a0b2-a5ae-49d7-8bb2-ed07add6d313",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:d0b7a0b2-a5ae-49d7-8bb2-ed07add6d313"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "268cc6fe-3cdb-4426-8617-f4644a28882e",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:268cc6fe-3cdb-4426-8617-f4644a28882e"
+  },
+  {
+   "resource": {
+    "resourceType": "DiagnosticReport",
+    "id": "dfafadcb-7f54-46ae-8db8-de2533cb4f4e",
+    "identifier": [
+     {
+      "system": "urn:uuid:b5684bf0-eb6f-46dd-9f2e-b6cbcc4196fd",
+      "value": "urn:uuid:b5684bf0-eb6f-46dd-9f2e-b6cbcc4196fd"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+        "code": "LAB",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "70161-5",
+       "display": "Chlamydia trachomatis and Neisseria gonorrhoeae rRNA panel - Urine by NAA with probe detection"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2013-10-22T14:26:00-05:00",
+    "result": [
+     {
+      "reference": "urn:uuid:81c52af1-5836-432c-8d2b-c4425815c055",
+      "display": "Chlamydia trachomatis rRNA [Presence] in Urine by NAA with probe detection"
+     },
+     {
+      "reference": "urn:uuid:51f8bb11-fed6-4add-bc48-65c50a8b7ce6",
+      "display": "Neisseria gonorrhoeae rRNA [Presence] in Urine by NAA with probe detection"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:dfafadcb-7f54-46ae-8db8-de2533cb4f4e"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "81c52af1-5836-432c-8d2b-c4425815c055",
+    "identifier": [
+     {
+      "system": "urn:uuid:5a6be91a-32d5-4d24-a8bd-07d10a3ef14d",
+      "value": "urn:uuid:5a6be91a-32d5-4d24-a8bd-07d10a3ef14d"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "42931-6",
+       "display": "Chlamydia trachomatis rRNA [Presence] in Urine by NAA with probe detection"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2013-10-22T14:26:00-05:00",
+    "valueCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "260385009",
+       "display": "Negative"
+      }
+     ]
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "N",
+        "display": "Normal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "text": "A negative value is a normal result"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"LabResult3\"><td>Chlamydia trachomatis rRNA [Presence] in Urine by Probe and target\n\t\t\t\t\t\tamplification method R</td><td>Negative</td><td>Normal</td><td>Negative</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:81c52af1-5836-432c-8d2b-c4425815c055"
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "51f8bb11-fed6-4add-bc48-65c50a8b7ce6",
+    "identifier": [
+     {
+      "system": "urn:uuid:404bba0e-1c76-4265-afb5-1a57b55e128b",
+      "value": "urn:uuid:404bba0e-1c76-4265-afb5-1a57b55e128b"
+     }
+    ],
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory",
+        "display": "Laboratory"
+       }
+      ]
+     }
+    ],
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab"
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60256-5",
+       "display": "Neisseria gonorrhoeae rRNA [Presence] in Urine by NAA with probe detection"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bb356a96-6607-4ac2-84c3-b61b36b9b996",
+     "display": "Example Patient"
+    },
+    "effectiveDateTime": "2013-10-22T14:26:00-05:00",
+    "valueCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "10828004",
+       "display": "Positive"
+      }
+     ]
+    },
+    "interpretation": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+        "code": "A",
+        "display": "Abnormal"
+       }
+      ]
+     }
+    ],
+    "referenceRange": [
+     {
+      "text": "A negative value is a normal result"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"LabResult4\"><td>Neisseria gonorrhoeae rRNA [Presence] in Urine by Probe and target\n\t\t\t\t\t\tamplification method R</td><td>Positive</td><td>Abnormal</td><td>Negative</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:51f8bb11-fed6-4add-bc48-65c50a8b7ce6"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "result-panel-with-coded-values-of-negative-positive-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

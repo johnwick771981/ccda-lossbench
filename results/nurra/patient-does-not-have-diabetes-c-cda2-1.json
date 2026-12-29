@@ -1,0 +1,286 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "678eb153-1a50-4412-9c07-18f5aeda0b1d",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "patient-does-not-have-diabetes-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:34975281-2a7f-4170-97ce-47bbc846b60d",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:9ac69851-b583-4aed-8b41-637a67df437e",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "PROBLEMS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "Problem List"
+        }
+       ],
+       "text": "Problem List"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><td>Start Time:</td><td>End Time:</td><td>Status:</td><td>Problem:</td></tr></thead><tbody><tr id=\"problems1\"><td>12/01/2015 16:05:06</td><td></td><td>Active</td><td id=\"problem1\">No Diabetes (ruled out)</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1a79ebd0-1b45-4754-8747-7fa2a19d227f"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:678eb153-1a50-4412-9c07-18f5aeda0b1d"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "34975281-2a7f-4170-97ce-47bbc846b60d",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:34975281-2a7f-4170-97ce-47bbc846b60d"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "bf6c7cad-1f16-48df-b555-85f309628dd0",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:bf6c7cad-1f16-48df-b555-85f309628dd0"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "9ac69851-b583-4aed-8b41-637a67df437e",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:9ac69851-b583-4aed-8b41-637a67df437e"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1a79ebd0-1b45-4754-8747-7fa2a19d227f",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1021-7b14-11db-9fe1-0800200c9a69",
+      "value": "urn:uuid:4adc1021-7b14-11db-9fe1-0800200c9a69"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive",
+       "display": "Inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "refuted",
+       "display": "Refuted"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44054006",
+       "display": "Diabetes mellitus type 2 (disorder)"
+      }
+     ],
+     "text": "Diabetes mellitus type 2 (disorder)"
+    },
+    "subject": {
+     "reference": "urn:uuid:34975281-2a7f-4170-97ce-47bbc846b60d",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "2015-12-01",
+    "recorder": {
+     "reference": "urn:uuid:b65edf00-fbff-4eb2-9194-c258430e2605",
+     "display": "Jenheartly Sixer NP"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"problems1\"><td>12/01/2015 16:05:06</td><td></td><td>Active</td><td id=\"problem1\">No Diabetes (ruled out)</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:1a79ebd0-1b45-4754-8747-7fa2a19d227f"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "b65edf00-fbff-4eb2-9194-c258430e2605",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "666545666"
+     }
+    ],
+    "name": [
+     {
+      "text": "Jenheartly Sixer NP",
+      "family": "Sixer",
+      "given": [
+       "Jenheartly"
+      ],
+      "suffix": [
+       "NP"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "+1(301)666-6666",
+      "use": "work"
+     }
+    ],
+    "address": [
+     {
+      "line": [
+       "6666 StreetName St."
+      ],
+      "city": "Silver Spring",
+      "state": "MD",
+      "postalCode": "20901",
+      "country": "US"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b65edf00-fbff-4eb2-9194-c258430e2605"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "b8932f65-1101-4906-86d7-92a288ebdf15",
+    "target": [
+     {
+      "reference": "urn:uuid:1a79ebd0-1b45-4754-8747-7fa2a19d227f"
+     }
+    ],
+    "recorded": "2026-12-29T19:17:56.202663",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:b65edf00-fbff-4eb2-9194-c258430e2605",
+       "display": "Jenheartly Sixer NP"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:b8932f65-1101-4906-86d7-92a288ebdf15"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "patient-does-not-have-diabetes-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

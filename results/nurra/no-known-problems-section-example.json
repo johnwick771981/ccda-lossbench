@@ -1,0 +1,209 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "6b191052-b326-47ec-b702-ee99fe43c94f",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "no-known-problems-section-example"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:edddebfe-4026-4f64-86d7-298a2cfd6b4f",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:fdd3f2e0-45c0-410b-98b2-cd4ef4d59dd9",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "PROBLEMS",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4",
+         "display": "Problem List"
+        }
+       ],
+       "text": "Problem List"
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p id=\"problems1\">No known<span id=\"problemType1\">problems.</span></p>Problem Concern:</div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f2e2e38c-dd35-4484-b842-d34d9fc224a8"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:6b191052-b326-47ec-b702-ee99fe43c94f"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "edddebfe-4026-4f64-86d7-298a2cfd6b4f",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:edddebfe-4026-4f64-86d7-298a2cfd6b4f"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "89125746-4efd-43c6-825c-9a463dc7c679",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:89125746-4efd-43c6-825c-9a463dc7c679"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "fdd3f2e0-45c0-410b-98b2-cd4ef4d59dd9",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:fdd3f2e0-45c0-410b-98b2-cd4ef4d59dd9"
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f2e2e38c-dd35-4484-b842-d34d9fc224a8",
+    "identifier": [
+     {
+      "system": "urn:uuid:4adc1021-7b14-11db-9fe1-0800200c9a67",
+      "value": "urn:uuid:4adc1021-7b14-11db-9fe1-0800200c9a67"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "160245001",
+       "display": "No current problems or disability"
+      }
+     ],
+     "text": "No current problems or disability"
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "Confirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "subject": {
+     "reference": "urn:uuid:edddebfe-4026-4f64-86d7-298a2cfd6b4f",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "2013-06-07",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p id=\"problems1\">No known<span id=\"problemType1\">problems.</span></p></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:f2e2e38c-dd35-4484-b842-d34d9fc224a8"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "no-known-problems-section-example"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

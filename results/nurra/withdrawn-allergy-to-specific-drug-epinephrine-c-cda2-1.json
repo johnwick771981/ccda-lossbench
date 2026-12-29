@@ -1,0 +1,287 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "497d95f1-e48c-4176-b77b-fa4b4effa457",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "withdrawn-allergy-to-specific-drug-epinephrine-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:c9b04df1-aa6e-40b1-9083-5d97063a518b",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:fdfc92e3-6863-432d-8a3a-6d2f39a89345",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Allergies, Adverse Reactions and Alerts",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Allergen</th><th>Reaction</th><th>Reaction Severity</th><th>Documentation Date</th><th>Start Date</th></tr></thead><tbody><tr id=\"allergy6\"><td id=\"allergy6allergen\">Epineprhine</td><td><span id=\"allergy6reaction\">Ventricular tachycardia</span><span id=\"allergy6reaction2\">Tremor</span></td><td><span id=\"allergy6reactionseverity\">Severe</span><span id=\"allergy6reactionseverity2\">Moderate</span></td><td>Jan 4 2014</td><td>Jan 3 2014</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:38a9a643-162c-45be-a58e-8bf1676e961e"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:497d95f1-e48c-4176-b77b-fa4b4effa457"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "c9b04df1-aa6e-40b1-9083-5d97063a518b",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:c9b04df1-aa6e-40b1-9083-5d97063a518b"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "2f3fd5d1-3785-47e2-8469-a0bbe521ec93",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:2f3fd5d1-3785-47e2-8469-a0bbe521ec93"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "fdfc92e3-6863-432d-8a3a-6d2f39a89345",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:fdfc92e3-6863-432d-8a3a-6d2f39a89345"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "38a9a643-162c-45be-a58e-8bf1676e961e",
+    "identifier": [
+     {
+      "system": "urn:uuid:4a2ac5fc-0c85-4223-baee-c2e254803974",
+      "value": "urn:uuid:4a2ac5fc-0c85-4223-baee-c2e254803974"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "intolerance",
+    "category": [
+     "medication"
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "3992",
+       "display": "epinephrine"
+      }
+     ],
+     "text": "epinephrine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c9b04df1-aa6e-40b1-9083-5d97063a518b",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "2014-01-03",
+    "recordedDate": "2014-01-04",
+    "recorder": {
+     "reference": "urn:uuid:af733f68-e0f5-49a6-9ebf-68c0ba51861c",
+     "display": "Henry Seven"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "25569003",
+          "display": "Ventricular tachycardia"
+         }
+        ],
+        "text": "Ventricular tachycardia"
+       }
+      ],
+      "onset": "2014-01-03",
+      "severity": "severe"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy6\"><td id=\"allergy6allergen\">Epineprhine</td><td><span id=\"allergy6reaction\">Ventricular tachycardia</span><span id=\"allergy6reaction2\">Tremor</span></td><td><span id=\"allergy6reactionseverity\">Severe</span><span id=\"allergy6reactionseverity2\">Moderate</span></td><td>Jan 4 2014</td><td>Jan 3 2014</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:38a9a643-162c-45be-a58e-8bf1676e961e"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "af733f68-e0f5-49a6-9ebf-68c0ba51861c",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:af733f68-e0f5-49a6-9ebf-68c0ba51861c"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "ac75abb0-7b3e-45ef-b014-d31e4572dd46",
+    "target": [
+     {
+      "reference": "urn:uuid:38a9a643-162c-45be-a58e-8bf1676e961e"
+     }
+    ],
+    "recorded": "2014-01-04",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:af733f68-e0f5-49a6-9ebf-68c0ba51861c",
+       "display": "Henry Seven"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ac75abb0-7b3e-45ef-b014-d31e4572dd46"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "withdrawn-allergy-to-specific-drug-epinephrine-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}

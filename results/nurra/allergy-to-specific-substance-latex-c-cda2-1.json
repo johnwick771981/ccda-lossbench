@@ -1,0 +1,284 @@
+{
+ "resourceType": "Bundle",
+ "type": "document",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Composition",
+    "id": "5dc7260d-07f1-49fe-bc19-cebbe79b2eb0",
+    "identifier": {
+     "system": "urn:oid:2.16.840.1.113883.19.5",
+     "value": "allergy-to-specific-substance-latex-c-cda2-1"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34133-9",
+       "display": "Summarization of Episode Note"
+      }
+     ],
+     "text": "Summarization of Episode Note"
+    },
+    "subject": {
+     "reference": "urn:uuid:65db087b-c8b2-4c84-a00c-686aeda9ad5e",
+     "display": "Example Patient"
+    },
+    "date": "2024-01-01T12:00:00+00:00",
+    "author": [
+     {
+      "display": "Example Author"
+     }
+    ],
+    "title": "Example",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:882c007b-cba4-4c36-b971-03e3d92ff9a2",
+     "display": "Example Clinic"
+    },
+    "section": [
+     {
+      "title": "Allergies, Adverse Reactions and Alerts",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><thead><tr><th>Allergen</th><th>Reaction</th><th>Reaction Severity</th><th>Documentation Date</th><th>Start Date</th></tr></thead><tbody><tr id=\"allergy4\"><td id=\"allergy4allergen\">Latex</td><td id=\"allergy4reaction\">Anaphylaxis</td><td id=\"allergy4reactionseverity\">Severe</td><td>Jan 4 2014</td><td>Jan 3 2014</td></tr></tbody></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5806bad1-7503-4e82-abe4-a31d457df637"
+       }
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:5dc7260d-07f1-49fe-bc19-cebbe79b2eb0"
+  },
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "65db087b-c8b2-4c84-a00c-686aeda9ad5e",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "patient-1",
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "MR",
+         "display": "Medical Record Number"
+        }
+       ]
+      }
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Patient",
+      "family": "Patient",
+      "given": [
+       "Example"
+      ]
+     }
+    ],
+    "telecom": [],
+    "gender": "female",
+    "birthDate": "1970-01-01",
+    "address": [
+     {
+      "type": "physical"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:65db087b-c8b2-4c84-a00c-686aeda9ad5e"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "ea0f1e46-7694-4832-a1dd-9b289c03b4bd",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "author-1"
+     }
+    ],
+    "name": [
+     {
+      "text": "Example Author",
+      "family": "Author",
+      "given": [
+       "Example"
+      ]
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:ea0f1e46-7694-4832-a1dd-9b289c03b4bd"
+  },
+  {
+   "resource": {
+    "resourceType": "Organization",
+    "id": "882c007b-cba4-4c36-b971-03e3d92ff9a2",
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.19.5",
+      "value": "2.16.840.1.113883.19.5"
+     }
+    ],
+    "name": "Example Clinic",
+    "active": true
+   },
+   "fullUrl": "urn:uuid:882c007b-cba4-4c36-b971-03e3d92ff9a2"
+  },
+  {
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance"
+     ]
+    },
+    "id": "5806bad1-7503-4e82-abe4-a31d457df637",
+    "identifier": [
+     {
+      "system": "urn:uuid:4a2ac5fc-0c85-4223-baee-c2e254803974",
+      "value": "urn:uuid:4a2ac5fc-0c85-4223-baee-c2e254803974"
+     }
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "confirmed"
+      }
+     ]
+    },
+    "type": "allergy",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "111088007",
+       "display": "Latex"
+      }
+     ],
+     "text": "Latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:65db087b-c8b2-4c84-a00c-686aeda9ad5e",
+     "display": "Example Patient"
+    },
+    "onsetDateTime": "2014-01-03",
+    "recordedDate": "2014-01-04",
+    "recorder": {
+     "reference": "urn:uuid:9bc2361a-91e3-4d2b-9c0d-886c59c3effd",
+     "display": "Henry Seven"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "system": "http://snomed.info/sct",
+          "code": "39579001",
+          "display": "Anaphylaxis"
+         }
+        ],
+        "text": "Anaphylaxis"
+       }
+      ],
+      "onset": "2014-01-03",
+      "severity": "severe"
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><tr id=\"allergy4\"><td id=\"allergy4allergen\">Latex</td><td id=\"allergy4reaction\">Anaphylaxis</td><td id=\"allergy4reactionseverity\">Severe</td><td>Jan 4 2014</td><td>Jan 3 2014</td></tr></div>"
+    }
+   },
+   "fullUrl": "urn:uuid:5806bad1-7503-4e82-abe4-a31d457df637"
+  },
+  {
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "9bc2361a-91e3-4d2b-9c0d-886c59c3effd",
+    "identifier": [
+     {
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "99999999"
+     }
+    ],
+    "name": [
+     {
+      "text": "Henry Seven",
+      "family": "Seven",
+      "given": [
+       "Henry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "555-555-1002",
+      "use": "work"
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:9bc2361a-91e3-4d2b-9c0d-886c59c3effd"
+  },
+  {
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "e92bf262-3f6f-48e5-8b85-c2427833b0f9",
+    "target": [
+     {
+      "reference": "urn:uuid:5806bad1-7503-4e82-abe4-a31d457df637"
+     }
+    ],
+    "recorded": "2014-01-04",
+    "agent": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+         "code": "author",
+         "display": "Author"
+        }
+       ]
+      },
+      "who": {
+       "reference": "urn:uuid:9bc2361a-91e3-4d2b-9c0d-886c59c3effd",
+       "display": "Henry Seven"
+      }
+     }
+    ]
+   },
+   "fullUrl": "urn:uuid:e92bf262-3f6f-48e5-8b85-c2427833b0f9"
+  }
+ ],
+ "identifier": {
+  "system": "urn:oid:2.16.840.1.113883.19.5",
+  "value": "allergy-to-specific-substance-latex-c-cda2-1"
+ },
+ "timestamp": "2024-01-01T12:00:00+00:00"
+}
